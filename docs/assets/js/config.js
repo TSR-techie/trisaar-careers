@@ -11,4 +11,4 @@ window.TriSaar.Config.upiName = "TriSaar Careers";
 window.TriSaar.Config.upiQrImage = "docs/assets/images/upi-qr.png";
 
 window.TriSaar.Config.googleAnalyticsId = "G-FPXV0859W6";
-window.TriSaar.Config.clarityProjectId = "xshrh903n4";
+window.TriSaar.Config.clarityProjectId = "zmcjmpr75b";
