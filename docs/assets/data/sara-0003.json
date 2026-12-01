@@ -1,0 +1,617 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "sara-0003",
+    "title": "Least-cost Network & Logistics Optimization | Sāra 0003 | TriSaar Consulting",
+    "description": "Sāra 0003 case study: a network optimization and Excel/VBA decision-support tool that calculates total delivered cost and ranks alternative plants for each city, product and channel.",
+    "keywords": [
+      "Industrial Goods",
+      "Cement Manufacturing",
+      "Network Optimization",
+      "Logistics Optimization",
+      "Total Delivered Cost",
+      "Supply Chain",
+      "Cost Optimization",
+      "Excel",
+      "VBA",
+      "Decision Support"
+    ],
+    "author": "TriSaar Consulting",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-consulting/case-study.html?id=sara-0003",
+    "ogImage": "https://tsr-techie.github.io/trisaar-consulting/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "parts": [
+        {
+          "type": "taxonomy",
+          "data": {
+            "items": [
+              "Industrial Goods",
+              "Cement Manufacturing",
+              "Logistics Optimization"
+            ]
+          }
+        },
+        {
+          "type": "identity",
+          "variant": "dualTone",
+          "data": {
+            "text": "Sāra 0003 · सार ०००३"
+          }
+        },
+        {
+          "type": "title",
+          "data": {
+            "text": "Least-cost Network & Logistics Optimization"
+          }
+        },
+        {
+          "type": "subtitle",
+          "data": {
+            "text": "Turning freight, clinker, subsidy and variable-cost data into a ranked view of the lowest-cost plants for every market."
+          }
+        },
+        {
+          "type": "actions",
+          "data": {
+            "items": [
+              {
+                "label": "Read Case Study",
+                "type": "primary",
+                "target": "#executive-summary",
+                "icon": "book"
+              },
+              {
+                "label": "View Repository",
+                "type": "secondary",
+                "target": "https://github.com/tsr-techie/trisaar-consulting",
+                "icon": "github"
+              }
+            ]
+          }
+        },
+        {
+          "type": "description",
+          "data": {
+            "text": "A network optimization tool that combines freight, clinker, subsidy, production and variable costs to calculate total delivered cost and surface the top plant alternatives for each city, product and channel."
+          },
+          "visible": true
+        },
+        {
+          "type": "brief",
+          "variant": "rail",
+          "data": {
+            "title": "Case Brief",
+            "fields": [
+              {
+                "label": "Client",
+                "value": "National Industry Leader",
+                "icon": "client"
+              },
+              {
+                "label": "Country / Region",
+                "value": "India · Asia",
+                "icon": "globe"
+              },
+              {
+                "label": "Duration",
+                "value": "2 Weeks",
+                "icon": "duration"
+              },
+              {
+                "label": "Outcome",
+                "icon": "outcome",
+                "values": [
+                  "Lowest-cost plant ranking",
+                  "One tool, full network",
+                  "Top-5 alternatives"
+                ]
+              },
+              {
+                "label": "Technology",
+                "value": "Excel • VBA",
+                "icon": "technology"
+              },
+              {
+                "label": "Dataset",
+                "value": "Anonymized",
+                "icon": "dataset"
+              },
+              {
+                "label": "Confidentiality",
+                "value": "Public (Sanitized)",
+                "icon": "confidentiality"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "publication",
+      "component": "publication",
+      "variant": "rule",
+      "visible": true,
+      "data": {
+        "label": "Sāra Publication",
+        "edition": "Public Edition",
+        "version": "1.0",
+        "published": "Aug 2026",
+        "readTime": "10 min read"
+      }
+    },
+    {
+      "id": "executive-summary",
+      "component": "executiveSummary",
+      "variant": "executive-overview",
+      "visible": true,
+      "data": {
+        "eyebrow": "Executive Summary",
+        "title": "One view of the lowest-cost plant for every market.",
+        "subtitle": "A repeatable total delivered cost engine for evaluating plant-to-market allocation.",
+        "pillars": [
+          {
+            "key": "challenge",
+            "label": "Challenge",
+            "icon": "people",
+            "title": "The lowest-cost option was difficult to identify at network scale.",
+            "body": "With dozens of plants, multiple products and hundreds of cities, identifying the best plant for a market often meant manually checking freight rates, existing plant-to-city assignments and inputs from different teams.",
+            "points": [
+              {
+                "icon": "duration",
+                "text": "87K+ plant-city-product-channel combinations"
+              },
+              {
+                "icon": "scales",
+                "text": "Multiple cost components across the network"
+              },
+              {
+                "icon": "person",
+                "text": "Alternative-plant analysis depended on manual coordination"
+              }
+            ]
+          },
+          {
+            "key": "solution",
+            "label": "Solution",
+            "icon": "gear",
+            "title": "A total delivered cost engine for network-wide plant selection.",
+            "body": "We built a decision-support tool that combines the relevant cost components and ranks the top 5 plant alternatives for a selected city, product and channel.",
+            "steps": [
+              {
+                "icon": "flow",
+                "text": "Combines production, clinker, freight, subsidy & variable costs"
+              },
+              {
+                "icon": "grid",
+                "text": "Calculates total delivered cost across the network"
+              },
+              {
+                "icon": "chart",
+                "text": "Ranks the top 5 plant alternatives"
+              },
+              {
+                "icon": "sliders",
+                "text": "Tests cost scenarios by toggling subsidy and variable-cost assumptions"
+              }
+            ]
+          },
+          {
+            "key": "impact",
+            "label": "Impact",
+            "icon": "chart",
+            "title": "From manual alternative-plant analysis to structured network decisions.",
+            "body": "The team can now evaluate the lowest-cost plant and the next-best alternatives from a consistent cost view, helping them respond faster when a preferred plant is affected by logistics, manufacturing or natural-hazard disruptions.",
+            "metrics": [
+              {
+                "icon": "duration",
+                "value": "87K+",
+                "label": "network combinations evaluated"
+              },
+              {
+                "icon": "people",
+                "value": "Top 5",
+                "label": "plant alternatives surfaced"
+              },
+              {
+                "icon": "outcome",
+                "value": "1 View",
+                "label": "consistent cost comparison"
+              },
+              {
+                "icon": "scales",
+                "value": "Scenario",
+                "label": "cost assumptions can be tested"
+              }
+            ]
+          }
+        ],
+        "bottomLine": {
+          "label": "Bottom line",
+          "icon": "star",
+          "parts": [
+            {
+              "text": "The client moved from ad-hoc, plant-by-plant comparisons to an "
+            },
+            {
+              "text": "structured ranking of the lowest-cost and next-best plant options",
+              "emphasis": true
+            },
+            {
+              "text": " for each city, product and channel."
+            }
+          ],
+          "cta": {
+            "label": "Read full case study",
+            "target": "#challenge",
+            "icon": "document"
+          }
+        },
+        "meta": [
+          {
+            "label": "Industry",
+            "value": "Industrial Goods",
+            "icon": "industry"
+          },
+          {
+            "label": "Domain",
+            "value": "Cement Manufacturer",
+            "icon": "network"
+          },
+          {
+            "label": "Technology",
+            "value": "Excel • VBA",
+            "icon": "technology"
+          },
+          {
+            "label": "Duration",
+            "value": "2 Weeks",
+            "icon": "duration"
+          },
+          {
+            "label": "Client",
+            "value": "National Industry Leader",
+            "icon": "client"
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge",
+      "component": "challenge",
+      "variant": "challenge-friction-modern",
+      "visible": true,
+      "data": {
+        "eyebrow": "Challenge",
+        "title": "Finding the next-best plant was a manual network exercise.",
+        "body": "The production network spanned dozens of plants, products and hundreds of cities. When the preferred plant was not viable because of a logistics issue, manufacturing constraint or natural hazard, teams had to manually investigate alternative plants using freight rates, existing assignments and guidance from colleagues.",
+        "core": {
+          "icon": "warning",
+          "label": "The Core Challenge",
+          "body": "The data needed to evaluate plant economics existed, but there was no consistent network-wide decision view that quickly ranked the best alternatives for a market."
+        },
+        "points": [
+          {
+            "icon": "dataset",
+            "title": "Complex network choices",
+            "body": "Each decision could involve multiple plants, products, cities and channels, creating thousands of possible plant-to-market combinations."
+          },
+          {
+            "icon": "workstation",
+            "title": "Manual cost checking",
+            "body": "Teams checked freight rates, existing plant-to-city assignments and other cost inputs across different sources before comparing alternatives."
+          },
+          {
+            "icon": "people",
+            "title": "Colleague-dependent analysis",
+            "body": "Finding the right alternative often relied on guidance and knowledge from colleagues familiar with the network, rather than a common decision framework."
+          },
+          {
+            "icon": "scales",
+            "title": "Limited alternative visibility",
+            "body": "The lowest-cost option might be clear only after manual analysis, while the next-best alternatives were harder to assess quickly when circumstances changed."
+          }
+        ],
+        "impact": {
+          "icon": "quote",
+          "label": "The Business Impact",
+          "body": "When a preferred plant became constrained or unavailable, the business could struggle to act quickly. Manual alternative analysis was time-consuming, plant allocation could remain suboptimal, and decisions could depend on individual knowledge and colleague guidance.",
+          "metrics": [
+            {
+              "icon": "duration",
+              "value": "87K+",
+              "label": "network combinations"
+            },
+            {
+              "icon": "person",
+              "value": "Manual",
+              "label": "alternative analysis"
+            },
+            {
+              "icon": "people",
+              "value": "Colleague-dependent",
+              "label": "network guidance"
+            },
+            {
+              "icon": "warning",
+              "value": "Suboptimal",
+              "label": "allocation risk"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "solution",
+      "component": "solution",
+      "variant": "solution-control-hub",
+      "visible": true,
+      "data": {
+        "eyebrow": "Solution",
+        "title": "A network-wide engine for total delivered cost and plant ranking.",
+        "intro": "We translated the client's network economics into a repeatable Excel/VBA decision-support tool. Users select a city, product and channel; the engine calculates total delivered cost across relevant plants and surfaces the top alternatives for comparison.",
+        "hub": {
+          "icon": "puzzle",
+          "label": "Our Approach",
+          "body": "Convert fragmented cost & network into one consistent framework for evaluating plant-to-market economics."
+        },
+        "steps": [
+          {
+            "icon": "dataset",
+            "title": "Bring the network economics together",
+            "body": "Consolidated the cost inputs required to evaluate each plant-to-market combination across production, clinker, freight, subsidy and variable cost.",
+            "weight": 25,
+            "points": [
+              "Production cost per unit",
+              "Clinker cost",
+              "Freight cost",
+              "State subsidy",
+              "Variable cost for incremental demand"
+            ]
+          },
+          {
+            "icon": "flow",
+            "title": "Calculate total delivered cost",
+            "body": "Built a consistent calculation for each plant, city, product and channel combination so alternatives could be compared on the same economic basis.",
+            "weight": 25,
+            "points": [
+              "Production cost",
+              "Clinker cost",
+              "Freight",
+              "Less subsidy",
+              "Plus variable cost"
+            ]
+          },
+          {
+            "icon": "chart",
+            "title": "Rank the network alternatives",
+            "body": "For a selected city, product and channel, the tool evaluates the network and ranks the top 5 plant options by total delivered cost.",
+            "weight": 25,
+            "points": [
+              "City selection",
+              "Product selection",
+              "Channel selection",
+              "Top-5 plant ranking"
+            ]
+          },
+          {
+            "icon": "sliders",
+            "title": "Support scenario-based decisions",
+            "body": "Users can test the effect of cost assumptions, including whether subsidy is considered and how variable cost from additional demand changes the ranking.",
+            "weight": 25,
+            "points": [
+              "Toggle subsidy treatment",
+              "Test variable-cost assumptions",
+              "Compare alternative plants",
+              "Support disruption-response decisions"
+            ]
+          }
+        ],
+        "outcome": {
+          "icon": "outcome",
+          "label": "The Outcome",
+          "items": [
+            {
+              "icon": "chart",
+              "title": "Network-wide visibility",
+              "body": "The economics of plant alternatives can be assessed through one consistent view."
+            },
+            {
+              "icon": "scales",
+              "title": "Alternatives surfaced",
+              "body": "The next-best plants are visible alongside the lowest-cost option."
+            },
+            {
+              "icon": "duration",
+              "title": "Faster response",
+              "body": "Teams can evaluate alternatives without repeating a plant-by-plant manual analysis."
+            }
+          ]
+        },
+        "enablers": {
+          "icon": "gear",
+          "label": "Key Enablers",
+          "intro": "The tool combines network economics with lightweight Excel automation.",
+          "items": [
+            {
+              "icon": "spreadsheet",
+              "title": "Cost inputs",
+              "body": "Production, clinker & freight"
+            },
+            {
+              "icon": "scales",
+              "title": "Subsidy logic",
+              "body": "Cost treatment"
+            },
+            {
+              "icon": "chart",
+              "title": "Network ranking",
+              "body": "Plant alternatives"
+            },
+            {
+              "icon": "code",
+              "title": "VBA",
+              "body": "Calculation & automation"
+            },
+            {
+              "icon": "document",
+              "title": "Decision view",
+              "body": "City × product × channel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "impact",
+      "component": "impact",
+      "variant": "impact-value-orbit",
+      "visible": true,
+      "data": {
+        "eyebrow": "Impact",
+        "title": "Faster alternative evaluation. Better-informed network decisions.",
+        "titleHighlight": "network decisions.",
+        "intro": "The tool turned a fragmented, manually guided exercise into a structured decision-support process for evaluating plant-to-market alternatives.",
+        "orbit": {
+          "icon": "outcome",
+          "label": "Business Impact",
+          "body": "What changed for network decision-makers.",
+          "tagline": "A consistent way to evaluate alternatives when the network changes.",
+          "showKpi": false,
+          "showPercent": false
+        },
+        "bridge": {
+          "quote": "When the preferred plant changes, the next-best option should not require starting the analysis from scratch."
+        },
+        "glance": {
+          "icon": "outcome",
+          "label": "Impact at a glance",
+          "items": [
+            {
+              "icon": "chart",
+              "text": "Plant alternatives can be evaluated from a consistent total delivered cost view."
+            },
+            {
+              "icon": "scales",
+              "text": "Top-5 alternatives are surfaced rather than requiring teams to identify the next option manually."
+            },
+            {
+              "icon": "duration",
+              "text": "Disruption scenarios can be assessed without repeating fragmented plant-by-plant analysis."
+            },
+            {
+              "icon": "people",
+              "text": "Decision-making is less dependent on individual colleagues' network knowledge and guidance."
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "icon": "duration",
+            "value": "87K+",
+            "label": "Network combinations",
+            "note": "The tool evaluates the breadth of the plant-city-product-channel network.",
+            "weight": 35,
+            "orbit": true,
+            "bridgeSlot": "top",
+            "tag": {
+              "icon": "chart",
+              "text": "Network Scale"
+            }
+          },
+          {
+            "icon": "scales",
+            "value": "Top 5",
+            "label": "Plant alternatives",
+            "note": "The next-best options are surfaced alongside the lowest-cost plant.",
+            "weight": 30,
+            "orbit": true,
+            "bridgeSlot": "end",
+            "tag": {
+              "icon": "outcome",
+              "text": "Alternatives"
+            }
+          },
+          {
+            "icon": "outcome",
+            "value": "1 View",
+            "label": "Cost comparison",
+            "note": "Plant alternatives can be compared using a consistent total delivered cost framework.",
+            "weight": 35,
+            "orbit": true,
+            "bridgeSlot": "start",
+            "tag": {
+              "icon": "check",
+              "text": "Consistent"
+            }
+          },
+          {
+            "icon": "sliders",
+            "value": "Scenario",
+            "label": "Cost assumptions",
+            "note": "Subsidy and variable-cost treatment can be tested when evaluating alternatives.",
+            "tag": {
+              "icon": "trend-up",
+              "text": "What-if"
+            }
+          }
+        ],
+        "kpis": [
+          {
+            "icon": "duration",
+            "value": "87K+",
+            "label": "Plant-city-product-channel combinations evaluated."
+          },
+          {
+            "icon": "people",
+            "value": "Top 5",
+            "label": "Alternative plants surfaced for comparison."
+          },
+          {
+            "icon": "chart",
+            "value": "1 View",
+            "label": "Consistent total delivered cost comparison."
+          },
+          {
+            "icon": "scales",
+            "value": "Scenario",
+            "label": "Cost assumptions can be tested."
+          }
+        ],
+        "summary": {
+          "icon": "chart",
+          "text": "Structured alternatives. Faster evaluation. Better-informed network decisions."
+        }
+      }
+    },
+    {
+      "id": "next-step",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Need to evaluate the economics of a complex supply network?",
+        "body": "TriSaar helps operations and supply chain teams turn fragmented cost data, network relationships and business rules into practical decision-support tools for faster, better-informed decisions.",
+        "actions": [
+          {
+            "label": "Start a Conversation",
+            "type": "primary",
+            "target": "contactus.html"
+          },
+          {
+            "label": "View More Work",
+            "type": "secondary",
+            "target": "index.html#case-studies"
+          }
+        ]
+      }
+    }
+  ]
+}

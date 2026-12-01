@@ -1,0 +1,377 @@
+.cs-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 2rem 2rem 2rem;
+}
+
+.cs-hero--immersive {
+    min-height: calc(100vh - 11rem);
+}
+
+.cs-hero--compact {
+    min-height: auto;
+    padding: 3rem 2rem 2.5rem;
+}
+
+.cs-hero-container {
+    max-width: var(--container-width);
+    width: 100%;
+    margin: 0 auto;
+}
+
+.cs-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    gap: clamp(2rem, 4vw, 2rem);
+    align-items: start;
+}
+
+.cs-hero-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.cs-hero-main {
+    min-width: 0;
+}
+
+.cs-hero-eyebrow {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: var(--font-bold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+    margin-bottom: 0.85rem;
+}
+
+.cs-hero-identity {
+    font-size: 1.05rem;
+    font-weight: var(--font-semibold);
+    margin-bottom: 1.25rem;
+    letter-spacing: 0.01em;
+}
+
+.cs-hero-identity-text {
+    color: var(--color-primary);
+}
+
+.cs-hero-identity-num {
+    color: var(--color-heading);
+}
+
+.cs-hero-title {
+    font-size: clamp(2.6rem, 5vw, 3.4rem);
+    line-height: 1.05;
+    font-weight: var(--font-bold);
+    color: var(--color-heading);
+    max-width: 14ch;
+    margin-bottom: 1.5rem;
+}
+
+.cs-hero-subtitle {
+    font-size: 1.15rem;
+    line-height: 1.75;
+    color: var(--color-body);
+    max-width: 36rem;
+    margin-bottom: 2rem;
+}
+
+.cs-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.cs-hero-actions .btn {
+    gap: 0.55rem;
+}
+
+.btn-icon,
+.cs-icon,
+.cs-hero-brief-icon,
+.cs-hero-brief-header-icon {
+    display: inline-flex;
+    width: 1.1rem;
+    height: 1.1rem;
+    flex-shrink: 0;
+}
+
+.btn-icon svg,
+.cs-icon svg,
+.cs-hero-brief-icon svg,
+.cs-hero-brief-header-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.cs-hero-description {
+    max-width: 36rem;
+    font-size: 1.02rem;
+    line-height: 1.85;
+    color: var(--color-body);
+}
+
+/* Case Brief */
+
+.cs-hero-brief {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.5rem 0.75rem;
+}
+
+.cs-hero-brief-header {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--color-primary);
+    font-size: 0.8rem;
+    font-weight: var(--font-bold);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding-bottom: 0.9rem;
+    margin-bottom: 0.25rem;
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.cs-hero-brief-header-icon {
+    width: 1.15rem;
+    height: 1.15rem;
+    color: var(--color-primary);
+}
+
+.cs-hero-brief-row {
+    display: grid;
+    grid-template-columns: minmax(7.5rem, 0.9fr) minmax(0, 1.1fr);
+    gap: 1rem;
+    align-items: start;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.cs-hero-brief-row:last-child {
+    border-bottom: none;
+}
+
+.cs-hero-brief-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.55rem;
+    color: var(--color-muted);
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    line-height: 1.4;
+    padding-top: 0.1rem;
+}
+
+.cs-hero-brief-icon {
+    width: 1rem;
+    height: 1rem;
+    color: var(--color-primary);
+    margin-top: 0.1rem;
+}
+
+.cs-hero-brief-value {
+    color: var(--color-heading);
+    font-size: var(--text-base);
+    font-weight: var(--font-semibold);
+    line-height: 1.45;
+    text-align: right;
+}
+
+.cs-hero-brief-list {
+    list-style: none !important;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    align-items: flex-end;
+}
+
+.cs-hero-brief-list li {
+    list-style: none !important;
+    position: relative;
+    padding-left: 0.9rem;
+    font-weight: var(--font-semibold);
+}
+
+.cs-hero-brief-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 0.35rem;
+    height: 0.35rem;
+    border-radius: 50%;
+    background: var(--color-primary);
+}
+
+.cs-hero-sara-nav {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.cs-hero-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: auto;
+    width: 2.75rem;
+    height: 2.75rem;
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    color: var(--color-primary);
+    box-shadow: var(--shadow-sm);
+    text-decoration: none;
+    transition: border-color var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+}
+
+.cs-hero-nav:hover,
+.cs-hero-nav:focus-visible {
+    border-color: var(--color-primary);
+    color: var(--color-primary-hover);
+    box-shadow: var(--shadow-md);
+}
+
+.cs-hero-nav:focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+}
+
+.cs-hero-nav--prev {
+    left: 0.75rem;
+}
+
+.cs-hero-nav--next {
+    right: 0.75rem;
+}
+
+.cs-hero-nav-icon {
+    width: 1.15rem;
+    height: 1.15rem;
+    display: inline-flex;
+}
+
+.cs-hero-nav-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.cs-hero-nav-caption {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    white-space: nowrap;
+    padding: 0.4rem 0.7rem;
+    border-radius: var(--radius-sm);
+    background: var(--color-heading);
+    color: var(--color-white);
+    font-size: var(--text-xs);
+    font-weight: var(--font-semibold);
+    letter-spacing: 0.02em;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity var(--transition-fast), visibility var(--transition-fast);
+    box-shadow: var(--shadow-sm);
+}
+
+.cs-hero-nav--prev .cs-hero-nav-caption {
+    left: calc(100% + 0.65rem);
+}
+
+.cs-hero-nav--next .cs-hero-nav-caption {
+    right: calc(100% + 0.65rem);
+}
+
+.cs-hero-nav:hover .cs-hero-nav-caption,
+.cs-hero-nav:focus-visible .cs-hero-nav-caption {
+    opacity: 1;
+    visibility: visible;
+}
+
+@media (max-width: 960px) {
+    .cs-hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cs-hero-title {
+        max-width: none;
+    }
+
+    .cs-hero-brief-value,
+    .cs-hero-brief-list {
+        text-align: left;
+        align-items: flex-start;
+    }
+
+    .cs-hero-nav--prev {
+        left: 0.5rem;
+    }
+
+    .cs-hero-nav--next {
+        right: 0.5rem;
+    }
+}
+
+@media (max-width: 560px) {
+    .cs-hero {
+        padding: 3rem 1.25rem 2.5rem;
+    }
+
+    .cs-hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cs-hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .cs-hero-brief-row {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+    }
+
+    .cs-hero-nav {
+        width: 2.5rem;
+        height: 2.5rem;
+        top: auto;
+        bottom: 1rem;
+        transform: none;
+    }
+
+    .cs-hero-nav--prev {
+        left: 1rem;
+    }
+
+    .cs-hero-nav--next {
+        right: 1rem;
+    }
+
+    .cs-hero-nav-caption {
+        top: auto;
+        bottom: calc(100% + 0.5rem);
+        transform: none;
+    }
+
+    .cs-hero-nav--prev .cs-hero-nav-caption,
+    .cs-hero-nav--next .cs-hero-nav-caption {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+    }
+}

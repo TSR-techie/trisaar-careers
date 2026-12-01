@@ -1,0 +1,636 @@
+{
+  "schemaVersion": "1.0",
+
+  "meta": {
+    "id": "sara-0001",
+    "title": "Infrastructure Network Feasibility Toolkit | TriSaar Consulting",
+    "description": "Sāra 0001 case study: an Excel and Office Scripts toolkit that turns water-utility network feasibility from expert tribal knowledge into a repeatable decision engine.",
+    "keywords": [
+      "Water Utility",
+      "Network Feasibility",
+      "Excel",
+      "Office Scripts",
+      "Automation",
+      "Energy & Utilities",
+      "Decision Support"
+    ],
+    "author": "TriSaar Consulting",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-consulting/case-study.html?id=sara-0001",
+    "ogImage": "https://tsr-techie.github.io/trisaar-consulting/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+
+      "parts": [
+        {
+          "type": "taxonomy",
+          "data": {
+            "items": [
+              "Water Utility",
+              "Network Feasibility",
+              "Automation"
+            ]
+          }
+        },
+        {
+          "type": "identity",
+          "variant": "dualTone",
+          "data": {
+            "text": "Sāra 0001 · सार ०००१"
+          }
+        },
+        {
+          "type": "title",
+          "data": {
+            "text": "Infrastructure Network Feasibility Toolkit"
+          }
+        },
+        {
+          "type": "subtitle",
+          "data": {
+            "text": "Transforming network feasibility analysis from tribal knowledge into a repeatable decision engine."
+          }
+        },
+        {
+          "type": "actions",
+          "data": {
+            "items": [
+              {
+                "label": "Read Case Study",
+                "type": "primary",
+                "target": "#executive-summary",
+                "icon": "book"
+              },
+              {
+                "label": "View Repository",
+                "type": "secondary",
+                "target": "https://github.com/tsr-techie/trisaar-consulting",
+                "icon": "github"
+              }
+            ]
+          }
+        },
+        {
+          "type": "description",
+          "data": {
+            "text": "A reusable decision-support solution that replaced manual dependency on domain experts with a structured, scalable workflow for evaluating network feasibility."
+          },
+          "visible": true
+        },
+        {
+          "type": "brief",
+          "variant": "rail",
+          "data": {
+            "title": "Case Brief",
+            "fields": [
+              {
+                "label": "Client",
+                "value": "Fortune 500",
+                "icon": "client"
+              },
+              {
+                "label": "Country / Region",
+                "value": "USA · America",
+                "icon": "globe"
+              },
+              {
+                "label": "Duration",
+                "value": "6 Weeks",
+                "icon": "duration"
+              },
+              {
+                "label": "Outcome",
+                "icon": "outcome",
+                "values": [
+                  "Days → Minutes",
+                  "Bottleneck Eliminated",
+                  "Knowledge Democratized"
+                ]
+              },
+              {
+                "label": "Technology",
+                "value": "Excel • Office Scripts",
+                "icon": "technology"
+              },
+              {
+                "label": "Dataset",
+                "value": "Synthetic Recreation",
+                "icon": "dataset"
+              },
+              {
+                "label": "Confidentiality",
+                "value": "Public (Sanitized)",
+                "icon": "confidentiality"
+              }
+            ]
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "publication",
+      "component": "publication",
+      "variant": "rule",
+      "visible": true,
+
+      "data": {
+        "label": "Sāra Publication",
+        "edition": "Public Edition",
+        "version": "1.0",
+        "published": "Jul 2026",
+        "readTime": "8 min read"
+      }
+    },
+
+    {
+      "id": "executive-summary",
+      "component": "executiveSummary",
+      "variant": "executive-flow",
+      "visible": true,
+
+      "data": {
+        "eyebrow": "Executive Summary",
+        "title": "From expert bottleneck to a repeatable decision engine.",
+        "subtitle": "We transformed a specialist-dependent, manual feasibility process into an automated toolkit that delivers fast, consistent, and auditable results.",
+
+        "pillars": [
+          {
+            "key": "challenge",
+            "label": "Challenge",
+            "icon": "people",
+            "title": "Feasibility lived as tribal knowledge.",
+            "body": "Critical network decisions were bottlenecked by specialist availability. Assumptions varied by person, documentation was thin, and repeating an analysis meant rebuilding context from scratch.",
+            "points": [
+              {
+                "icon": "duration",
+                "text": "Expert-dependent reviews created multi-day turnaround times"
+              },
+              {
+                "icon": "scales",
+                "text": "Inconsistent criteria made outcomes hard to compare"
+              },
+              {
+                "icon": "person",
+                "text": "No durable workflow for non-specialists to run first-pass assessments"
+              }
+            ]
+          },
+          {
+            "key": "solution",
+            "label": "Solution",
+            "icon": "gear",
+            "title": "A structured workflow, automated for scale.",
+            "body": "We codified expert judgment into an Excel-first toolkit with Office Scripts automation—making the process transparent, repeatable, and easy to use across the team.",
+            "steps": [
+              {
+                "icon": "flow",
+                "text": "Map decision logic & criteria"
+              },
+              {
+                "icon": "grid",
+                "text": "Build the Excel decision surface"
+              },
+              {
+                "icon": "code",
+                "text": "Automate with Office Scripts"
+              },
+              {
+                "icon": "shield",
+                "text": "Validate, stress-test & document"
+              }
+            ]
+          },
+          {
+            "key": "impact",
+            "label": "Impact",
+            "icon": "chart",
+            "title": "Faster decisions. Stronger outcomes.",
+            "body": "The toolkit removed the expert bottleneck and enabled teams to evaluate more scenarios, faster—with consistency and confidence.",
+            "metrics": [
+              {
+                "icon": "duration",
+                "value": "Days → Minutes",
+                "label": "Cycle time reduced"
+              },
+              {
+                "icon": "people",
+                "value": "100%",
+                "label": "Knowledge democratized"
+              },
+              {
+                "icon": "outcome",
+                "value": "More Scenarios",
+                "label": "Better decision quality"
+              },
+              {
+                "icon": "shield",
+                "value": "Auditable",
+                "label": "Consistent & repeatable"
+              }
+            ]
+          }
+        ],
+
+        "bottomLine": {
+          "label": "Bottom line",
+          "icon": "star",
+          "parts": [
+            {
+              "text": "A reusable decision-support engine that turns complex network feasibility into "
+            },
+            {
+              "text": "fast, consistent, and confident",
+              "emphasis": true
+            },
+            {
+              "text": " outcomes—at scale."
+            }
+          ],
+          "cta": {
+            "label": "Read full case study",
+            "target": "#challenge",
+            "icon": "document"
+          }
+        },
+
+        "meta": [
+          {
+            "label": "Industry",
+            "value": "Energy",
+            "icon": "industry"
+          },
+          {
+            "label": "Domain",
+            "value": "Network Feasibility",
+            "icon": "network"
+          },
+          {
+            "label": "Technology",
+            "value": "Excel • Office Scripts",
+            "icon": "technology"
+          },
+          {
+            "label": "Duration",
+            "value": "6 Weeks",
+            "icon": "duration"
+          },
+          {
+            "label": "Client",
+            "value": "Fortune 500",
+            "icon": "client"
+          }
+        ]
+      }
+    },
+
+    {
+      "id": "challenge",
+      "component": "challenge",
+      "variant": "challenge-simple",
+      "visible": true,
+
+      "data": {
+        "eyebrow": "Challenge",
+        "title": "Complex network. Limited visibility. Critical decisions at risk.",
+        "body": "The client needed to evaluate multiple transmission paths across a large network of substations to identify feasible greenfield opportunities. The existing approach was manual, time-consuming, and prone to oversight.",
+
+        "core": {
+          "icon": "warning",
+          "label": "The Core Challenge",
+          "body": "Critical decisions were delayed due to fragmented data, manual effort, and limited visibility."
+        },
+
+        "points": [
+          {
+            "icon": "dataset",
+            "title": "Fragmented data",
+            "body": "Network data was scattered across multiple sources and formats, making consolidation slow and error-prone."
+          },
+          {
+            "icon": "workstation",
+            "title": "Manual & repetitive",
+            "body": "Path mapping and feasibility checks were done manually, relying on a single expert and spreadsheets."
+          },
+          {
+            "icon": "visibility-off",
+            "title": "Limited visibility",
+            "body": "No unified view of capacity usage and constraints across paths led to blind spots and missed opportunities."
+          },
+          {
+            "icon": "duration",
+            "title": "Time-consuming",
+            "body": "Evaluating multiple scenarios took days, delaying decision-making and opportunity assessment."
+          }
+        ],
+
+        "impact": {
+          "icon": "quote",
+          "label": "The Impact",
+          "body": "Slower evaluations, missed opportunities, and higher dependency on manual effort.",
+          "metrics": [
+            {
+              "icon": "duration",
+              "value": "2–3 Days",
+              "label": "to evaluate scenarios"
+            },
+            {
+              "icon": "person",
+              "value": "1 Expert",
+              "label": "as single point of knowledge"
+            },
+            {
+              "icon": "spreadsheet",
+              "value": "100+",
+              "label": "spreadsheets for tracking & mapping"
+            },
+            {
+              "icon": "warning",
+              "value": "High",
+              "label": "risk of oversight & inaccuracies"
+            }
+          ]
+        }
+      }
+    },
+
+    {
+      "id": "solution",
+      "component": "solution",
+      "variant": "solution-simple",
+      "visible": true,
+
+      "data": {
+        "eyebrow": "Solution",
+        "title": "From informal judgment to a structured workflow.",
+        "intro": "We translated domain expertise into a transparent decision model, then automated the repetitive layers so analysts could focus on interpretation instead of reconstruction.",
+
+        "hub": {
+          "icon": "puzzle",
+          "label": "Our Approach",
+          "body": "A repeatable framework that turns complex networks into confident decisions."
+        },
+
+        "steps": [
+          {
+            "icon": "flow",
+            "title": "Map the decision logic",
+            "body": "Worked with domain experts to capture feasibility criteria, dependencies, and exception paths in a form that could be reviewed and tested.",
+            "weight": 40,
+            "points": [
+              "Captured expert heuristics",
+              "Defined feasibility criteria",
+              "Documented assumptions & rules"
+            ]
+          },
+          {
+            "icon": "grid",
+            "title": "Build the Excel decision surface",
+            "body": "Designed a familiar spreadsheet interface for inputs, scenario comparison, and clear output states — without forcing users into a new platform.",
+            "weight": 35,
+            "points": [
+              "Structured data inputs & validation",
+              "Path enumeration & evaluation",
+              "Feasibility scoring & capacity checks"
+            ]
+          },
+          {
+            "icon": "code",
+            "title": "Automate with Office Scripts",
+            "body": "Encoded repeatable calculations and validation checks so the same evaluation path could run consistently in minutes.",
+            "weight": 5,
+            "points": [
+              "Data refresh & preprocessing",
+              "Scenario execution automation",
+              "Results generation & formatting"
+            ]
+          },
+          {
+            "icon": "shield",
+            "title": "Validate with synthetic recreation",
+            "body": "Recreated representative scenarios to prove the toolkit matched expert outcomes before rolling it into day-to-day use.",
+            "weight": 20,
+            "points": [
+              "Cross-checks with expert results",
+              "Stress testing & edge cases",
+              "User guide & documentation"
+            ]
+          }
+        ],
+
+        "outcome": {
+          "icon": "outcome",
+          "label": "The Outcome",
+          "items": [
+            {
+              "icon": "duration",
+              "title": "Days → Minutes",
+              "body": "Faster evaluations at scale."
+            },
+            {
+              "icon": "person",
+              "title": "Expert bottleneck eliminated",
+              "body": "Decisions no longer dependent on one expert."
+            },
+            {
+              "icon": "people",
+              "title": "Knowledge democratized",
+              "body": "Teams empowered with a repeatable process."
+            }
+          ]
+        },
+
+        "enablers": {
+          "icon": "gear",
+          "label": "Key Enablers",
+          "intro": "Tools and practices that powered the solution.",
+          "items": [
+            {
+              "icon": "spreadsheet",
+              "title": "Microsoft Excel",
+              "body": "Modeling & Analysis"
+            },
+            {
+              "icon": "code",
+              "title": "Office Scripts",
+              "body": "Automation"
+            },
+            {
+              "icon": "check",
+              "title": "Data Validation",
+              "body": "Accuracy & Integrity"
+            },
+            {
+              "icon": "people",
+              "title": "SME Collaboration",
+              "body": "Expert Knowledge"
+            },
+            {
+              "icon": "document",
+              "title": "Documentation",
+              "body": "Knowledge Transfer"
+            }
+          ]
+        }
+      }
+    },
+
+    {
+      "id": "impact",
+      "component": "impact",
+      "variant": "impact-simple",
+      "visible": true,
+
+      "data": {
+        "eyebrow": "Impact",
+        "title": "Faster, clearer, repeatable feasibility calls.",
+        "titleHighlight": "feasibility calls.",
+        "intro": "The toolkit transformed a manual, expert-dependent process into a scalable decision engine.",
+        "orbit": {
+          "icon": "outcome",
+          "label": "Business Impact",
+          "body": "What changed for the business.",
+          "tagline": "A more efficient, scalable way to make decisions.",
+          "showKpi": true,
+          "showPercent": false
+        },
+        "bridge": {
+          "quote": "Better decisions create bigger opportunities."
+        },
+        "glance": {
+          "icon": "outcome",
+          "label": "The Impact",
+          "items": [
+            {
+              "icon": "duration",
+              "title": "Evaluation turnaround",
+              "text": "Improved from days to minutes."
+            },
+            {
+              "icon": "people",
+              "title": "Expert bottleneck eliminated",
+              "text": "Decisions no longer dependent on one expert."
+            },
+            {
+              "icon": "lightbulb",
+              "title": "Decision logic democratized",
+              "text": "Teams empowered with a repeatable process."
+            },
+            {
+              "icon": "star",
+              "text": "A usable core workflow teams can extend without a rebuild."
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "icon": "duration",
+            "value": "Days → Minutes",
+            "label": "Evaluation turnaround",
+            "note": "First-pass feasibility no longer waits on specialist availability.",
+            "weight": 38,
+            "orbit": true,
+            "bridgeSlot": "top",
+            "tag": {
+              "icon": "trend-up",
+              "text": "10x Faster"
+            }
+          },
+          {
+            "icon": "rocket",
+            "value": "MVP",
+            "label": "Delivery model",
+            "note": "Shipped a usable core workflow teams can extend without a rebuild.",
+            "weight": 32,
+            "orbit": true,
+            "bridgeSlot": "end",
+            "tag": {
+              "icon": "shield",
+              "text": "Proven & Reliable"
+            }
+          },
+          {
+            "icon": "people",
+            "value": "Shared logic",
+            "label": "Decision consistency",
+            "note": "Criteria and assumptions live in the toolkit, not only in people's heads.",
+            "weight": 30,
+            "orbit": true,
+            "bridgeSlot": "start",
+            "tag": {
+              "icon": "people",
+              "text": "Team Empowered"
+            }
+          },
+          {
+            "icon": "outcome",
+            "value": "Better decisions",
+            "label": "Decision quality",
+            "note": "Consistent, auditable outcomes drive stronger business decisions.",
+            "tag": {
+              "icon": "check",
+              "text": "Higher Confidence"
+            }
+          }
+        ],
+        "kpis": [
+          {
+            "icon": "duration",
+            "value": "2-3 Days",
+            "label": "Typical evaluation time reduced."
+          },
+          {
+            "icon": "person",
+            "value": "1 Expert",
+            "label": "Dependence reduced to shared ownership."
+          },
+          {
+            "icon": "spreadsheet",
+            "value": "100+",
+            "label": "Spreadsheets consolidated."
+          },
+          {
+            "icon": "shield",
+            "value": "High → Low",
+            "label": "Risk of oversight and inaccuracies."
+          }
+        ],
+        "summary": {
+          "icon": "chart",
+          "text": "More scenarios evaluated. Faster decisions. Stronger business outcomes."
+        }
+      }
+    },
+
+    {
+      "id": "next-step",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+
+      "data": {
+        "title": "Need a decision system your team can run?",
+        "body": "We help organizations turn expert-dependent processes into structured analytics and automation; starting with practical MVPs that create immediate operating leverage.",
+        "actions": [
+          {
+            "label": "Start a Conversation",
+            "type": "primary",
+            "target": "contactus.html"
+          },
+          {
+            "label": "View More Work",
+            "type": "secondary",
+            "target": "index.html#case-studies"
+          }
+        ]
+      }
+    }
+  ]
+}

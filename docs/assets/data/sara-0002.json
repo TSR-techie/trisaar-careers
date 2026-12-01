@@ -1,0 +1,650 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "sara-0002",
+    "title": "Workload Rebalancing Dashboard | Sāra 0002 | TriSaar Consulting",
+    "description": "Sāra 0002 case study in Insurance: an Excel and VBA workload rebalancing dashboard that gives operations leaders a self-service view of account-level effort, capacity and workload imbalance across offices.",
+    "keywords": [
+      "Insurance",
+      "Insurance Underwriting",
+      "Workload Rebalancing",
+      "Workload Distribution",
+      "Workforce Analytics",
+      "Capacity Planning",
+      "Excel",
+      "VBA",
+      "Automation",
+      "Business Intelligence"
+    ],
+    "author": "TriSaar Consulting",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-consulting/case-study.html?id=sara-0002",
+    "ogImage": "https://tsr-techie.github.io/trisaar-consulting/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "parts": [
+        {
+          "type": "taxonomy",
+          "data": {
+            "items": [
+              "Insurance",
+              "Workload Distribution",
+              "Workforce Analytics"
+            ]
+          }
+        },
+        {
+          "type": "identity",
+          "variant": "dualTone",
+          "data": {
+            "text": "Sāra 0002 · सार ०००2"
+          }
+        },
+        {
+          "type": "title",
+          "data": {
+            "text": "Workload Rebalancing Dashboard"
+          }
+        },
+        {
+          "type": "subtitle",
+          "data": {
+            "text": "A self-service Excel and VBA dashboard that gives operations leaders a live view of workload, capacity and account-level effort across offices."
+          }
+        },
+        {
+          "type": "actions",
+          "data": {
+            "items": [
+              {
+                "label": "Read Case Study",
+                "type": "primary",
+                "target": "#executive-summary",
+                "icon": "book"
+              },
+              {
+                "label": "View Repository",
+                "type": "secondary",
+                "target": "https://github.com/tsr-techie/trisaar-consulting",
+                "icon": "github"
+              }
+            ],
+            "fields": [
+              {
+                "label": "Client",
+                "value": "Large Insurance Underwriter",
+                "icon": "client"
+              },
+              {
+                "label": "Country / Region",
+                "value": "USA · America",
+                "icon": "globe"
+              },
+              {
+                "label": "Duration",
+                "value": "8 Weeks",
+                "icon": "duration"
+              },
+              {
+                "label": "Outcome",
+                "icon": "outcome",
+                "values": [
+                  "15 offices → 1 dashboard",
+                  "Scenario-based rebalancing",
+                  "Reactive → Proactive"
+                ]
+              },
+              {
+                "label": "Technology",
+                "value": "Excel • VBA",
+                "icon": "technology"
+              },
+              {
+                "label": "Dataset",
+                "value": "Unavailable",
+                "icon": "dataset"
+              },
+              {
+                "label": "Confidentiality",
+                "value": "Sensitive (PII)",
+                "icon": "confidentiality"
+              }
+            ]
+          }
+        },
+        {
+          "type": "description",
+          "data": {
+            "text": "Workload management tool that helps leaders identify pressure points, test allocation scenarios, and rebalance work before teams become overloaded."
+          },
+          "visible": true
+        },
+        {
+          "type": "brief",
+          "variant": "rail",
+          "data": {
+            "title": "Case Brief",
+            "fields": [
+              {
+                "label": "Client",
+                "value": "Large Insurance Underwriter",
+                "icon": "client"
+              },
+              {
+                "label": "Country / Region",
+                "value": "USA · America",
+                "icon": "globe"
+              },
+              {
+                "label": "Duration",
+                "value": "8 Weeks",
+                "icon": "duration"
+              },
+              {
+                "label": "Outcome",
+                "icon": "outcome",
+                "values": [
+                  "15 offices → 1 dashboard",
+                  "Self-service rebalancing",
+                  "Proactive, not reactive"
+                ]
+              },
+              {
+                "label": "Technology",
+                "value": "Excel • VBA",
+                "icon": "technology"
+              },
+              {
+                "label": "Dataset",
+                "value": "Unavailable",
+                "icon": "dataset"
+              },
+              {
+                "label": "Confidentiality",
+                "value": "Sensitive (PII)",
+                "icon": "confidentiality"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "publication",
+      "component": "publication",
+      "variant": "rule",
+      "visible": true,
+      "data": {
+        "label": "Sāra Publication",
+        "edition": "Public Edition",
+        "version": "1.0",
+        "published": "Aug 2026",
+        "readTime": "15 min read"
+      }
+    },
+    {
+      "id": "executive-summary",
+      "component": "executiveSummary",
+      "variant": "executive-flow-lite",
+      "visible": true,
+      "data": {
+        "eyebrow": "Executive Summary",
+        "title": "Turning account-level effort into a proactive management tool.",
+        "subtitle": "A self-service dashboard that helped operations leaders see where workload was building up, test rebalancing scenarios and act before someone became overloaded.",
+        "pillars": [
+          {
+            "key": "challenge",
+            "label": "Challenge",
+            "icon": "people",
+            "title": "Invisible workload imbalance driving burnout & attrition.",
+            "body": "Operations spanned over 15 offices and roughly 75 managers, executives and underwriters. But the workload was assigned informally, with no shared way to compare effort across people or operarions.",
+            "points": [
+              {
+                "icon": "duration",
+                "text": "No standardized measure of 'workload' existed across operations"
+              },
+              {
+                "icon": "scales",
+                "text": "No unified view per person or account"
+              },
+              {
+                "icon": "person",
+                "text": "Lack of early warning system to rebalance proactively"
+              }
+            ]
+          },
+          {
+            "key": "solution",
+            "label": "Solution",
+            "icon": "gear",
+            "title": "Self-service dashboard built for the Team that owns it.",
+            "body": "We designed and built a workload dashboard in Excel VBA, that draws on the client's existing capacity model & benchmarks at global and local level, gives managers a visual way to see and rebalance assignments.",
+            "steps": [
+              {
+                "icon": "flow",
+                "text": "Define balanced workload"
+              },
+              {
+                "icon": "grid",
+                "text": "Tap existing capacity data"
+              },
+              {
+                "icon": "code",
+                "text": "Design & automate the dashboard"
+              },
+              {
+                "icon": "shield",
+                "text": "Stress test with people & accounts"
+              }
+            ]
+          },
+          {
+            "key": "impact",
+            "label": "Impact",
+            "icon": "chart",
+            "title": "Reactive firefighting to Proactive rebalancing.",
+            "body": "For the first time, operations leaders could see workload imbalance in one place, and act on it before it became a service or retention issue.",
+            "metrics": [
+              {
+                "icon": "duration",
+                "value": "15 offices → 1 dashboard",
+                "label": "Unified operations view"
+              },
+              {
+                "icon": "people",
+                "value": "Reactive → Proactive",
+                "label": "Workload management shift"
+              },
+              {
+                "icon": "outcome",
+                "value": "100% client owned",
+                "label": "No vendor dependency"
+              }
+            ]
+          }
+        ],
+        "bottomLine": {
+          "label": "Bottom line",
+          "icon": "star",
+          "parts": [
+            {
+              "text": "We didn't just flag where workload was imbalanced, we gave the client's own team a "
+            },
+            {
+              "text": "permanent, global and self-service",
+              "emphasis": true
+            },
+            {
+              "text": " way to see and fix it, turning a recurring pain point into an operating habit."
+            }
+          ],
+          "cta": {
+            "label": "Read full case study",
+            "target": "#challenge",
+            "icon": "document"
+          }
+        },
+        "meta": [
+          {
+            "label": "Industry",
+            "value": "Financial Services",
+            "icon": "industry"
+          },
+          {
+            "label": "Domain",
+            "value": "Insurance Underwriting",
+            "icon": "network"
+          },
+          {
+            "label": "Technology",
+            "value": "Excel • VBA",
+            "icon": "technology"
+          },
+          {
+            "label": "Duration",
+            "value": "8 Weeks",
+            "icon": "duration"
+          },
+          {
+            "label": "Client",
+            "value": "Large Insurance Underwriter",
+            "icon": "client"
+          }
+        ]
+      }
+    },
+    {
+      "id": "challenge",
+      "component": "challenge",
+      "variant": "challenge-friction-base",
+      "visible": true,
+      "data": {
+        "eyebrow": "Challenge",
+        "title": "Workload was visible in pieces, but not as a management system.",
+        "body": "Operations spanned more than 15 offices and roughly 75 managers, executives and underwriters. Account ownership and expected effort existed in the underlying Excel model, but there was no simple, shared dashboard for operations leaders to see workload distribution, identify emerging pressure points or test how changes would affect capacity.",
+        "core": {
+          "icon": "warning",
+          "label": "The Core Challenge",
+          "body": "The data needed to manage workload already existed. The gap was turning account-level effort and working hours into a practical view that leaders could use to rebalance work."
+        },
+        "points": [
+          {
+            "icon": "dataset",
+            "title": "Effort varied by account and role",
+            "body": "Workload was not simply a count of accounts. Each account carried an expected working-hour requirement by role, creating different effort profiles across assignments."
+          },
+          {
+            "icon": "people",
+            "title": "Assignments drove capacity",
+            "body": "The model needed to connect each account's required effort with the people and roles working on it to understand the resulting workload."
+          },
+          {
+            "icon": "scales",
+            "title": "No easy scenario view",
+            "body": "Operations leaders needed to test changes—not just observe the current state. Adding or removing people and accounts could materially change the workload balance."
+          },
+          {
+            "icon": "duration",
+            "title": "Rebalancing was reactive",
+            "body": "Without a practical management view, workload could build up before leaders had a clear way to identify where intervention was needed."
+          }
+        ],
+        "impact": {
+          "icon": "quote",
+          "label": "The Business Impact",
+          "body": "Leaders had less visibility into emerging overload and fewer practical ways to evaluate alternative workload allocations before acting.",
+          "metrics": [
+            {
+              "icon": "people",
+              "value": "15+",
+              "label": "offices to compare"
+            },
+            {
+              "icon": "duration",
+              "value": "Account-level",
+              "label": "effort complexity by role"
+            },
+            {
+              "icon": "scales",
+              "value": "Limited visibility",
+              "label": "in rebalancing scenarios"
+            },
+            {
+              "icon": "warning",
+              "value": "Reactive",
+              "label": "workload management"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "solution",
+      "component": "solution",
+      "variant": "solution-decision-path",
+      "visible": true,
+      "data": {
+        "eyebrow": "Solution",
+        "title": "From an existing Excel model to a self-service workload cockpit.",
+        "intro": "Rather than replacing the client's existing Excel model, we used it as the engine for a management dashboard. VBA processed the model's account-level effort, role requirements and assignments, then translated the results into a visual interface where operations leaders could inspect workload and test rebalancing scenarios.",
+        "hub": {
+          "icon": "puzzle",
+          "label": "Our Approach",
+          "body": "Turn existing capacity data into a practical decision tool without forcing the team onto a new platform."
+        },
+        "steps": [
+          {
+            "icon": "dataset",
+            "title": "Model workload at account level",
+            "body": "Used the existing Excel model to represent the working hours required for each account by role.",
+            "weight": 25,
+            "points": [
+              "Account-level effort requirements",
+              "Role-specific working hours",
+              "Current account ownership"
+            ]
+          },
+          {
+            "icon": "people",
+            "title": "Connect effort to assignments",
+            "body": "Linked the effort required by each account to the people and roles currently working on it, creating a workload view that reflected actual assignments.",
+            "weight": 25,
+            "points": [
+              "People-to-account assignments",
+              "Role-level workload",
+              "Capacity distribution"
+            ]
+          },
+          {
+            "icon": "code",
+            "title": "Automate the dashboard with VBA",
+            "body": "Built VBA logic to process the Excel model and present the resulting workload information through a dashboard, keeping the workflow inside the team's existing environment.",
+            "weight": 25,
+            "points": [
+              "Automated model processing",
+              "Dashboard generation",
+              "Self-service refresh workflow"
+            ]
+          },
+          {
+            "icon": "scales",
+            "title": "Enable scenario-based rebalancing",
+            "body": "Designed the tool so leaders could test changes to the operating model, including adding or removing people and accounts, and see how those changes affected workload distribution before making a decision.",
+            "weight": 25,
+            "points": [
+              "Add or remove people",
+              "Add or remove accounts",
+              "Compare alternative allocations"
+            ]
+          }
+        ],
+        "outcome": {
+          "icon": "outcome",
+          "label": "The Outcome",
+          "items": [
+            {
+              "icon": "chart",
+              "title": "One operating view",
+              "body": "Operations leaders could assess workload across offices from one dashboard."
+            },
+            {
+              "icon": "scales",
+              "title": "Test before changing",
+              "body": "Leaders could evaluate alternative allocations before moving people or accounts."
+            },
+            {
+              "icon": "people",
+              "title": "Self-service ownership",
+              "body": "The solution remained within the team's existing Excel environment rather than creating vendor dependency."
+            }
+          ]
+        },
+        "enablers": {
+          "icon": "gear",
+          "label": "Key Enablers",
+          "intro": "The solution combined existing business logic with lightweight automation.",
+          "items": [
+            {
+              "icon": "spreadsheet",
+              "title": "Existing Excel model",
+              "body": "Capacity & effort inputs"
+            },
+            {
+              "icon": "people",
+              "title": "Account assignments",
+              "body": "Current workload ownership"
+            },
+            {
+              "icon": "duration",
+              "title": "Role-based hours",
+              "body": "Effort calculation"
+            },
+            {
+              "icon": "code",
+              "title": "VBA",
+              "body": "Processing & automation"
+            },
+            {
+              "icon": "chart",
+              "title": "Excel dashboard",
+              "body": "Management visibility"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "impact",
+      "component": "impact",
+      "variant": "impact-scorecard",
+      "visible": true,
+      "data": {
+        "eyebrow": "Impact",
+        "title": "See imbalance earlier. Test options. Rebalance before overload.",
+        "titleHighlight": "before overload.",
+        "intro": "The dashboard changed workload management from a reactive exercise into a repeatable decision process for operations leaders.",
+        "orbit": {
+          "icon": "outcome",
+          "label": "Business Impact",
+          "body": "What changed for operations leaders.",
+          "tagline": "A clearer, more proactive way to manage workload.",
+          "showKpi": false,
+          "showPercent": false
+        },
+        "bridge": {
+          "quote": "Better visibility makes better workload decisions possible."
+        },
+        "glance": {
+          "icon": "outcome",
+          "label": "Impact at a glance",
+          "items": [
+            {
+              "icon": "chart",
+              "text": "Workload across 15+ offices became visible through one management dashboard."
+            },
+            {
+              "icon": "duration",
+              "text": "Account-level effort was considered by role rather than relying on account counts alone."
+            },
+            {
+              "icon": "scales",
+              "text": "Leaders could test adding or removing people and accounts before changing assignments."
+            },
+            {
+              "icon": "star",
+              "text": "The solution stayed within the team's existing Excel environment and remained self-service."
+            }
+          ]
+        },
+        "metrics": [
+          {
+            "icon": "people",
+            "value": "15+ Offices",
+            "label": "Unified workload view",
+            "note": "A single dashboard gave operations leaders visibility across the office network.",
+            "weight": 35,
+            "orbit": true,
+            "bridgeSlot": "top",
+            "tag": {
+              "icon": "chart",
+              "text": "Global View"
+            }
+          },
+          {
+            "icon": "duration",
+            "value": "Role-based",
+            "label": "Effort modelling",
+            "note": "Workload reflected account-level working-hour requirements by role.",
+            "weight": 30,
+            "orbit": true,
+            "bridgeSlot": "end",
+            "tag": {
+              "icon": "people",
+              "text": "More Granular"
+            }
+          },
+          {
+            "icon": "scales",
+            "value": "Scenario-ready",
+            "label": "Rebalancing decisions",
+            "note": "Leaders could test changes to people and accounts before implementing them.",
+            "weight": 35,
+            "orbit": true,
+            "bridgeSlot": "start",
+            "tag": {
+              "icon": "trend-up",
+              "text": "Proactive"
+            }
+          },
+          {
+            "icon": "evidence",
+            "value": "Evidence-based",
+            "label": "Rebalancing decisions",
+            "note": "Leaders make workload allocation decisions using a consistent view rather than relying on informal assessments",
+            "weight": 35,
+            "orbit": true,
+            "bridgeSlot": "start",
+            "tag": {
+              "icon": "dataset",
+              "text": "Data-backed"
+            }
+          }
+        ],
+        "kpis": [
+          {
+            "icon": "people",
+            "value": "15+",
+            "label": "Offices represented in one workload view."
+          },
+          {
+            "icon": "duration",
+            "value": "Account × Role",
+            "label": "Workload model used to assess effort."
+          },
+          {
+            "icon": "scales",
+            "value": "What-if",
+            "label": "Scenario testing before reallocation."
+          },
+          {
+            "icon": "code",
+            "value": "Excel + VBA",
+            "label": "Existing platform enhanced through automation."
+          }
+        ],
+        "summary": {
+          "icon": "chart",
+          "text": "Earlier visibility. Better scenarios. Proactive workload rebalancing."
+        }
+      }
+    },
+    {
+      "id": "next-step",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Could your team rebalance workload before it becomes a problem?",
+        "body": "TriSaar helps operations teams turn existing spreadsheets and business logic into practical analytics and automation tools that improve visibility, decision-making and day-to-day operations.",
+        "actions": [
+          {
+            "label": "Start a Conversation",
+            "type": "primary",
+            "target": "contactus.html"
+          },
+          {
+            "label": "View More Work",
+            "type": "secondary",
+            "target": "index.html#case-studies"
+          }
+        ]
+      }
+    }
+  ]
+}
