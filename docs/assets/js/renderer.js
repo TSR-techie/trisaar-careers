@@ -1,22 +1,24 @@
 import { ComponentRegistry } from "./component-registry.js";
 import { createElement } from "./utils.js";
-import { applyJobSeo, isClosed } from "./seo.js";
+import { applyJobSeo, isExpired } from "./seo.js";
 
 const DATA_ROOT = "./docs/assets/data/jobs";
 
-function getJobId() {
+export function getListingId() {
     const params = new URLSearchParams(window.location.search);
     const id = params.get("id");
     return id && /^[a-zA-Z0-9_-]+$/.test(id) ? id : null;
 }
 
+export async function loadListing(id) {
+    const response = await fetch(`${DATA_ROOT}/${id}.json`);
+    if (!response.ok) throw new Error(`Unable to load listing "${id}" (${response.status}).`);
+    return response.json();
+}
+
 function resolveNeighbors(jobId, jobs = []) {
     const index = jobs.indexOf(jobId);
-
-    if (index === -1) {
-        return { prevId: null, nextId: null };
-    }
-
+    if (index === -1) return { prevId: null, nextId: null };
     return {
         prevId: index > 0 ? jobs[index - 1] : null,
         nextId: index < jobs.length - 1 ? jobs[index + 1] : null
@@ -43,11 +45,9 @@ function takeHeading(root) {
 
 function clearRootKeepHeading(root) {
     const heading = takeHeading(root);
-
     Array.from(root.childNodes).forEach((child) => {
         if (child !== heading) child.remove();
     });
-
     return heading;
 }
 
@@ -64,14 +64,14 @@ function renderError(root, message) {
     });
     title.className = "case-study-error-title";
     title.id = "job-heading";
-    title.textContent = "Role not found";
+    title.textContent = "Listing not found";
 
     container.append(
         title,
         createElement("p", { className: "case-study-error-body", text: message }),
         createElement("a", {
             className: "btn btn-primary",
-            text: "See all open roles",
+            text: "See all jobs",
             attributes: { href: "jobs.html" }
         })
     );
@@ -80,14 +80,14 @@ function renderError(root, message) {
     root.append(error);
 }
 
-function renderClosedNotice(job) {
+function renderExpiredNotice(listing) {
     const notice = createElement("section", { className: "job-closed-notice" });
     const container = createElement("div", { className: "case-study-container" });
 
     container.append(
-        createElement("strong", { text: `This role closed on ${job.closingDate}.` }),
+        createElement("strong", { text: "This listing is no longer open." }),
         createElement("p", {
-            text: "Applications are no longer reviewed for this posting. Email us your CV and we will keep it on file for the next opening."
+            text: "The original posting may have been filled or withdrawn. Browse current openings for similar roles."
         }),
         createElement("a", {
             className: "btn btn-secondary",
@@ -108,32 +108,22 @@ export async function renderJob() {
         return;
     }
 
-    const id = getJobId();
+    const id = getListingId();
 
     if (!id) {
-        renderError(root, "No role was specified. Pick a role from the list of open positions.");
+        renderError(root, "No listing was specified. Pick a role from the job board.");
         return;
     }
 
     try {
-        const [jobResponse, jobs] = await Promise.all([
-            fetch(`${DATA_ROOT}/${id}.json`),
-            loadJobIndex()
-        ]);
-
-        if (!jobResponse.ok) {
-            throw new Error(`Unable to load role "${id}" (${jobResponse.status}).`);
-        }
-
-        const page = await jobResponse.json();
+        const [page, jobs] = await Promise.all([loadListing(id), loadJobIndex()]);
         const { prevId, nextId } = resolveNeighbors(id, jobs);
 
         applyJobSeo(page, id);
-
         clearRootKeepHeading(root);
 
-        if (isClosed(page.job)) {
-            root.append(renderClosedNotice(page.job));
+        if (isExpired(page.listing)) {
+            root.append(renderExpiredNotice(page.listing));
         }
 
         const context = { jobId: id, prevId, nextId };
@@ -156,6 +146,6 @@ export async function renderJob() {
         }
     } catch (error) {
         console.error(error);
-        renderError(root, error.message || `Unable to load role "${id}".`);
+        renderError(root, error.message || `Unable to load listing "${id}".`);
     }
 }

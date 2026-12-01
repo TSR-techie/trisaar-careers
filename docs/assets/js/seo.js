@@ -1,7 +1,8 @@
 /**
  * ==========================================================
- * TriSaar Careers - SEO
- * Sets per-page meta tags and injects JobPosting JSON-LD.
+ * TriSaar Careers - SEO and listing helpers
+ * Aggregated listings, so no JobPosting schema: this site is
+ * not the employer and does not accept applications.
  * ==========================================================
  */
 
@@ -18,10 +19,6 @@ function upsertMeta(selector, attribute, key, content) {
         document.head.appendChild(tag);
     }
     tag.setAttribute("content", content);
-}
-
-function setTitle(title) {
-    if (title) document.title = title;
 }
 
 function setCanonical(url) {
@@ -53,7 +50,7 @@ function absolute(path) {
 }
 
 function applyMeta(meta = {}) {
-    setTitle(meta.title);
+    if (meta.title) document.title = meta.title;
     setCanonical(absolute(meta.canonical));
     upsertMeta('meta[name="description"]', "name", "description", meta.description);
     upsertMeta('meta[name="keywords"]', "name", "keywords", (meta.keywords || []).join(", "));
@@ -65,144 +62,79 @@ function applyMeta(meta = {}) {
     upsertMeta('meta[property="og:type"]', "property", "og:type", "article");
 }
 
-const EMPLOYMENT_TYPES = {
-    "full-time": "FULL_TIME",
-    "part-time": "PART_TIME",
-    "internship": "INTERN",
-    "contract": "CONTRACTOR",
-    "temporary": "TEMPORARY"
-};
+const DAY = 24 * 60 * 60 * 1000;
 
-function employmentType(value = "") {
-    return EMPLOYMENT_TYPES[String(value).toLowerCase()] || "OTHER";
+export const FRESHNESS_BUCKETS = ["Last 24 hours", "Last 7 days", "Last 30 days"];
+
+export function daysSince(dateString) {
+    if (!dateString) return Infinity;
+    const then = new Date(`${dateString}T00:00:00+05:30`).getTime();
+    if (Number.isNaN(then)) return Infinity;
+    return (Date.now() - then) / DAY;
 }
 
-function jobLocation(job = {}) {
-    return {
-        "@type": "Place",
-        address: {
-            "@type": "PostalAddress",
-            addressLocality: job.city || "India",
-            addressRegion: job.region || "",
-            addressCountry: "IN"
-        }
-    };
+export function freshnessBucket(item) {
+    const days = daysSince(item.addedDate || item.postedDate);
+    if (days <= 1) return "Last 24 hours";
+    if (days <= 7) return "Last 7 days";
+    return "Last 30 days";
 }
 
-function baseSalary(job = {}) {
-    const salary = job.salary || {};
-    if (!salary.min) return undefined;
-    return {
-        "@type": "MonetaryAmount",
-        currency: salary.currency || "INR",
-        value: {
-            "@type": "QuantitativeValue",
-            minValue: salary.min,
-            maxValue: salary.max || salary.min,
-            unitText: salary.unit || "YEAR"
-        }
-    };
+export function salaryBucket(item) {
+    const min = Number(item.salaryMinLpa || 0);
+    const band = String(item.salaryBand || "");
+    if (!min || /not disclosed/i.test(band)) return "Not disclosed";
+    if (min < 6) return "Under 6 LPA";
+    if (min < 10) return "6-10 LPA";
+    if (min < 15) return "10-15 LPA";
+    if (min < 25) return "15-25 LPA";
+    return "25+ LPA";
 }
 
-function buildJobPosting(page = {}) {
-    const job = page.job || {};
-    const meta = page.meta || {};
-    const isRemote = String(job.workMode || "").toLowerCase() === "remote";
-
-    const posting = {
-        "@context": "https://schema.org",
-        "@type": "JobPosting",
-        title: job.title,
-        description: meta.description,
-        datePosted: job.postedDate,
-        validThrough: job.closingDate ? `${job.closingDate}T23:59:59+05:30` : undefined,
-        employmentType: employmentType(job.employmentType),
-        identifier: {
-            "@type": "PropertyValue",
-            name: "TriSaar Consulting",
-            value: job.reqId || job.id
-        },
-        hiringOrganization: {
-            "@type": "Organization",
-            name: "TriSaar Consulting",
-            sameAs: config().siteOrigin
-        },
-        industry: "Business Analytics, Automation and AI Consulting",
-        directApply: true,
-        url: absolute(meta.canonical)
-    };
-
-    if (isRemote) {
-        posting.jobLocationType = "TELECOMMUTE";
-        posting.applicantLocationRequirements = { "@type": "Country", name: "India" };
-    } else {
-        posting.jobLocation = jobLocation(job);
-    }
-
-    const salary = baseSalary(job);
-    if (salary) posting.baseSalary = salary;
-
-    Object.keys(posting).forEach((key) => {
-        if (posting[key] === undefined || posting[key] === null || posting[key] === "") {
-            delete posting[key];
-        }
-    });
-
-    return posting;
-}
-
-function isClosed(job = {}) {
-    if (!job.closingDate) return false;
-    const closing = new Date(`${job.closingDate}T23:59:59+05:30`);
-    return !Number.isNaN(closing.getTime()) && closing.getTime() < Date.now();
+export function isExpired(item) {
+    return String(item.status || "open").toLowerCase() !== "open";
 }
 
 export function applyJobSeo(page, id) {
     const meta = page.meta || {};
+    const listing = page.listing || {};
     applyMeta(meta);
 
-    if (isClosed(page.job)) {
+    if (isExpired(listing)) {
         const robots = document.head.querySelector('meta[name="robots"]');
         if (robots) robots.setAttribute("content", "noindex, follow");
-        return;
     }
 
-    injectJsonLd("job-posting-schema", buildJobPosting(page));
-
-    const breadcrumb = {
+    injectJsonLd("job-breadcrumb-schema", {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Careers", item: absolute("index.html") },
-            { "@type": "ListItem", position: 2, name: "Open Roles", item: absolute("jobs.html") },
-            { "@type": "ListItem", position: 3, name: (page.job || {}).title || id }
+            { "@type": "ListItem", position: 1, name: "TriSaar Careers", item: absolute("index.html") },
+            { "@type": "ListItem", position: 2, name: "All jobs", item: absolute("jobs.html") },
+            { "@type": "ListItem", position: 3, name: `${listing.title} at ${listing.company}` }
         ]
-    };
-    injectJsonLd("job-breadcrumb-schema", breadcrumb);
+    });
 }
 
 export function applyJobsIndexSeo(jobs = []) {
     const origin = config().siteOrigin || "";
-    const meta = {
-        title: "Open Roles | TriSaar Consulting Careers",
-        description: "Open positions at TriSaar Consulting across analytics, automation and AI. Filter roles by department, location, work mode and experience level.",
+    applyMeta({
+        title: "All jobs | TriSaar Careers",
+        description: "Browse curated job openings across analytics, automation, AI and operations. Filter by role, location, work mode, experience, salary and company.",
         canonical: `${origin}/jobs.html`,
         ogImage: `${origin}/docs/assets/images/Social-preview.png`
-    };
-    applyMeta(meta);
+    });
 
     injectJsonLd("jobs-itemlist-schema", {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        name: "Open roles at TriSaar Consulting",
+        name: "Curated job openings",
         numberOfItems: jobs.length,
         itemListElement: jobs.map((job, index) => ({
             "@type": "ListItem",
             position: index + 1,
-            name: job.title,
+            name: `${job.title} at ${job.company}`,
             url: `${origin}/job.html?id=${encodeURIComponent(job.id)}`
         }))
     });
 }
-
-export { isClosed };

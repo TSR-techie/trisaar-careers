@@ -1,6 +1,7 @@
 # trisaar-careers
 
-Careers site for TriSaar Consulting: open roles in business analytics, automation and AI.
+A curated job board. Listings are found and summarised by hand, and every one links out to the
+original posting. The site does not collect CVs, does not take fees, and is not the employer.
 
 Live: https://tsr-techie.github.io/trisaar-careers/
 
@@ -8,50 +9,39 @@ Live: https://tsr-techie.github.io/trisaar-careers/
 
 | File | Purpose |
 |---|---|
-| `index.html` | Careers landing page. Pulls the three newest open roles. |
-| `jobs.html` | All open roles with filters (department, location, work mode, employment type). |
-| `job.html?id=job-0001` | Role detail page, rendered from JSON. |
-| `privacy-policy.html` | Retained for candidate data handling. |
+| `index.html` | Landing: what the board is, how it works, latest roles, Support the website (UPI). |
+| `jobs.html` | All listings with eight filters and a search box. |
+| `job.html?id=job-0001` | One listing: summary, details, skills, link to the source. |
+| `apply.html?id=job-0001` | Interstitial. Explains that the employer handles the application, then continues to the source. |
+| `privacy-policy.html` | Privacy policy. |
 
-## How the data works
+## Adding a listing
 
-Everything is JSON. No build step, no database.
+Everything is JSON, no build step.
 
-```
-docs/assets/data/jobs/
-  jobs-catalog.json   <- one object per role: what the cards and filters read
-  jobs-index.json     <- array of role ids, used for prev/next navigation
-  job-0001.json       <- full detail: meta + job + sections[]
-  _template.json      <- blank role to copy
-```
+1. Copy `docs/assets/data/jobs/_template.json` to `job-0009.json`, edit `meta`, `listing` and `sections`.
+2. Add the card fields to `docs/assets/data/jobs/jobs-catalog.json`.
+3. Add `"job-0009"` to `docs/assets/data/jobs/jobs-index.json`.
+4. Add the URL to `sitemap.xml`.
+5. Commit. Pages redeploys in about a minute.
 
-### Adding a role
-
-1. Copy `_template.json` to `job-0005.json` and edit `meta`, `job` and `sections`.
-2. Add the role's card fields to `jobs-catalog.json`.
-3. Add `"job-0005"` to `jobs-index.json`.
-4. Commit. Pages redeploys automatically.
-
-### Fields that drive behaviour
+### Fields that drive the site
 
 | Field | Effect |
 |---|---|
-| `job.postedDate` | Sort order ("Newest first") |
-| `job.closingDate` | Role disappears from listings after this date and the detail page shows a closed notice |
-| `job.workMode` | `Remote` produces `jobLocationType: TELECOMMUTE` in the JobPosting schema |
-| `job.salary` | Feeds `baseSalary` in the schema. Remove it if you do not publish pay |
-| `job.applyEmail` / `applyUrl` | The Apply buttons |
+| `listing.sourceUrl` | Where the Apply button sends people. Opens in a new tab with `rel="noopener noreferrer nofollow"`. |
+| `listing.sourceSite` | Shown as "via LinkedIn" and in the interstitial. |
+| `listing.addedDate` | Drives "Recently added" sort and the freshness filter (24h / 7d / 30d). |
+| `listing.status` | Anything other than `open` hides the listing and shows a closed notice on the detail page. |
+| `salaryMinLpa` | Drives the salary filter buckets. Use `0` and set `salaryBand` to "Not disclosed" when pay is not published. |
+| `listing.reportUrl` | The "Report this listing" mailto. |
 
-## Apply flow
+## Support the website (UPI)
 
-Applications go by email to `trisaarconsulting@outlook.com` with a prefilled subject of
-`Application - <role> (<reqId>)`. To change the address, update `applyUrl` in each role JSON,
-`docs/assets/js/config.js`, and the navbar/footer partials.
+The QR image and UPI ID are placeholders. Replace both before publishing:
 
-## SEO
-
-`docs/assets/js/seo.js` injects `JobPosting` structured data per role, which is what puts postings
-into Google's job listings. Closed roles are set to `noindex` automatically.
+1. Put your QR PNG at `docs/assets/images/upi-qr.png`.
+2. Set `upiId` and `upiName` in `docs/assets/js/config.js`.
 
 ## Local preview
 
@@ -59,5 +49,9 @@ into Google's job listings. Closed roles are set to `noindex` automatically.
 python -m http.server 8000
 ```
 
-Then open http://localhost:8000/. The pages fetch JSON, so opening the files directly with
-`file://` will not work.
+Then open http://localhost:8000/. Pages fetch JSON, so `file://` will not work.
+
+## Before going live
+
+The eight listings shipped in `docs/assets/data/jobs/` are **sample data**: the companies are
+fictional and every `sourceUrl` points at `example.com`. Replace them with real listings.

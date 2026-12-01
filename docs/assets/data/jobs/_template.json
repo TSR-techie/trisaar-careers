@@ -2,51 +2,47 @@
   "schemaVersion": "1.0",
   "meta": {
     "id": "job-9999",
-    "title": "Data Analyst | TriSaar Consulting Careers",
-    "description": "Turn messy operational data into decision-ready reporting for clients across energy, financial services and industrial goods.",
+    "title": "Role title at Company | TriSaar Careers",
+    "description": "A reporting role inside a mid-sized analytics team: own the dashboards that leadership uses for weekly reviews, work from messy Excel and warehouse data, and turn questions into defined metrics.",
     "keywords": [
       "Data Analyst",
-      "Power BI",
+      "Northwind Analytics",
+      "Bengaluru, India",
+      "Data & Analytics",
       "SQL",
-      "Bengaluru",
-      "Analytics Jobs"
+      "Power BI",
+      "Excel"
     ],
-    "author": "TriSaar Consulting",
+    "author": "TriSaar Careers",
     "themeColor": "#B91C1C",
     "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0001",
     "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
     "robots": "index, follow"
   },
-  "job": {
+  "listing": {
     "id": "job-9999",
-    "reqId": "TSR-2026-014",
-    "title": "Role title here",
-    "department": "Analytics",
+    "title": "Data Analyst",
+    "company": "Northwind Analytics",
+    "function": "Data & Analytics",
     "location": "Bengaluru, India",
     "city": "Bengaluru",
     "region": "Karnataka",
     "workMode": "Hybrid",
+    "experienceLevel": "1-3 years",
     "employmentType": "Full-time",
-    "seniority": "Mid level",
-    "experience": "2-4 years",
-    "salary": {
-      "text": "8-14 LPA",
-      "min": 800000,
-      "max": 1400000,
-      "currency": "INR",
-      "unit": "YEAR"
-    },
-    "postedDate": "2026-11-18",
-    "closingDate": "2027-01-15",
-    "openings": 2,
-    "skills": [
+    "salaryBand": "8-14 LPA",
+    "sourceSite": "LinkedIn",
+    "sourceUrl": "https://example.com/jobs/northwind-data-analyst",
+    "postedDate": "2026-11-26",
+    "addedDate": "2026-11-28",
+    "tags": [
       "SQL",
       "Power BI",
-      "Excel",
-      "Python"
+      "Excel"
     ],
-    "applyEmail": "trisaarconsulting@outlook.com",
-    "applyUrl": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Data%20Analyst%20%28TSR-2026-014%29"
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0001",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20Northwind%20Analytics%20%28job-0001%29"
   },
   "sections": [
     {
@@ -56,34 +52,34 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Analytics",
-          "Full-time",
-          "Hybrid"
+          "Data & Analytics",
+          "Hybrid",
+          "Full-time"
         ],
-        "identity": "TSR-2026-014",
-        "title": "Role title here",
-        "subtitle": "Bengaluru, India | Hybrid | 2-4 years",
-        "description": "You will own the reporting layer for two to three client engagements: profiling source data, building models, and shipping dashboards that leadership actually uses. Expect direct client calls, short delivery cycles, and a lot of Excel-to-SQL translation.",
+        "identity": "Company name",
+        "title": "Role title",
+        "subtitle": "Bengaluru, India | 1-3 years | 8-14 LPA",
+        "description": "A reporting role inside a mid-sized analytics team: own the dashboards that leadership uses for weekly reviews, work from messy Excel and warehouse data, and turn questions into defined metrics.",
         "actions": [
           {
-            "label": "Apply for this role",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Data%20Analyst%20%28TSR-2026-014%29",
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-9999",
             "type": "primary",
-            "icon": "mail"
+            "icon": "external"
           },
           {
-            "label": "See all open roles",
-            "target": "jobs.html",
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20Northwind%20Analytics%20%28job-0001%29",
             "type": "secondary"
           }
         ],
         "brief": {
-          "title": "Role Brief",
+          "title": "Listing Details",
           "fields": [
             {
-              "label": "Department",
-              "value": "Analytics",
-              "icon": "grid"
+              "label": "Company",
+              "value": "Northwind Analytics",
+              "icon": "building"
             },
             {
               "label": "Location",
@@ -96,91 +92,69 @@
               "icon": "network"
             },
             {
+              "label": "Experience",
+              "value": "1-3 years",
+              "icon": "duration"
+            },
+            {
               "label": "Employment",
               "value": "Full-time",
               "icon": "person"
             },
             {
-              "label": "Experience",
-              "value": "2-4 years",
-              "icon": "duration"
-            },
-            {
-              "label": "Compensation",
+              "label": "Salary",
               "value": "8-14 LPA",
               "icon": "trend-up"
             },
             {
               "label": "Posted",
-              "value": "2026-11-18",
+              "value": "2026-11-26",
               "icon": "document"
             },
             {
-              "label": "Apply by",
-              "value": "2027-01-15",
+              "label": "Added to board",
+              "value": "2026-11-28",
               "icon": "calendar"
             },
             {
-              "label": "Openings",
-              "value": "2",
-              "icon": "people"
+              "label": "Source",
+              "value": "LinkedIn",
+              "icon": "external"
             }
           ]
         }
       }
     },
     {
-      "id": "responsibilities",
+      "id": "snapshot",
       "component": "executiveSummary",
       "variant": "split",
       "visible": true,
       "data": {
-        "eyebrow": "Responsibilities",
-        "title": "What you'll do",
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
         "paragraphs": [],
         "highlights": [
-          "Profile and clean client datasets across Excel, CSV and database exports.",
-          "Build and maintain Power BI dashboards with documented measures and refresh logic.",
-          "Translate an ambiguous business question into a defined metric and a testable query.",
-          "Write SQL and Python scripts that replace recurring manual reporting work.",
-          "Present findings to client stakeholders and defend the numbers in review calls."
+          "2-4 years of SQL and dashboarding experience expected",
+          "Power BI is the primary tool; Excel and Python used alongside",
+          "Hybrid, two days a week in the Bengaluru office",
+          "Salary band published at 8-14 LPA"
         ]
       }
     },
     {
-      "id": "requirements",
+      "id": "skills",
       "component": "executiveSummary",
       "variant": "split",
       "visible": true,
       "data": {
-        "eyebrow": "Requirements",
-        "title": "What we're looking for",
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
         "paragraphs": [],
         "highlights": [
-          "2-4 years in analytics, consulting, or an operations reporting role.",
-          "Strong SQL: joins, window functions, and query performance awareness.",
-          "Power BI or Tableau at a level where you can build without a template.",
-          "Advanced Excel, including Power Query and structured models.",
-          "Clear written English; you will document your own work.",
-          "Comfortable working from a client brief that is not fully specified."
-        ]
-      }
-    },
-    {
-      "id": "offer",
-      "component": "executiveSummary",
-      "variant": "split",
-      "visible": true,
-      "data": {
-        "eyebrow": "What we offer",
-        "title": "Why this role",
-        "paragraphs": [],
-        "highlights": [
-          "Direct client exposure from month one, not after a year of shadowing.",
-          "A structured review cycle with a named mentor and a written growth plan.",
-          "Hybrid working: two days a week in the Bengaluru office.",
-          "Certification budget for Power BI, Azure or Databricks.",
-          "Health cover for you and dependants."
+          "SQL",
+          "Power BI",
+          "Excel"
         ]
       }
     },
@@ -190,17 +164,17 @@
       "variant": "centered",
       "visible": true,
       "data": {
-        "title": "Apply for Data Analyst",
-        "body": "Send your CV to trisaarconsulting@outlook.com with the subject line \"Application - Data Analyst (TSR-2026-014)\". Shortlisted candidates hear back within a week. Applications close on 2027-01-15.",
+        "title": "Apply on LinkedIn",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Northwind Analytics handles your application. If the link is dead, use Report this listing.",
         "actions": [
           {
-            "label": "Email your application",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Data%20Analyst%20%28TSR-2026-014%29",
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0001",
             "type": "primary"
           },
           {
-            "label": "Back to open roles",
-            "target": "jobs.html",
+            "label": "Support this website",
+            "target": "index.html#support",
             "type": "secondary"
           }
         ]

@@ -1,39 +1,60 @@
 import { createElement } from "./utils.js";
 import { icon } from "./icons.js";
-import { applyJobsIndexSeo, isClosed } from "./seo.js";
+import {
+    applyJobsIndexSeo,
+    freshnessBucket,
+    salaryBucket,
+    FRESHNESS_BUCKETS,
+    isExpired
+} from "./seo.js";
 
 const DEFAULT_FILTERS = {
     q: "",
-    department: [],
+    function: [],
     location: [],
     workMode: [],
+    experienceLevel: [],
     employmentType: [],
+    salary: [],
+    company: [],
+    freshness: [],
     sort: "newest"
 };
 
+const SALARY_BUCKETS = ["Under 6 LPA", "6-10 LPA", "10-15 LPA", "15-25 LPA", "25+ LPA", "Not disclosed"];
+
 const SORT_OPTIONS = [
-    ["newest", "Newest first"],
-    ["closing", "Closing soon"],
-    ["title", "Title A-Z"]
+    ["newest", "Recently added"],
+    ["posted", "Newest posted"],
+    ["salary", "Salary high to low"],
+    ["company", "Company A-Z"]
 ];
 
-const DEPARTMENT_ICONS = {
-    Analytics: "grid",
-    Automation: "network",
-    AI: "circuit",
-    Delivery: "people"
+const FUNCTION_ICONS = {
+    "Data & Analytics": "chart",
+    "Business Intelligence": "grid",
+    "Automation": "flow",
+    "AI & ML": "circuit",
+    "Operations": "workstation",
+    "Consulting": "people"
 };
 
 function blankFilters() {
     return {
         q: "",
-        department: [],
+        function: [],
         location: [],
         workMode: [],
+        experienceLevel: [],
         employmentType: [],
+        salary: [],
+        company: [],
+        freshness: [],
         sort: DEFAULT_FILTERS.sort
     };
 }
+
+const LIST_KEYS = ["function", "location", "workMode", "experienceLevel", "employmentType", "salary", "company", "freshness"];
 
 function asList(value) {
     return Array.isArray(value) ? value : value ? [value] : [];
@@ -65,15 +86,16 @@ function summaryLabel(allLabel, selected) {
 function haystack(item) {
     return [
         item.title,
+        item.company,
         item.summary,
-        item.reqId,
-        item.department,
+        item.function,
         item.location,
         item.workMode,
+        item.experienceLevel,
         item.employmentType,
-        item.seniority,
-        item.experience,
-        ...(item.skills || [])
+        item.salaryBand,
+        item.sourceSite,
+        ...(item.tags || [])
     ].join(" ").toLowerCase();
 }
 
@@ -86,27 +108,29 @@ function readListParam(params, key) {
 
 function readFiltersFromUrl() {
     const params = new URLSearchParams(window.location.search);
-    return {
-        q: params.get("q") || "",
-        department: readListParam(params, "department"),
-        location: readListParam(params, "location"),
-        workMode: readListParam(params, "workMode"),
-        employmentType: readListParam(params, "employmentType"),
-        sort: params.get("sort") || DEFAULT_FILTERS.sort
-    };
+    const filters = { q: params.get("q") || "", sort: params.get("sort") || DEFAULT_FILTERS.sort };
+    LIST_KEYS.forEach((key) => {
+        filters[key] = readListParam(params, key);
+    });
+    return filters;
 }
 
 function writeFiltersToUrl(filters) {
     const params = new URLSearchParams();
     if (filters.q) params.set("q", filters.q);
-    ["department", "location", "workMode", "employmentType"].forEach((key) => {
+    LIST_KEYS.forEach((key) => {
         if (filters[key]?.length) params.set(key, filters[key].join(","));
     });
     if (filters.sort && filters.sort !== DEFAULT_FILTERS.sort) params.set("sort", filters.sort);
 
     const query = params.toString();
-    const url = `${window.location.pathname}${query ? `?${query}` : ""}`;
-    window.history.replaceState(null, "", url);
+    window.history.replaceState(null, "", `${window.location.pathname}${query ? `?${query}` : ""}`);
+}
+
+function facetValue(item, key) {
+    if (key === "salary") return salaryBucket(item);
+    if (key === "freshness") return freshnessBucket(item);
+    return item[key];
 }
 
 function filterJobs(jobs, filters) {
@@ -114,37 +138,35 @@ function filterJobs(jobs, filters) {
 
     return jobs.filter((item) => {
         if (query && !haystack(item).includes(query)) return false;
-        if (filters.department?.length && !filters.department.includes(item.department)) return false;
-        if (filters.location?.length && !filters.location.includes(item.location)) return false;
-        if (filters.workMode?.length && !filters.workMode.includes(item.workMode)) return false;
-        if (filters.employmentType?.length && !filters.employmentType.includes(item.employmentType)) return false;
+
+        for (const key of LIST_KEYS) {
+            const selected = filters[key];
+            if (!selected?.length) continue;
+            if (!selected.includes(facetValue(item, key))) return false;
+        }
+
         return true;
     });
 }
 
 function sortJobs(jobs, sort) {
     const copy = [...jobs];
-    if (sort === "title") return copy.sort((a, b) => a.title.localeCompare(b.title));
-    if (sort === "closing") return copy.sort((a, b) => String(a.closingDate || "9999").localeCompare(String(b.closingDate || "9999")));
-    return copy.sort((a, b) => String(b.postedDate || "").localeCompare(String(a.postedDate || "")));
+    if (sort === "company") return copy.sort((a, b) => String(a.company).localeCompare(String(b.company)));
+    if (sort === "salary") return copy.sort((a, b) => Number(b.salaryMinLpa || 0) - Number(a.salaryMinLpa || 0));
+    if (sort === "posted") return copy.sort((a, b) => String(b.postedDate || "").localeCompare(String(a.postedDate || "")));
+    return copy.sort((a, b) => String(b.addedDate || "").localeCompare(String(a.addedDate || "")));
 }
 
 function wrapDropdown(allLabel, name, selected, panel) {
     const selectedList = asList(selected);
     const details = createElement("details", {
         className: `case-index-dropdown${selectedList.length ? " is-active" : ""}`,
-        attributes: {
-            "data-name": name,
-            "data-all-label": allLabel
-        }
+        attributes: { "data-name": name, "data-all-label": allLabel }
     });
 
     const summary = createElement("summary", { className: "case-index-dropdown-toggle" });
     summary.append(
-        createElement("span", {
-            className: "case-index-dropdown-label",
-            text: summaryLabel(allLabel, selectedList)
-        }),
+        createElement("span", { className: "case-index-dropdown-label", text: summaryLabel(allLabel, selectedList) }),
         icon("chevron-up", "case-index-dropdown-caret")
     );
 
@@ -169,9 +191,7 @@ function syncDropdownSummary(dropdown) {
 
 function renderCheckbox(name, value, label, checked) {
     const wrap = createElement("label", { className: "case-index-check" });
-    const input = createElement("input", {
-        attributes: { type: "checkbox", name, value }
-    });
+    const input = createElement("input", { attributes: { type: "checkbox", name, value } });
     input.checked = Boolean(checked);
     wrap.append(input, createElement("span", { text: label }));
     return wrap;
@@ -208,42 +228,37 @@ function renderIndexTitle(heading) {
     });
     title.className = "case-index-title";
     title.id = "jobs-index-heading";
-    title.innerHTML = 'Build Systems That Change How Business Runs. <span class="impact-title-accent">Join TriSaar.</span>';
+    title.innerHTML = 'Every Open Role, <span class="impact-title-accent">One Board.</span>';
     return title;
 }
 
 function renderHero(jobs, heading) {
-    const departments = uniqueSorted(jobs.map((item) => item.department));
-    const locations = uniqueSorted(jobs.map((item) => item.location));
+    const companies = uniqueSorted(jobs.map((item) => item.company));
+    const functions = uniqueSorted(jobs.map((item) => item.function));
     const hero = createElement("section", { className: "case-index-hero" });
     const wrap = createElement("div", { className: "container case-index-hero-inner" });
     const copy = createElement("div", { className: "case-index-hero-copy" });
 
     copy.append(
-        createElement("span", { className: "section-label", text: "Careers" }),
+        createElement("span", { className: "section-label", text: "Job board" }),
         renderIndexTitle(heading),
         createElement("p", {
             className: "case-index-lede",
-            text: "Open roles across analytics, automation and AI. Filter by department, location, work mode and employment type to find the one that fits how you want to work."
+            text: "Hand-picked openings from other companies, each linked to the original posting. Filter by role, location, work mode, experience, salary and company. Applications always happen on the employer's site."
         })
     );
 
     const stats = createElement("div", { className: "case-index-stats" });
-    const tiles = [
-        { icon: "grid", value: String(jobs.length), label: jobs.length === 1 ? "Open Role" : "Open Roles" },
-        { icon: "network", value: String(departments.length), label: "Departments" },
-        { icon: "globe", value: String(locations.length), label: "Locations" },
-        { icon: "person", value: "Direct", label: "Client Exposure" }
-    ];
-
-    tiles.forEach((tile) => {
+    [
+        { icon: "grid", value: String(jobs.length), label: jobs.length === 1 ? "Open role" : "Open roles" },
+        { icon: "building", value: String(companies.length), label: "Companies" },
+        { icon: "chart", value: String(functions.length), label: "Role areas" },
+        { icon: "heart", value: "Free", label: "No fees, ever" }
+    ].forEach((tile) => {
         const item = createElement("div", { className: "case-index-stat" });
         item.append(icon(tile.icon, "case-index-stat-icon"));
         const block = createElement("div");
-        block.append(
-            createElement("strong", { text: tile.value }),
-            createElement("span", { text: tile.label })
-        );
+        block.append(createElement("strong", { text: tile.value }), createElement("span", { text: tile.label }));
         item.append(block);
         stats.append(item);
     });
@@ -255,7 +270,7 @@ function renderHero(jobs, heading) {
 
 function renderFilters(jobs, filters) {
     const bar = createElement("form", {
-        className: "case-index-filters",
+        className: "case-index-filters jobs-filters",
         attributes: { id: "jobs-index-filters" }
     });
 
@@ -265,25 +280,25 @@ function renderFilters(jobs, filters) {
         attributes: {
             type: "search",
             name: "q",
-            placeholder: "Search roles, skills or locations...",
+            placeholder: "Search role, company, skill or city...",
             value: filters.q,
-            "aria-label": "Search roles"
+            "aria-label": "Search jobs"
         }
     }));
 
-    const controls = createElement("div", { className: "case-index-filter-controls" });
+    const controls = createElement("div", { className: "case-index-filter-controls jobs-filter-controls" });
     controls.append(
-        renderFilterGroup("All Departments", "department", uniqueSorted(jobs.map((item) => item.department)), filters.department),
+        renderFilterGroup("All Roles", "function", uniqueSorted(jobs.map((item) => item.function)), filters.function),
         renderFilterGroup("All Locations", "location", uniqueSorted(jobs.map((item) => item.location)), filters.location),
         renderFilterGroup("All Work Modes", "workMode", uniqueSorted(jobs.map((item) => item.workMode)), filters.workMode),
-        renderFilterGroup("All Employment Types", "employmentType", uniqueSorted(jobs.map((item) => item.employmentType)), filters.employmentType)
+        renderFilterGroup("All Experience", "experienceLevel", uniqueSorted(jobs.map((item) => item.experienceLevel)), filters.experienceLevel),
+        renderFilterGroup("All Employment Types", "employmentType", uniqueSorted(jobs.map((item) => item.employmentType)), filters.employmentType),
+        renderFilterGroup("All Salaries", "salary", SALARY_BUCKETS, filters.salary),
+        renderFilterGroup("All Companies", "company", uniqueSorted(jobs.map((item) => item.company)), filters.company),
+        renderFilterGroup("Any Time", "freshness", FRESHNESS_BUCKETS, filters.freshness)
     );
 
-    const reset = createElement("button", {
-        className: "case-index-reset",
-        text: "Reset",
-        attributes: { type: "reset" }
-    });
+    const reset = createElement("button", { className: "case-index-reset", text: "Reset", attributes: { type: "reset" } });
     const apply = createElement("button", {
         className: "btn btn-primary case-index-apply",
         text: "Apply Filters",
@@ -294,27 +309,20 @@ function renderFilters(jobs, filters) {
     return bar;
 }
 
-function renderDepartmentChips(jobs, selected) {
+function renderFunctionChips(jobs, selected) {
     const selectedList = asList(selected);
     const counts = jobs.reduce((map, item) => {
-        if (!item.department) return map;
-        map[item.department] = (map[item.department] || 0) + 1;
+        if (!item.function) return map;
+        map[item.function] = (map[item.function] || 0) + 1;
         return map;
     }, {});
 
     const row = createElement("div", { className: "case-index-industries" });
-    row.append(createElement("span", {
-        className: "case-index-industries-label",
-        text: "Browse by department"
-    }));
+    row.append(createElement("span", { className: "case-index-industries-label", text: "Browse by role" }));
 
-    const scroller = createElement("div", {
-        className: "case-index-industry-list",
-        attributes: { role: "list" }
-    });
-
+    const scroller = createElement("div", { className: "case-index-industry-list", attributes: { role: "list" } });
     const chips = [
-        { value: "", label: "All Roles", count: jobs.length, active: !selectedList.length },
+        { value: "", label: "All roles", count: jobs.length, active: !selectedList.length },
         ...Object.entries(counts).map(([label, count]) => ({
             value: label,
             label,
@@ -326,10 +334,10 @@ function renderDepartmentChips(jobs, selected) {
     chips.forEach((chip) => {
         const button = createElement("button", {
             className: `case-index-chip${chip.active ? " is-active" : ""}`,
-            attributes: { type: "button", role: "listitem", "data-department": chip.value }
+            attributes: { type: "button", role: "listitem", "data-function": chip.value }
         });
         button.append(
-            icon(DEPARTMENT_ICONS[chip.label] || "grid", "case-index-chip-icon"),
+            icon(FUNCTION_ICONS[chip.label] || "grid", "case-index-chip-icon"),
             createElement("span", { text: chip.label }),
             createElement("em", { text: String(chip.count) })
         );
@@ -349,16 +357,24 @@ function renderCard(item) {
     const body = createElement("div", { className: "case-index-card-body" });
 
     const tags = createElement("div", { className: "case-index-card-tags" });
-    [item.department, item.workMode, item.employmentType].filter(Boolean).forEach((tag, index) => {
+    [item.function, item.workMode].filter(Boolean).forEach((tag, index) => {
         tags.append(createElement("span", {
             className: `case-index-tag${index === 0 ? "" : " case-index-tag--muted"}`,
             text: tag
         }));
     });
 
+    const company = createElement("p", { className: "job-card-company" });
+    company.append(
+        icon("building", "job-card-company-icon"),
+        createElement("span", { text: item.company }),
+        createElement("span", { className: "job-card-source", text: `via ${item.sourceSite}` })
+    );
+
     body.append(
         tags,
         createElement("h2", { className: "case-index-card-title", text: item.title }),
+        company,
         createElement("p", { className: "case-index-card-summary", text: item.summary })
     );
 
@@ -368,7 +384,7 @@ function renderCard(item) {
     location.append(createElement("span", { text: item.location || "" }));
 
     const caps = createElement("div", { className: "case-index-card-caps" });
-    [item.experience, item.salaryText].filter(Boolean).forEach((text) => {
+    [item.experienceLevel, item.salaryBand].filter(Boolean).forEach((text) => {
         caps.append(createElement("span", { className: "case-index-tag case-index-tag--muted", text }));
     });
 
@@ -389,7 +405,7 @@ function renderResults(items, sort) {
     sortWrap.append(createElement("span", { text: "Sort by" }));
     const select = createElement("select", {
         className: "case-index-select",
-        attributes: { name: "sort", "aria-label": "Sort roles" }
+        attributes: { name: "sort", "aria-label": "Sort jobs" }
     });
     SORT_OPTIONS.forEach(([value, label]) => select.append(new Option(label, value)));
     select.value = sort;
@@ -400,7 +416,7 @@ function renderResults(items, sort) {
     if (!items.length) {
         section.append(createElement("p", {
             className: "case-index-empty",
-            text: "No open roles match these filters. Reset to see every role, or email us your CV for future openings."
+            text: "No roles match these filters. Reset to see every listing, or tell us what you are looking for and we will keep an eye out."
         }));
         return section;
     }
@@ -413,14 +429,11 @@ function renderResults(items, sort) {
 
 function readForm(form, sort) {
     const data = new FormData(form);
-    return {
-        q: String(data.get("q") || "").trim(),
-        department: data.getAll("department").filter(Boolean),
-        location: data.getAll("location").filter(Boolean),
-        workMode: data.getAll("workMode").filter(Boolean),
-        employmentType: data.getAll("employmentType").filter(Boolean),
-        sort
-    };
+    const filters = { q: String(data.get("q") || "").trim(), sort };
+    LIST_KEYS.forEach((key) => {
+        filters[key] = data.getAll(key).filter(Boolean);
+    });
+    return filters;
 }
 
 async function loadCatalog() {
@@ -428,7 +441,7 @@ async function loadCatalog() {
     if (!response.ok) throw new Error("Unable to load the jobs catalog.");
     const data = await response.json();
     const jobs = Array.isArray(data.jobs) ? data.jobs : [];
-    return jobs.filter((job) => !isClosed(job));
+    return jobs.filter((job) => !isExpired(job));
 }
 
 function renderPage(root, jobs, filters) {
@@ -441,7 +454,7 @@ function renderPage(root, jobs, filters) {
 
     const body = createElement("div", { className: "container case-index-body" });
     const form = renderFilters(jobs, filters);
-    body.append(form, renderDepartmentChips(jobs, filters.department), renderResults(visible, filters.sort));
+    body.append(form, renderFunctionChips(jobs, filters.function), renderResults(visible, filters.sort));
     shell.append(body);
     root.append(shell);
 
@@ -503,11 +516,11 @@ function renderPage(root, jobs, filters) {
         renderPage(root, jobs, next);
     });
 
-    body.querySelectorAll("[data-department]").forEach((chip) => {
+    body.querySelectorAll("[data-function]").forEach((chip) => {
         chip.addEventListener("click", () => {
             const next = {
                 ...readForm(form, sortSelect?.value || filters.sort),
-                department: toggleListValue(filters.department, chip.getAttribute("data-department") || "")
+                function: toggleListValue(filters.function, chip.getAttribute("data-function") || "")
             };
             writeFiltersToUrl(next);
             renderPage(root, jobs, next);
@@ -546,7 +559,7 @@ async function init() {
         const heading = takeIndexHeading(root);
         const message = createElement("p", {
             className: "container case-index-empty",
-            text: "Open roles could not be loaded. Please refresh the page."
+            text: "Listings could not be loaded. Please refresh the page."
         });
         root.replaceChildren(...[heading, message].filter(Boolean));
         console.error(error);

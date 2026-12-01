@@ -2,51 +2,47 @@
   "schemaVersion": "1.0",
   "meta": {
     "id": "job-0002",
-    "title": "Automation Engineer | TriSaar Consulting Careers",
-    "description": "Build the scripts, bots and workflow automations that remove manual work from client operations, from Excel macros to Python services.",
+    "title": "Automation Engineer at Kestrel Logistics | TriSaar Careers",
+    "description": "Automation of internal logistics workflows: replacing manual spreadsheet handoffs with scripts and Power Automate flows, with handover documentation for the operations team.",
     "keywords": [
       "Automation Engineer",
+      "Kestrel Logistics",
+      "Pune, India",
+      "Automation",
       "Python",
       "VBA",
-      "Power Automate",
-      "Pune Jobs"
+      "Power Automate"
     ],
-    "author": "TriSaar Consulting",
+    "author": "TriSaar Careers",
     "themeColor": "#B91C1C",
     "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0002",
     "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
     "robots": "index, follow"
   },
-  "job": {
+  "listing": {
     "id": "job-0002",
-    "reqId": "TSR-2026-017",
     "title": "Automation Engineer",
-    "department": "Automation",
+    "company": "Kestrel Logistics",
+    "function": "Automation",
     "location": "Pune, India",
     "city": "Pune",
     "region": "Maharashtra",
     "workMode": "On-site",
+    "experienceLevel": "3-5 years",
     "employmentType": "Full-time",
-    "seniority": "Mid level",
-    "experience": "3-5 years",
-    "salary": {
-      "text": "12-18 LPA",
-      "min": 1200000,
-      "max": 1800000,
-      "currency": "INR",
-      "unit": "YEAR"
-    },
-    "postedDate": "2026-11-24",
-    "closingDate": "2027-01-31",
-    "openings": 1,
-    "skills": [
+    "salaryBand": "12-18 LPA",
+    "sourceSite": "Naukri",
+    "sourceUrl": "https://example.com/jobs/kestrel-automation-engineer",
+    "postedDate": "2026-11-22",
+    "addedDate": "2026-11-27",
+    "tags": [
       "Python",
       "VBA",
-      "Power Automate",
-      "REST APIs"
+      "Power Automate"
     ],
-    "applyEmail": "trisaarconsulting@outlook.com",
-    "applyUrl": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Automation%20Engineer%20%28TSR-2026-017%29"
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0002",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Automation%20Engineer%20at%20Kestrel%20Logistics%20%28job-0002%29"
   },
   "sections": [
     {
@@ -57,33 +53,33 @@
       "data": {
         "taxonomy": [
           "Automation",
-          "Full-time",
-          "On-site"
+          "On-site",
+          "Full-time"
         ],
-        "identity": "TSR-2026-017",
+        "identity": "Kestrel Logistics",
         "title": "Automation Engineer",
-        "subtitle": "Pune, India | On-site | 3-5 years",
-        "description": "This role sits between the process analyst and the client's IT team. You will map a manual workflow, build the automation that replaces it, and hand it over with documentation the client's own team can maintain.",
+        "subtitle": "Pune, India | 3-5 years | 12-18 LPA",
+        "description": "Automation of internal logistics workflows: replacing manual spreadsheet handoffs with scripts and Power Automate flows, with handover documentation for the operations team.",
         "actions": [
           {
-            "label": "Apply for this role",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Automation%20Engineer%20%28TSR-2026-017%29",
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0002",
             "type": "primary",
-            "icon": "mail"
+            "icon": "external"
           },
           {
-            "label": "See all open roles",
-            "target": "jobs.html",
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Automation%20Engineer%20at%20Kestrel%20Logistics%20%28job-0002%29",
             "type": "secondary"
           }
         ],
         "brief": {
-          "title": "Role Brief",
+          "title": "Listing Details",
           "fields": [
             {
-              "label": "Department",
-              "value": "Automation",
-              "icon": "grid"
+              "label": "Company",
+              "value": "Kestrel Logistics",
+              "icon": "building"
             },
             {
               "label": "Location",
@@ -96,91 +92,69 @@
               "icon": "network"
             },
             {
-              "label": "Employment",
-              "value": "Full-time",
-              "icon": "person"
-            },
-            {
               "label": "Experience",
               "value": "3-5 years",
               "icon": "duration"
             },
             {
-              "label": "Compensation",
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
               "value": "12-18 LPA",
               "icon": "trend-up"
             },
             {
               "label": "Posted",
-              "value": "2026-11-24",
+              "value": "2026-11-22",
               "icon": "document"
             },
             {
-              "label": "Apply by",
-              "value": "2027-01-31",
+              "label": "Added to board",
+              "value": "2026-11-27",
               "icon": "calendar"
             },
             {
-              "label": "Openings",
-              "value": "1",
-              "icon": "people"
+              "label": "Source",
+              "value": "Naukri",
+              "icon": "external"
             }
           ]
         }
       }
     },
     {
-      "id": "responsibilities",
+      "id": "snapshot",
       "component": "executiveSummary",
       "variant": "split",
       "visible": true,
       "data": {
-        "eyebrow": "Responsibilities",
-        "title": "What you'll do",
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
         "paragraphs": [],
         "highlights": [
-          "Map existing manual processes and quantify the hours they consume.",
-          "Build automations in Python, VBA and Power Automate, choosing the lightest tool that holds.",
-          "Integrate with client systems through REST APIs, file drops and database connections.",
-          "Write runbooks and train the client's staff on maintaining what you build.",
-          "Instrument automations so failures are visible instead of silent."
+          "Python and VBA are both used day to day",
+          "On-site in Pune; travel to two warehouse sites per month",
+          "Reports to the head of operations, not IT",
+          "Salary band published at 12-18 LPA"
         ]
       }
     },
     {
-      "id": "requirements",
+      "id": "skills",
       "component": "executiveSummary",
       "variant": "split",
       "visible": true,
       "data": {
-        "eyebrow": "Requirements",
-        "title": "What we're looking for",
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
         "paragraphs": [],
         "highlights": [
-          "3-5 years building production automation, not just prototypes.",
-          "Python to the level of packaging, error handling and logging.",
-          "Strong VBA and Excel object model experience; legacy estates are still Excel-heavy.",
-          "Working knowledge of REST APIs, authentication and JSON.",
-          "Experience with a scheduling or orchestration tool.",
-          "Willingness to work on-site in Pune with client teams."
-        ]
-      }
-    },
-    {
-      "id": "offer",
-      "component": "executiveSummary",
-      "variant": "split",
-      "visible": true,
-      "data": {
-        "eyebrow": "What we offer",
-        "title": "Why this role",
-        "paragraphs": [],
-        "highlights": [
-          "Own end-to-end delivery of automation projects, not tickets from a queue.",
-          "Exposure to manufacturing, logistics and public-sector workflows.",
-          "On-site allowance and travel reimbursement for client visits.",
-          "Certification budget for Power Platform and Azure.",
-          "Health cover for you and dependants."
+          "Python",
+          "VBA",
+          "Power Automate"
         ]
       }
     },
@@ -190,17 +164,17 @@
       "variant": "centered",
       "visible": true,
       "data": {
-        "title": "Apply for Automation Engineer",
-        "body": "Send your CV to trisaarconsulting@outlook.com with the subject line \"Application - Automation Engineer (TSR-2026-017)\". Shortlisted candidates hear back within a week. Applications close on 2027-01-31.",
+        "title": "Apply on Naukri",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Kestrel Logistics handles your application. If the link is dead, use Report this listing.",
         "actions": [
           {
-            "label": "Email your application",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Automation%20Engineer%20%28TSR-2026-017%29",
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0002",
             "type": "primary"
           },
           {
-            "label": "Back to open roles",
-            "target": "jobs.html",
+            "label": "Support this website",
+            "target": "index.html#support",
             "type": "secondary"
           }
         ]

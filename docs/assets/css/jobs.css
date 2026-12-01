@@ -157,7 +157,7 @@
 
 .careers-roles {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
     gap: var(--space-4);
 }
 
@@ -263,5 +263,307 @@
 @media (max-width: 760px) {
     .case-index-filter-controls {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ==========================================================
+   Job board additions
+   ========================================================== */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ---------- Landing search ---------- */
+
+.careers-search {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+    max-width: 44rem;
+}
+
+.careers-search-field {
+    flex: 1 1 18rem;
+    background: var(--color-surface);
+}
+
+.careers-search .btn {
+    flex: 0 0 auto;
+}
+
+/* ---------- Filter bar: eight facets in two rows ---------- */
+
+.jobs-filters {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+}
+
+.jobs-filter-controls {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 760px) {
+    .jobs-filter-controls {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ---------- Card company line ---------- */
+
+.job-card-company {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0;
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    color: var(--color-heading);
+}
+
+.job-card-company-icon {
+    display: inline-flex;
+    width: 1rem;
+    height: 1rem;
+    color: var(--color-muted);
+}
+
+.job-card-company-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.job-card-source {
+    font-weight: var(--font-regular);
+    color: var(--color-muted);
+}
+
+/* ---------- Support section ---------- */
+
+.careers-support {
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+}
+
+.careers-support-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(16rem, 0.65fr);
+    gap: clamp(1.5rem, 4vw, 3.5rem);
+    align-items: center;
+}
+
+.careers-support-copy p {
+    margin: 0 0 var(--space-4);
+    color: var(--color-body);
+    line-height: 1.7;
+    max-width: 40rem;
+}
+
+.careers-support-points {
+    margin: 0;
+    padding-left: 1.1rem;
+    color: var(--color-body);
+    line-height: 1.8;
+    font-size: var(--text-sm);
+}
+
+.careers-support-card {
+    padding: var(--space-5);
+    text-align: center;
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg, 0.75rem);
+}
+
+.careers-qr-wrap {
+    display: inline-flex;
+    padding: var(--space-3);
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 0.6rem;
+}
+
+.careers-qr-wrap img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    display: block;
+}
+
+.careers-support-scan {
+    margin: var(--space-3) 0 var(--space-2);
+    font-size: var(--text-sm);
+    color: var(--color-muted);
+}
+
+.careers-upi {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    margin: 0;
+}
+
+.careers-upi-label {
+    font-size: var(--text-xs);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}
+
+.careers-upi strong {
+    font-size: var(--text-base);
+    color: var(--color-heading);
+    word-break: break-all;
+}
+
+.careers-upi-name {
+    margin: var(--space-1) 0 0;
+    font-size: var(--text-sm);
+    color: var(--color-muted);
+}
+
+/* ---------- Disclaimer ---------- */
+
+.careers-disclaimer {
+    padding: var(--space-5) 0 var(--space-6);
+    background: var(--color-surface-dark);
+    border-top: 1px solid var(--color-border);
+}
+
+.careers-disclaimer p {
+    margin: 0;
+    font-size: var(--text-sm);
+    line-height: 1.7;
+    color: var(--color-muted);
+    max-width: 60rem;
+}
+
+/* ---------- Apply interstitial ---------- */
+
+.apply-page {
+    padding: clamp(2rem, 5vw, 3.5rem) 1rem;
+    background: var(--color-background);
+    min-height: 60vh;
+}
+
+.apply-card {
+    width: min(100%, 44rem);
+    margin-inline: auto;
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg, 0.75rem);
+    box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
+}
+
+.apply-title {
+    margin: var(--space-2) 0 var(--space-3);
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    line-height: 1.2;
+    color: var(--color-heading);
+}
+
+.apply-role {
+    margin: 0 0 var(--space-4);
+    font-size: var(--text-lg);
+    color: var(--color-body);
+}
+
+.apply-role strong {
+    color: var(--color-heading);
+}
+
+.apply-note {
+    display: flex;
+    gap: var(--space-3);
+    padding: var(--space-4);
+    margin-bottom: var(--space-4);
+    background: #FEF3C7;
+    border: 1px solid #FCD34D;
+    border-radius: 0.6rem;
+}
+
+.apply-note p {
+    margin: 0;
+    font-size: var(--text-sm);
+    line-height: 1.65;
+    color: #78350F;
+}
+
+.apply-note-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    width: 1.25rem;
+    height: 1.25rem;
+    color: #92400E;
+}
+
+.apply-note-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.apply-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+    gap: var(--space-3);
+    margin: 0 0 var(--space-5);
+    padding: 0;
+    list-style: none;
+}
+
+.apply-details li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: var(--space-3);
+    background: var(--color-background);
+    border-radius: 0.5rem;
+}
+
+.apply-details span {
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-muted);
+}
+
+.apply-details strong {
+    font-size: var(--text-sm);
+    color: var(--color-heading);
+}
+
+.apply-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+}
+
+.apply-fallback {
+    margin: 0;
+    font-size: var(--text-xs);
+    color: var(--color-muted);
+    word-break: break-all;
+}
+
+@media (max-width: 860px) {
+    .careers-support-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .careers-support-card {
+        justify-self: start;
     }
 }

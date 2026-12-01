@@ -2,50 +2,47 @@
   "schemaVersion": "1.0",
   "meta": {
     "id": "job-0004",
-    "title": "AI Solutions Intern | TriSaar Consulting Careers",
-    "description": "A six-month internship building LLM-backed workflows for real client deliverables, with a mentor, a scoped project and a conversion path.",
+    "title": "AI Solutions Intern at Lumen Health | TriSaar Careers",
+    "description": "Six-month internship on a document-extraction workflow: build the Python pipeline, create the evaluation set, and measure accuracy before anything reaches a clinician.",
     "keywords": [
-      "AI Internship",
-      "LLM",
-      "Python Intern",
-      "Bengaluru Internship"
+      "AI Solutions Intern",
+      "Lumen Health",
+      "Bengaluru, India",
+      "AI & ML",
+      "Python",
+      "LLM APIs",
+      "Prompt Engineering"
     ],
-    "author": "TriSaar Consulting",
+    "author": "TriSaar Careers",
     "themeColor": "#B91C1C",
     "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0004",
     "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
     "robots": "index, follow"
   },
-  "job": {
+  "listing": {
     "id": "job-0004",
-    "reqId": "TSR-2027-002",
     "title": "AI Solutions Intern",
-    "department": "AI",
+    "company": "Lumen Health",
+    "function": "AI & ML",
     "location": "Bengaluru, India",
     "city": "Bengaluru",
     "region": "Karnataka",
     "workMode": "Hybrid",
+    "experienceLevel": "Fresher",
     "employmentType": "Internship",
-    "seniority": "Entry level",
-    "experience": "0-1 years",
-    "salary": {
-      "text": "35,000/month stipend",
-      "min": 420000,
-      "max": 420000,
-      "currency": "INR",
-      "unit": "YEAR"
-    },
-    "postedDate": "2026-11-27",
-    "closingDate": "2027-02-15",
-    "openings": 3,
-    "skills": [
+    "salaryBand": "35,000/month",
+    "sourceSite": "Indeed",
+    "sourceUrl": "https://example.com/jobs/lumen-ai-intern",
+    "postedDate": "2026-11-29",
+    "addedDate": "2026-11-30",
+    "tags": [
       "Python",
       "LLM APIs",
-      "Prompt Engineering",
-      "Excel"
+      "Prompt Engineering"
     ],
-    "applyEmail": "trisaarconsulting@outlook.com",
-    "applyUrl": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20AI%20Solutions%20Intern%20%28TSR-2027-002%29"
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0004",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20AI%20Solutions%20Intern%20at%20Lumen%20Health%20%28job-0004%29"
   },
   "sections": [
     {
@@ -55,34 +52,34 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "AI",
-          "Internship",
-          "Hybrid"
+          "AI & ML",
+          "Hybrid",
+          "Internship"
         ],
-        "identity": "TSR-2027-002",
+        "identity": "Lumen Health",
         "title": "AI Solutions Intern",
-        "subtitle": "Bengaluru, India | Hybrid | 0-1 years",
-        "description": "You will work on one scoped project for the full six months rather than rotating through busywork: taking a repetitive document or reporting task and building a reviewed, evaluated workflow around it.",
+        "subtitle": "Bengaluru, India | Fresher | 35,000/month",
+        "description": "Six-month internship on a document-extraction workflow: build the Python pipeline, create the evaluation set, and measure accuracy before anything reaches a clinician.",
         "actions": [
           {
-            "label": "Apply for this role",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20AI%20Solutions%20Intern%20%28TSR-2027-002%29",
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0004",
             "type": "primary",
-            "icon": "mail"
+            "icon": "external"
           },
           {
-            "label": "See all open roles",
-            "target": "jobs.html",
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20AI%20Solutions%20Intern%20at%20Lumen%20Health%20%28job-0004%29",
             "type": "secondary"
           }
         ],
         "brief": {
-          "title": "Role Brief",
+          "title": "Listing Details",
           "fields": [
             {
-              "label": "Department",
-              "value": "AI",
-              "icon": "grid"
+              "label": "Company",
+              "value": "Lumen Health",
+              "icon": "building"
             },
             {
               "label": "Location",
@@ -95,89 +92,69 @@
               "icon": "network"
             },
             {
+              "label": "Experience",
+              "value": "Fresher",
+              "icon": "duration"
+            },
+            {
               "label": "Employment",
               "value": "Internship",
               "icon": "person"
             },
             {
-              "label": "Experience",
-              "value": "0-1 years",
-              "icon": "duration"
-            },
-            {
-              "label": "Compensation",
-              "value": "35,000/month stipend",
+              "label": "Salary",
+              "value": "35,000/month",
               "icon": "trend-up"
             },
             {
               "label": "Posted",
-              "value": "2026-11-27",
+              "value": "2026-11-29",
               "icon": "document"
             },
             {
-              "label": "Apply by",
-              "value": "2027-02-15",
+              "label": "Added to board",
+              "value": "2026-11-30",
               "icon": "calendar"
             },
             {
-              "label": "Openings",
-              "value": "3",
-              "icon": "people"
+              "label": "Source",
+              "value": "Indeed",
+              "icon": "external"
             }
           ]
         }
       }
     },
     {
-      "id": "responsibilities",
+      "id": "snapshot",
       "component": "executiveSummary",
       "variant": "split",
       "visible": true,
       "data": {
-        "eyebrow": "Responsibilities",
-        "title": "What you'll do",
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
         "paragraphs": [],
         "highlights": [
-          "Build Python workflows that call LLM APIs for extraction and summarisation.",
-          "Create evaluation sets and measure accuracy before anything reaches a client.",
-          "Document prompts, failure modes and human review steps.",
-          "Support consultants during client delivery and pilot runs."
+          "Final-year students and recent graduates eligible",
+          "Stipend stated at 35,000 per month",
+          "Hybrid, three days a week in office",
+          "Conversion to full-time is possible"
         ]
       }
     },
     {
-      "id": "requirements",
+      "id": "skills",
       "component": "executiveSummary",
       "variant": "split",
       "visible": true,
       "data": {
-        "eyebrow": "Requirements",
-        "title": "What we're looking for",
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
         "paragraphs": [],
         "highlights": [
-          "Final-year student or recent graduate in engineering, statistics, economics or a related field.",
-          "Working Python: functions, files, APIs, basic error handling.",
-          "You have built something with an LLM API and can explain what broke.",
-          "Ability to read a spreadsheet schema and spot a data quality problem.",
-          "Available for six months, at least three days a week in the Bengaluru office."
-        ]
-      }
-    },
-    {
-      "id": "offer",
-      "component": "executiveSummary",
-      "variant": "split",
-      "visible": true,
-      "data": {
-        "eyebrow": "What we offer",
-        "title": "Why this role",
-        "paragraphs": [],
-        "highlights": [
-          "One scoped project with a named mentor, not a queue of errands.",
-          "Monthly stipend of 35,000 with a certificate on completion.",
-          "Conversion to a full-time role for interns who deliver.",
-          "Letter of recommendation from the engagement lead.",
-          "Access to paid LLM API credits for your project."
+          "Python",
+          "LLM APIs",
+          "Prompt Engineering"
         ]
       }
     },
@@ -187,17 +164,17 @@
       "variant": "centered",
       "visible": true,
       "data": {
-        "title": "Apply for AI Solutions Intern",
-        "body": "Send your CV to trisaarconsulting@outlook.com with the subject line \"Application - AI Solutions Intern (TSR-2027-002)\". Shortlisted candidates hear back within a week. Applications close on 2027-02-15.",
+        "title": "Apply on Indeed",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Lumen Health handles your application. If the link is dead, use Report this listing.",
         "actions": [
           {
-            "label": "Email your application",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20AI%20Solutions%20Intern%20%28TSR-2027-002%29",
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0004",
             "type": "primary"
           },
           {
-            "label": "Back to open roles",
-            "target": "jobs.html",
+            "label": "Support this website",
+            "target": "index.html#support",
             "type": "secondary"
           }
         ]

@@ -1,9 +1,13 @@
 import { createElement } from "./utils.js";
 import { icon } from "./icons.js";
-import { isClosed } from "./seo.js";
+import { isExpired } from "./seo.js";
 
 const CATALOG = "./docs/assets/data/jobs/jobs-catalog.json";
 const PREVIEW_COUNT = 3;
+
+function config() {
+    return (window.TriSaar && window.TriSaar.Config) || {};
+}
 
 async function loadJobs() {
     const response = await fetch(CATALOG);
@@ -21,16 +25,24 @@ function renderCard(item) {
     const body = createElement("div", { className: "case-index-card-body" });
     const tags = createElement("div", { className: "case-index-card-tags" });
 
-    [item.department, item.workMode, item.employmentType].filter(Boolean).forEach((tag, index) => {
+    [item.function, item.workMode].filter(Boolean).forEach((tag, index) => {
         tags.append(createElement("span", {
             className: `case-index-tag${index === 0 ? "" : " case-index-tag--muted"}`,
             text: tag
         }));
     });
 
+    const company = createElement("p", { className: "job-card-company" });
+    company.append(
+        icon("building", "job-card-company-icon"),
+        createElement("span", { text: item.company }),
+        createElement("span", { className: "job-card-source", text: `via ${item.sourceSite}` })
+    );
+
     body.append(
         tags,
         createElement("h3", { className: "case-index-card-title", text: item.title }),
+        company,
         createElement("p", { className: "case-index-card-summary", text: item.summary })
     );
 
@@ -40,7 +52,7 @@ function renderCard(item) {
     location.append(createElement("span", { text: item.location || "" }));
 
     const caps = createElement("div", { className: "case-index-card-caps" });
-    [item.experience, item.salaryText].filter(Boolean).forEach((text) => {
+    [item.experienceLevel, item.salaryBand].filter(Boolean).forEach((text) => {
         caps.append(createElement("span", { className: "case-index-tag case-index-tag--muted", text }));
     });
 
@@ -50,28 +62,43 @@ function renderCard(item) {
     return card;
 }
 
-function setFact(index, value) {
+function setStat(index, value) {
     const strong = document.querySelector(`.careers-facts li:nth-child(${index}) strong`);
     if (strong && value) strong.textContent = value;
 }
 
+function hydrateSupport() {
+    const cfg = config();
+    const qr = document.getElementById("upi-qr");
+    const idText = document.getElementById("upi-id");
+    const nameText = document.getElementById("upi-name");
+
+    if (qr && cfg.upiQrImage) {
+        qr.setAttribute("src", cfg.upiQrImage);
+    }
+    if (idText && cfg.upiId) idText.textContent = cfg.upiId;
+    if (nameText && cfg.upiName) nameText.textContent = cfg.upiName;
+}
+
 async function init() {
-    const mount = document.getElementById("careers-roles");
+    hydrateSupport();
+
+    const mount = document.getElementById("latest-roles");
     if (!mount) return;
 
     try {
         const jobs = (await loadJobs())
-            .filter((job) => !isClosed(job))
-            .sort((a, b) => String(b.postedDate || "").localeCompare(String(a.postedDate || "")));
+            .filter((job) => !isExpired(job))
+            .sort((a, b) => String(b.addedDate || "").localeCompare(String(a.addedDate || "")));
 
-        const departments = new Set(jobs.map((job) => job.department).filter(Boolean));
-        setFact(1, String(jobs.length));
-        setFact(2, String(departments.size));
+        const companies = new Set(jobs.map((job) => job.company).filter(Boolean));
+        setStat(1, String(jobs.length));
+        setStat(2, String(companies.size));
 
         if (!jobs.length) {
             mount.append(createElement("p", {
                 className: "case-index-empty",
-                text: "There are no open roles right now. Send us a speculative application and we will keep it on file."
+                text: "No openings on the board right now. Check back soon."
             }));
             return;
         }
@@ -81,7 +108,7 @@ async function init() {
         console.error(error);
         mount.append(createElement("p", {
             className: "case-index-empty",
-            text: "Open roles could not be loaded. Please refresh the page."
+            text: "Listings could not be loaded. Please refresh the page."
         }));
     }
 }

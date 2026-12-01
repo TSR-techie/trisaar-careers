@@ -2,87 +2,196 @@
   "jobs": [
     {
       "id": "job-0001",
-      "reqId": "TSR-2026-014",
       "title": "Data Analyst",
-      "summary": "Turn messy operational data into decision-ready reporting for clients across energy, financial services and industrial goods.",
-      "department": "Analytics",
+      "company": "Northwind Analytics",
+      "function": "Data & Analytics",
       "location": "Bengaluru, India",
       "workMode": "Hybrid",
+      "experienceLevel": "1-3 years",
       "employmentType": "Full-time",
-      "seniority": "Mid level",
-      "experience": "2-4 years",
-      "salaryText": "8-14 LPA",
-      "postedDate": "2026-11-18",
-      "closingDate": "2027-01-15",
-      "skills": [
+      "salaryBand": "8-14 LPA",
+      "salaryMinLpa": 8,
+      "salaryMaxLpa": 14,
+      "sourceSite": "LinkedIn",
+      "sourceUrl": "https://example.com/jobs/northwind-data-analyst",
+      "postedDate": "2026-11-26",
+      "addedDate": "2026-11-28",
+      "tags": [
         "SQL",
         "Power BI",
-        "Excel",
-        "Python"
-      ]
+        "Excel"
+      ],
+      "status": "open",
+      "summary": "A reporting role inside a mid-sized analytics team: own the dashboards that leadership uses for weekly reviews, work from messy Excel and warehouse data, and turn questions into defined metrics."
     },
     {
       "id": "job-0002",
-      "reqId": "TSR-2026-017",
       "title": "Automation Engineer",
-      "summary": "Build the scripts, bots and workflow automations that remove manual work from client operations, from Excel macros to Python services.",
-      "department": "Automation",
+      "company": "Kestrel Logistics",
+      "function": "Automation",
       "location": "Pune, India",
       "workMode": "On-site",
+      "experienceLevel": "3-5 years",
       "employmentType": "Full-time",
-      "seniority": "Mid level",
-      "experience": "3-5 years",
-      "salaryText": "12-18 LPA",
-      "postedDate": "2026-11-24",
-      "closingDate": "2027-01-31",
-      "skills": [
+      "salaryBand": "12-18 LPA",
+      "salaryMinLpa": 12,
+      "salaryMaxLpa": 18,
+      "sourceSite": "Naukri",
+      "sourceUrl": "https://example.com/jobs/kestrel-automation-engineer",
+      "postedDate": "2026-11-22",
+      "addedDate": "2026-11-27",
+      "tags": [
         "Python",
         "VBA",
-        "Power Automate",
-        "REST APIs"
-      ]
+        "Power Automate"
+      ],
+      "status": "open",
+      "summary": "Automation of internal logistics workflows: replacing manual spreadsheet handoffs with scripts and Power Automate flows, with handover documentation for the operations team."
     },
     {
       "id": "job-0003",
-      "reqId": "TSR-2026-021",
       "title": "Business Intelligence Consultant",
-      "summary": "Lead BI engagements end to end: define the metric layer, design the semantic model, and get a client's leadership team onto one set of numbers.",
-      "department": "Analytics",
+      "company": "Blue Harbour Finance",
+      "function": "Business Intelligence",
       "location": "Remote, India",
       "workMode": "Remote",
+      "experienceLevel": "5-8 years",
       "employmentType": "Full-time",
-      "seniority": "Senior",
-      "experience": "5-8 years",
-      "salaryText": "20-28 LPA",
-      "postedDate": "2026-11-10",
-      "closingDate": "2026-12-31",
-      "skills": [
+      "salaryBand": "20-28 LPA",
+      "salaryMinLpa": 20,
+      "salaryMaxLpa": 28,
+      "sourceSite": "Company careers page",
+      "sourceUrl": "https://example.com/jobs/blueharbour-bi-consultant",
+      "postedDate": "2026-11-18",
+      "addedDate": "2026-11-24",
+      "tags": [
         "Power BI",
         "DAX",
-        "SQL",
-        "Data Modelling"
-      ]
+        "SQL"
+      ],
+      "status": "open",
+      "summary": "Client-facing BI delivery for a financial services group: agree metric definitions with business heads, design the semantic model, and hold the standard when teams ask for one-off exceptions."
     },
     {
       "id": "job-0004",
-      "reqId": "TSR-2027-002",
       "title": "AI Solutions Intern",
-      "summary": "A six-month internship building LLM-backed workflows for real client deliverables, with a mentor, a scoped project and a conversion path.",
-      "department": "AI",
+      "company": "Lumen Health",
+      "function": "AI & ML",
       "location": "Bengaluru, India",
       "workMode": "Hybrid",
+      "experienceLevel": "Fresher",
       "employmentType": "Internship",
-      "seniority": "Entry level",
-      "experience": "0-1 years",
-      "salaryText": "35,000/month stipend",
-      "postedDate": "2026-11-27",
-      "closingDate": "2027-02-15",
-      "skills": [
+      "salaryBand": "35,000/month",
+      "salaryMinLpa": 4,
+      "salaryMaxLpa": 4,
+      "sourceSite": "Indeed",
+      "sourceUrl": "https://example.com/jobs/lumen-ai-intern",
+      "postedDate": "2026-11-29",
+      "addedDate": "2026-11-30",
+      "tags": [
         "Python",
         "LLM APIs",
-        "Prompt Engineering",
-        "Excel"
-      ]
+        "Prompt Engineering"
+      ],
+      "status": "open",
+      "summary": "Six-month internship on a document-extraction workflow: build the Python pipeline, create the evaluation set, and measure accuracy before anything reaches a clinician."
+    },
+    {
+      "id": "job-0005",
+      "title": "Operations Analyst",
+      "company": "Aster Retail",
+      "function": "Operations",
+      "location": "Mumbai, India",
+      "workMode": "On-site",
+      "experienceLevel": "1-3 years",
+      "employmentType": "Full-time",
+      "salaryBand": "6-9 LPA",
+      "salaryMinLpa": 6,
+      "salaryMaxLpa": 9,
+      "sourceSite": "Foundit",
+      "sourceUrl": "https://example.com/jobs/aster-operations-analyst",
+      "postedDate": "2026-11-15",
+      "addedDate": "2026-11-20",
+      "tags": [
+        "Excel",
+        "SQL",
+        "Reporting"
+      ],
+      "status": "open",
+      "summary": "Store operations reporting for a retail chain: weekly stock and shrinkage reporting, root-cause analysis on outliers, and a monthly pack for the category heads."
+    },
+    {
+      "id": "job-0006",
+      "title": "Senior Data Engineer",
+      "company": "Vertex Manufacturing",
+      "function": "Data & Analytics",
+      "location": "Hyderabad, India",
+      "workMode": "Hybrid",
+      "experienceLevel": "5-8 years",
+      "employmentType": "Full-time",
+      "salaryBand": "Not disclosed",
+      "salaryMinLpa": 0,
+      "salaryMaxLpa": 0,
+      "sourceSite": "LinkedIn",
+      "sourceUrl": "https://example.com/jobs/vertex-senior-data-engineer",
+      "postedDate": "2026-11-10",
+      "addedDate": "2026-11-14",
+      "tags": [
+        "Python",
+        "Airflow",
+        "SQL",
+        "Azure"
+      ],
+      "status": "open",
+      "summary": "Own the ingestion layer for plant-floor sensor data: pipelines, schema contracts and the reliability work that keeps nightly loads on time."
+    },
+    {
+      "id": "job-0007",
+      "title": "Power BI Developer",
+      "company": "Sundial Energy",
+      "function": "Business Intelligence",
+      "location": "Chennai, India",
+      "workMode": "Hybrid",
+      "experienceLevel": "3-5 years",
+      "employmentType": "Contract",
+      "salaryBand": "1,200/day",
+      "salaryMinLpa": 0,
+      "salaryMaxLpa": 0,
+      "sourceSite": "Naukri",
+      "sourceUrl": "https://example.com/jobs/sundial-powerbi-developer",
+      "postedDate": "2026-11-27",
+      "addedDate": "2026-11-29",
+      "tags": [
+        "Power BI",
+        "DAX",
+        "SQL"
+      ],
+      "status": "open",
+      "summary": "A nine-month contract building out a renewable-asset performance dashboard set, working alongside an in-house data team."
+    },
+    {
+      "id": "job-0008",
+      "title": "Process Automation Analyst",
+      "company": "Copperline Media",
+      "function": "Automation",
+      "location": "Remote, India",
+      "workMode": "Remote",
+      "experienceLevel": "1-3 years",
+      "employmentType": "Full-time",
+      "salaryBand": "7-11 LPA",
+      "salaryMinLpa": 7,
+      "salaryMaxLpa": 11,
+      "sourceSite": "Indeed",
+      "sourceUrl": "https://example.com/jobs/copperline-automation-analyst",
+      "postedDate": "2026-11-08",
+      "addedDate": "2026-11-12",
+      "tags": [
+        "Zapier",
+        "Excel",
+        "Python"
+      ],
+      "status": "open",
+      "summary": "Map and automate the editorial and billing workflows of a digital publisher, mostly with low-code tools and a bit of Python where the tools run out."
     }
   ]
 }

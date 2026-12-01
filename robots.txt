@@ -1,5 +1,6 @@
 User-agent: *
 
 Allow: /
+Disallow: /apply.html
 
 Sitemap: https://tsr-techie.github.io/trisaar-careers/sitemap.xml

@@ -2,51 +2,47 @@
   "schemaVersion": "1.0",
   "meta": {
     "id": "job-0003",
-    "title": "Business Intelligence Consultant | TriSaar Consulting Careers",
-    "description": "Lead BI engagements end to end: define the metric layer, design the semantic model, and get a client's leadership team onto one set of numbers.",
+    "title": "Business Intelligence Consultant at Blue Harbour Finance | TriSaar Careers",
+    "description": "Client-facing BI delivery for a financial services group: agree metric definitions with business heads, design the semantic model, and hold the standard when teams ask for one-off exceptions.",
     "keywords": [
-      "BI Consultant",
+      "Business Intelligence Consultant",
+      "Blue Harbour Finance",
+      "Remote, India",
+      "Business Intelligence",
       "Power BI",
       "DAX",
-      "Remote Jobs India",
-      "Analytics"
+      "SQL"
     ],
-    "author": "TriSaar Consulting",
+    "author": "TriSaar Careers",
     "themeColor": "#B91C1C",
     "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0003",
     "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
     "robots": "index, follow"
   },
-  "job": {
+  "listing": {
     "id": "job-0003",
-    "reqId": "TSR-2026-021",
     "title": "Business Intelligence Consultant",
-    "department": "Analytics",
+    "company": "Blue Harbour Finance",
+    "function": "Business Intelligence",
     "location": "Remote, India",
     "city": "India",
     "region": "Remote",
     "workMode": "Remote",
+    "experienceLevel": "5-8 years",
     "employmentType": "Full-time",
-    "seniority": "Senior",
-    "experience": "5-8 years",
-    "salary": {
-      "text": "20-28 LPA",
-      "min": 2000000,
-      "max": 2800000,
-      "currency": "INR",
-      "unit": "YEAR"
-    },
-    "postedDate": "2026-11-10",
-    "closingDate": "2026-12-31",
-    "openings": 1,
-    "skills": [
+    "salaryBand": "20-28 LPA",
+    "sourceSite": "Company careers page",
+    "sourceUrl": "https://example.com/jobs/blueharbour-bi-consultant",
+    "postedDate": "2026-11-18",
+    "addedDate": "2026-11-24",
+    "tags": [
       "Power BI",
       "DAX",
-      "SQL",
-      "Data Modelling"
+      "SQL"
     ],
-    "applyEmail": "trisaarconsulting@outlook.com",
-    "applyUrl": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Business%20Intelligence%20Consultant%20%28TSR-2026-021%29"
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0003",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Business%20Intelligence%20Consultant%20at%20Blue%20Harbour%20Finance%20%28job-0003%29"
   },
   "sections": [
     {
@@ -56,34 +52,34 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Analytics",
-          "Full-time",
-          "Remote"
+          "Business Intelligence",
+          "Remote",
+          "Full-time"
         ],
-        "identity": "TSR-2026-021",
+        "identity": "Blue Harbour Finance",
         "title": "Business Intelligence Consultant",
-        "subtitle": "Remote, India | Remote | 5-8 years",
-        "description": "You will be the person clients call when two departments report different revenue numbers. The work is part modelling, part politics: agreeing definitions, documenting them, and holding the line when someone wants a bespoke exception.",
+        "subtitle": "Remote, India | 5-8 years | 20-28 LPA",
+        "description": "Client-facing BI delivery for a financial services group: agree metric definitions with business heads, design the semantic model, and hold the standard when teams ask for one-off exceptions.",
         "actions": [
           {
-            "label": "Apply for this role",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Business%20Intelligence%20Consultant%20%28TSR-2026-021%29",
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0003",
             "type": "primary",
-            "icon": "mail"
+            "icon": "external"
           },
           {
-            "label": "See all open roles",
-            "target": "jobs.html",
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Business%20Intelligence%20Consultant%20at%20Blue%20Harbour%20Finance%20%28job-0003%29",
             "type": "secondary"
           }
         ],
         "brief": {
-          "title": "Role Brief",
+          "title": "Listing Details",
           "fields": [
             {
-              "label": "Department",
-              "value": "Analytics",
-              "icon": "grid"
+              "label": "Company",
+              "value": "Blue Harbour Finance",
+              "icon": "building"
             },
             {
               "label": "Location",
@@ -96,91 +92,69 @@
               "icon": "network"
             },
             {
-              "label": "Employment",
-              "value": "Full-time",
-              "icon": "person"
-            },
-            {
               "label": "Experience",
               "value": "5-8 years",
               "icon": "duration"
             },
             {
-              "label": "Compensation",
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
               "value": "20-28 LPA",
               "icon": "trend-up"
             },
             {
               "label": "Posted",
-              "value": "2026-11-10",
+              "value": "2026-11-18",
               "icon": "document"
             },
             {
-              "label": "Apply by",
-              "value": "2026-12-31",
+              "label": "Added to board",
+              "value": "2026-11-24",
               "icon": "calendar"
             },
             {
-              "label": "Openings",
-              "value": "1",
-              "icon": "people"
+              "label": "Source",
+              "value": "Company careers page",
+              "icon": "external"
             }
           ]
         }
       }
     },
     {
-      "id": "responsibilities",
+      "id": "snapshot",
       "component": "executiveSummary",
       "variant": "split",
       "visible": true,
       "data": {
-        "eyebrow": "Responsibilities",
-        "title": "What you'll do",
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
         "paragraphs": [],
         "highlights": [
-          "Run discovery workshops to agree metric definitions with client leadership.",
-          "Design semantic models and star schemas that survive new source systems.",
-          "Own DAX measure design, including performance tuning on large models.",
-          "Set the BI governance standard for the engagement and document it.",
-          "Mentor analysts on the team and review their models before client delivery."
+          "Fully remote, IST overlap required",
+          "DAX and semantic modelling depth is the core requirement",
+          "Mentoring two analysts is part of the role",
+          "Salary band published at 20-28 LPA"
         ]
       }
     },
     {
-      "id": "requirements",
+      "id": "skills",
       "component": "executiveSummary",
       "variant": "split",
       "visible": true,
       "data": {
-        "eyebrow": "Requirements",
-        "title": "What we're looking for",
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
         "paragraphs": [],
         "highlights": [
-          "5-8 years in BI or analytics engineering, including client-facing delivery.",
-          "Deep Power BI: DAX, model design, row-level security, deployment pipelines.",
-          "Strong SQL and a working grasp of warehouse modelling.",
-          "Experience resolving conflicting metric definitions across business units.",
-          "Written communication strong enough to publish a definition document.",
-          "Available to overlap with IST working hours from anywhere in India."
-        ]
-      }
-    },
-    {
-      "id": "offer",
-      "component": "executiveSummary",
-      "variant": "split",
-      "visible": true,
-      "data": {
-        "eyebrow": "What we offer",
-        "title": "Why this role",
-        "paragraphs": [],
-        "highlights": [
-          "Remote-first with no return-to-office requirement.",
-          "Own the BI practice standard rather than following someone else's.",
-          "Quarterly on-site sprint with the team, travel covered.",
-          "Certification and conference budget.",
-          "Health cover for you and dependants."
+          "Power BI",
+          "DAX",
+          "SQL"
         ]
       }
     },
@@ -190,17 +164,17 @@
       "variant": "centered",
       "visible": true,
       "data": {
-        "title": "Apply for Business Intelligence Consultant",
-        "body": "Send your CV to trisaarconsulting@outlook.com with the subject line \"Application - Business Intelligence Consultant (TSR-2026-021)\". Shortlisted candidates hear back within a week. Applications close on 2026-12-31.",
+        "title": "Apply on Company careers page",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Blue Harbour Finance handles your application. If the link is dead, use Report this listing.",
         "actions": [
           {
-            "label": "Email your application",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Business%20Intelligence%20Consultant%20%28TSR-2026-021%29",
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0003",
             "type": "primary"
           },
           {
-            "label": "Back to open roles",
-            "target": "jobs.html",
+            "label": "Support this website",
+            "target": "index.html#support",
             "type": "secondary"
           }
         ]
