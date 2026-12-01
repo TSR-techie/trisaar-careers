@@ -1,214 +1,208 @@
-const DEFAULT_AUTHOR = "TriSaar Consulting";
-const DEFAULT_THEME = "#B91C1C";
-const DEFAULT_ROBOTS = "index, follow";
-const DEFAULT_OG_IMAGE = "/docs/assets/images/Social-preview.png";
-const JSON_LD_CASE_ID = "case-study-jsonld";
-const JSON_LD_INDEX_ID = "case-index-jsonld-list";
+/**
+ * ==========================================================
+ * TriSaar Careers - SEO
+ * Sets per-page meta tags and injects JobPosting JSON-LD.
+ * ==========================================================
+ */
 
-function siteOrigin() {
-    const configured = window.TriSaar?.Config?.siteOrigin;
-    if (configured) return String(configured).replace(/\/$/, "");
-    return `${window.location.origin}${window.location.pathname.replace(/\/[^/]*$/, "")}`;
+function config() {
+    return (window.TriSaar && window.TriSaar.Config) || {};
 }
 
-function absoluteUrl(pathOrUrl) {
-    if (!pathOrUrl) return "";
-    if (/^https?:\/\//i.test(pathOrUrl)) return pathOrUrl;
-    const origin = siteOrigin();
-    const path = pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`;
-    return `${origin}${path}`;
-}
-
-function heroPart(page, type) {
-    const hero = (page.sections || []).find((section) => (
-        section.component === "hero" || section.id === "hero"
-    ));
-    return (hero?.parts || []).find((part) => part.type === type);
-}
-
-function heroText(page, type) {
-    return heroPart(page, type)?.data?.text || "";
-}
-
-function heroKeywords(page) {
-    const items = heroPart(page, "taxonomy")?.data?.items;
-    return Array.isArray(items) ? items.filter(Boolean) : [];
-}
-
-function formatKeywords(value) {
-    if (Array.isArray(value)) {
-        return value.filter(Boolean).join(", ");
+function upsertMeta(selector, attribute, key, content) {
+    if (!content) return;
+    let tag = document.head.querySelector(selector);
+    if (!tag) {
+        tag = document.createElement("meta");
+        tag.setAttribute(attribute, key);
+        document.head.appendChild(tag);
     }
-    return String(value || "").trim();
+    tag.setAttribute("content", content);
 }
 
-function upsertMeta({ name, property, content }) {
-    if (content == null || content === "") return;
+function setTitle(title) {
+    if (title) document.title = title;
+}
 
-    const selector = name
-        ? `meta[name="${name}"]`
-        : `meta[property="${property}"]`;
-
-    let element = document.head.querySelector(selector);
-
-    if (!element) {
-        element = document.createElement("meta");
-        if (name) element.setAttribute("name", name);
-        if (property) element.setAttribute("property", property);
-        document.head.appendChild(element);
+function setCanonical(url) {
+    if (!url) return;
+    let link = document.head.querySelector('link[rel="canonical"]');
+    if (!link) {
+        link = document.createElement("link");
+        link.setAttribute("rel", "canonical");
+        document.head.appendChild(link);
     }
-
-    element.setAttribute("content", content);
+    link.setAttribute("href", url);
 }
 
-function upsertLink({ rel, href }) {
-    if (!rel || !href) return;
-
-    let element = document.head.querySelector(`link[rel="${rel}"]`);
-
-    if (!element) {
-        element = document.createElement("link");
-        element.setAttribute("rel", rel);
-        document.head.appendChild(element);
-    }
-
-    element.setAttribute("href", href);
+function injectJsonLd(id, payload) {
+    const existing = document.getElementById(id);
+    if (existing) existing.remove();
+    const script = document.createElement("script");
+    script.type = "application/ld+json";
+    script.id = id;
+    script.textContent = JSON.stringify(payload);
+    document.head.appendChild(script);
 }
 
-function upsertJsonLd(id, data) {
-    let element = document.getElementById(id);
-
-    if (!element) {
-        element = document.createElement("script");
-        element.type = "application/ld+json";
-        element.id = id;
-        document.head.appendChild(element);
-    }
-
-    element.textContent = JSON.stringify(data);
+function absolute(path) {
+    const origin = config().siteOrigin || "";
+    if (!path) return origin;
+    if (/^https?:\/\//i.test(path)) return path;
+    return `${origin}/${String(path).replace(/^\.?\//, "")}`;
 }
 
-function resolveCaseStudySeo(page, caseId) {
-    const meta = page.meta || {};
-    const origin = siteOrigin();
-    const title = meta.title
-        || heroText(page, "title")
-        || "Case Study | TriSaar Consulting";
-    const description = meta.description
-        || heroText(page, "description")
-        || heroText(page, "subtitle")
-        || "TriSaar Consulting case study covering analytics, automation, and decision-support work.";
-    const keywords = formatKeywords(meta.keywords?.length ? meta.keywords : heroKeywords(page));
-    const author = meta.author || DEFAULT_AUTHOR;
-    const themeColor = meta.themeColor || DEFAULT_THEME;
-    const canonical = meta.canonical
-        || `${origin}/case-study.html?id=${encodeURIComponent(caseId)}`;
-    const ogImage = absoluteUrl(meta.ogImage || DEFAULT_OG_IMAGE);
-    const robots = meta.robots || DEFAULT_ROBOTS;
-    const headline = heroText(page, "title")
-        || String(title).replace(/\s*\|\s*TriSaar Consulting\s*$/i, "");
+function applyMeta(meta = {}) {
+    setTitle(meta.title);
+    setCanonical(absolute(meta.canonical));
+    upsertMeta('meta[name="description"]', "name", "description", meta.description);
+    upsertMeta('meta[name="keywords"]', "name", "keywords", (meta.keywords || []).join(", "));
+    upsertMeta('meta[name="robots"]', "name", "robots", meta.robots);
+    upsertMeta('meta[property="og:title"]', "property", "og:title", meta.title);
+    upsertMeta('meta[property="og:description"]', "property", "og:description", meta.description);
+    upsertMeta('meta[property="og:url"]', "property", "og:url", absolute(meta.canonical));
+    upsertMeta('meta[property="og:image"]', "property", "og:image", absolute(meta.ogImage));
+    upsertMeta('meta[property="og:type"]', "property", "og:type", "article");
+}
 
+const EMPLOYMENT_TYPES = {
+    "full-time": "FULL_TIME",
+    "part-time": "PART_TIME",
+    "internship": "INTERN",
+    "contract": "CONTRACTOR",
+    "temporary": "TEMPORARY"
+};
+
+function employmentType(value = "") {
+    return EMPLOYMENT_TYPES[String(value).toLowerCase()] || "OTHER";
+}
+
+function jobLocation(job = {}) {
     return {
-        title,
-        description,
-        keywords,
-        author,
-        themeColor,
-        canonical,
-        ogImage,
-        robots,
-        headline,
-        origin
+        "@type": "Place",
+        address: {
+            "@type": "PostalAddress",
+            addressLocality: job.city || "India",
+            addressRegion: job.region || "",
+            addressCountry: "IN"
+        }
     };
 }
 
-export function applyCaseStudySeo(page, caseId) {
-    const seo = resolveCaseStudySeo(page, caseId);
-
-    document.title = seo.title;
-
-    upsertMeta({ name: "description", content: seo.description });
-    upsertMeta({ name: "keywords", content: seo.keywords });
-    upsertMeta({ name: "author", content: seo.author });
-    upsertMeta({ name: "robots", content: seo.robots });
-    upsertMeta({ name: "theme-color", content: seo.themeColor });
-
-    upsertLink({ rel: "canonical", href: seo.canonical });
-
-    upsertMeta({ property: "og:type", content: "article" });
-    upsertMeta({ property: "og:title", content: seo.title });
-    upsertMeta({ property: "og:description", content: seo.description });
-    upsertMeta({ property: "og:url", content: seo.canonical });
-    upsertMeta({ property: "og:image", content: seo.ogImage });
-    upsertMeta({ property: "og:image:alt", content: seo.headline });
-    upsertMeta({ property: "og:site_name", content: "TriSaar Consulting" });
-    upsertMeta({ property: "og:locale", content: "en_US" });
-
-    upsertMeta({ name: "twitter:card", content: "summary_large_image" });
-    upsertMeta({ name: "twitter:title", content: seo.title });
-    upsertMeta({ name: "twitter:description", content: seo.description });
-    upsertMeta({ name: "twitter:image", content: seo.ogImage });
-
-    upsertJsonLd(JSON_LD_CASE_ID, {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "Article",
-                headline: seo.headline,
-                name: seo.title,
-                description: seo.description,
-                author: {
-                    "@type": "Organization",
-                    name: seo.author
-                },
-                publisher: {
-                    "@type": "Organization",
-                    name: "TriSaar Consulting",
-                    url: seo.origin
-                },
-                image: seo.ogImage,
-                mainEntityOfPage: seo.canonical,
-                url: seo.canonical
-            },
-            {
-                "@type": "BreadcrumbList",
-                itemListElement: [
-                    {
-                        "@type": "ListItem",
-                        position: 1,
-                        name: "Home",
-                        item: `${seo.origin}/`
-                    },
-                    {
-                        "@type": "ListItem",
-                        position: 2,
-                        name: "Case Studies",
-                        item: `${seo.origin}/case-studies.html`
-                    },
-                    {
-                        "@type": "ListItem",
-                        position: 3,
-                        name: seo.headline,
-                        item: seo.canonical
-                    }
-                ]
-            }
-        ]
-    });
+function baseSalary(job = {}) {
+    const salary = job.salary || {};
+    if (!salary.min) return undefined;
+    return {
+        "@type": "MonetaryAmount",
+        currency: salary.currency || "INR",
+        value: {
+            "@type": "QuantitativeValue",
+            minValue: salary.min,
+            maxValue: salary.max || salary.min,
+            unitText: salary.unit || "YEAR"
+        }
+    };
 }
 
-export function applyCaseIndexSeo(cases = []) {
-    const origin = siteOrigin();
+function buildJobPosting(page = {}) {
+    const job = page.job || {};
+    const meta = page.meta || {};
+    const isRemote = String(job.workMode || "").toLowerCase() === "remote";
 
-    upsertJsonLd(JSON_LD_INDEX_ID, {
+    const posting = {
+        "@context": "https://schema.org",
+        "@type": "JobPosting",
+        title: job.title,
+        description: meta.description,
+        datePosted: job.postedDate,
+        validThrough: job.closingDate ? `${job.closingDate}T23:59:59+05:30` : undefined,
+        employmentType: employmentType(job.employmentType),
+        identifier: {
+            "@type": "PropertyValue",
+            name: "TriSaar Consulting",
+            value: job.reqId || job.id
+        },
+        hiringOrganization: {
+            "@type": "Organization",
+            name: "TriSaar Consulting",
+            sameAs: config().siteOrigin
+        },
+        industry: "Business Analytics, Automation and AI Consulting",
+        directApply: true,
+        url: absolute(meta.canonical)
+    };
+
+    if (isRemote) {
+        posting.jobLocationType = "TELECOMMUTE";
+        posting.applicantLocationRequirements = { "@type": "Country", name: "India" };
+    } else {
+        posting.jobLocation = jobLocation(job);
+    }
+
+    const salary = baseSalary(job);
+    if (salary) posting.baseSalary = salary;
+
+    Object.keys(posting).forEach((key) => {
+        if (posting[key] === undefined || posting[key] === null || posting[key] === "") {
+            delete posting[key];
+        }
+    });
+
+    return posting;
+}
+
+function isClosed(job = {}) {
+    if (!job.closingDate) return false;
+    const closing = new Date(`${job.closingDate}T23:59:59+05:30`);
+    return !Number.isNaN(closing.getTime()) && closing.getTime() < Date.now();
+}
+
+export function applyJobSeo(page, id) {
+    const meta = page.meta || {};
+    applyMeta(meta);
+
+    if (isClosed(page.job)) {
+        const robots = document.head.querySelector('meta[name="robots"]');
+        if (robots) robots.setAttribute("content", "noindex, follow");
+        return;
+    }
+
+    injectJsonLd("job-posting-schema", buildJobPosting(page));
+
+    const breadcrumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Careers", item: absolute("index.html") },
+            { "@type": "ListItem", position: 2, name: "Open Roles", item: absolute("jobs.html") },
+            { "@type": "ListItem", position: 3, name: (page.job || {}).title || id }
+        ]
+    };
+    injectJsonLd("job-breadcrumb-schema", breadcrumb);
+}
+
+export function applyJobsIndexSeo(jobs = []) {
+    const origin = config().siteOrigin || "";
+    const meta = {
+        title: "Open Roles | TriSaar Consulting Careers",
+        description: "Open positions at TriSaar Consulting across analytics, automation and AI. Filter roles by department, location, work mode and experience level.",
+        canonical: `${origin}/jobs.html`,
+        ogImage: `${origin}/docs/assets/images/Social-preview.png`
+    };
+    applyMeta(meta);
+
+    injectJsonLd("jobs-itemlist-schema", {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        name: "TriSaar Consulting Case Studies",
-        itemListElement: cases.map((item, index) => ({
+        name: "Open roles at TriSaar Consulting",
+        numberOfItems: jobs.length,
+        itemListElement: jobs.map((job, index) => ({
             "@type": "ListItem",
             position: index + 1,
-            name: item.title || item.label || item.id,
-            url: `${origin}/case-study.html?id=${encodeURIComponent(item.id)}`
+            name: job.title,
+            url: `${origin}/job.html?id=${encodeURIComponent(job.id)}`
         }))
     });
 }
+
+export { isClosed };

@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0004",
+    "title": "AI Solutions Intern | TriSaar Consulting Careers",
+    "description": "A six-month internship building LLM-backed workflows for real client deliverables, with a mentor, a scoped project and a conversion path.",
+    "keywords": [
+      "AI Internship",
+      "LLM",
+      "Python Intern",
+      "Bengaluru Internship"
+    ],
+    "author": "TriSaar Consulting",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0004",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "job": {
+    "id": "job-0004",
+    "reqId": "TSR-2027-002",
+    "title": "AI Solutions Intern",
+    "department": "AI",
+    "location": "Bengaluru, India",
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "workMode": "Hybrid",
+    "employmentType": "Internship",
+    "seniority": "Entry level",
+    "experience": "0-1 years",
+    "salary": {
+      "text": "35,000/month stipend",
+      "min": 420000,
+      "max": 420000,
+      "currency": "INR",
+      "unit": "YEAR"
+    },
+    "postedDate": "2026-11-27",
+    "closingDate": "2027-02-15",
+    "openings": 3,
+    "skills": [
+      "Python",
+      "LLM APIs",
+      "Prompt Engineering",
+      "Excel"
+    ],
+    "applyEmail": "trisaarconsulting@outlook.com",
+    "applyUrl": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20AI%20Solutions%20Intern%20%28TSR-2027-002%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "AI",
+          "Internship",
+          "Hybrid"
+        ],
+        "identity": "TSR-2027-002",
+        "title": "AI Solutions Intern",
+        "subtitle": "Bengaluru, India | Hybrid | 0-1 years",
+        "description": "You will work on one scoped project for the full six months rather than rotating through busywork: taking a repetitive document or reporting task and building a reviewed, evaluated workflow around it.",
+        "actions": [
+          {
+            "label": "Apply for this role",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20AI%20Solutions%20Intern%20%28TSR-2027-002%29",
+            "type": "primary",
+            "icon": "mail"
+          },
+          {
+            "label": "See all open roles",
+            "target": "jobs.html",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Role Brief",
+          "fields": [
+            {
+              "label": "Department",
+              "value": "AI",
+              "icon": "grid"
+            },
+            {
+              "label": "Location",
+              "value": "Bengaluru, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Hybrid",
+              "icon": "network"
+            },
+            {
+              "label": "Employment",
+              "value": "Internship",
+              "icon": "person"
+            },
+            {
+              "label": "Experience",
+              "value": "0-1 years",
+              "icon": "duration"
+            },
+            {
+              "label": "Compensation",
+              "value": "35,000/month stipend",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-11-27",
+              "icon": "document"
+            },
+            {
+              "label": "Apply by",
+              "value": "2027-02-15",
+              "icon": "calendar"
+            },
+            {
+              "label": "Openings",
+              "value": "3",
+              "icon": "people"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "responsibilities",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Responsibilities",
+        "title": "What you'll do",
+        "paragraphs": [],
+        "highlights": [
+          "Build Python workflows that call LLM APIs for extraction and summarisation.",
+          "Create evaluation sets and measure accuracy before anything reaches a client.",
+          "Document prompts, failure modes and human review steps.",
+          "Support consultants during client delivery and pilot runs."
+        ]
+      }
+    },
+    {
+      "id": "requirements",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Requirements",
+        "title": "What we're looking for",
+        "paragraphs": [],
+        "highlights": [
+          "Final-year student or recent graduate in engineering, statistics, economics or a related field.",
+          "Working Python: functions, files, APIs, basic error handling.",
+          "You have built something with an LLM API and can explain what broke.",
+          "Ability to read a spreadsheet schema and spot a data quality problem.",
+          "Available for six months, at least three days a week in the Bengaluru office."
+        ]
+      }
+    },
+    {
+      "id": "offer",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "What we offer",
+        "title": "Why this role",
+        "paragraphs": [],
+        "highlights": [
+          "One scoped project with a named mentor, not a queue of errands.",
+          "Monthly stipend of 35,000 with a certificate on completion.",
+          "Conversion to a full-time role for interns who deliver.",
+          "Letter of recommendation from the engagement lead.",
+          "Access to paid LLM API credits for your project."
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply for AI Solutions Intern",
+        "body": "Send your CV to trisaarconsulting@outlook.com with the subject line \"Application - AI Solutions Intern (TSR-2027-002)\". Shortlisted candidates hear back within a week. Applications close on 2027-02-15.",
+        "actions": [
+          {
+            "label": "Email your application",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20AI%20Solutions%20Intern%20%28TSR-2027-002%29",
+            "type": "primary"
+          },
+          {
+            "label": "Back to open roles",
+            "target": "jobs.html",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

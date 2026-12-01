@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0002",
+    "title": "Automation Engineer | TriSaar Consulting Careers",
+    "description": "Build the scripts, bots and workflow automations that remove manual work from client operations, from Excel macros to Python services.",
+    "keywords": [
+      "Automation Engineer",
+      "Python",
+      "VBA",
+      "Power Automate",
+      "Pune Jobs"
+    ],
+    "author": "TriSaar Consulting",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0002",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "job": {
+    "id": "job-0002",
+    "reqId": "TSR-2026-017",
+    "title": "Automation Engineer",
+    "department": "Automation",
+    "location": "Pune, India",
+    "city": "Pune",
+    "region": "Maharashtra",
+    "workMode": "On-site",
+    "employmentType": "Full-time",
+    "seniority": "Mid level",
+    "experience": "3-5 years",
+    "salary": {
+      "text": "12-18 LPA",
+      "min": 1200000,
+      "max": 1800000,
+      "currency": "INR",
+      "unit": "YEAR"
+    },
+    "postedDate": "2026-11-24",
+    "closingDate": "2027-01-31",
+    "openings": 1,
+    "skills": [
+      "Python",
+      "VBA",
+      "Power Automate",
+      "REST APIs"
+    ],
+    "applyEmail": "trisaarconsulting@outlook.com",
+    "applyUrl": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Automation%20Engineer%20%28TSR-2026-017%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Automation",
+          "Full-time",
+          "On-site"
+        ],
+        "identity": "TSR-2026-017",
+        "title": "Automation Engineer",
+        "subtitle": "Pune, India | On-site | 3-5 years",
+        "description": "This role sits between the process analyst and the client's IT team. You will map a manual workflow, build the automation that replaces it, and hand it over with documentation the client's own team can maintain.",
+        "actions": [
+          {
+            "label": "Apply for this role",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Automation%20Engineer%20%28TSR-2026-017%29",
+            "type": "primary",
+            "icon": "mail"
+          },
+          {
+            "label": "See all open roles",
+            "target": "jobs.html",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Role Brief",
+          "fields": [
+            {
+              "label": "Department",
+              "value": "Automation",
+              "icon": "grid"
+            },
+            {
+              "label": "Location",
+              "value": "Pune, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "On-site",
+              "icon": "network"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Experience",
+              "value": "3-5 years",
+              "icon": "duration"
+            },
+            {
+              "label": "Compensation",
+              "value": "12-18 LPA",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-11-24",
+              "icon": "document"
+            },
+            {
+              "label": "Apply by",
+              "value": "2027-01-31",
+              "icon": "calendar"
+            },
+            {
+              "label": "Openings",
+              "value": "1",
+              "icon": "people"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "responsibilities",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Responsibilities",
+        "title": "What you'll do",
+        "paragraphs": [],
+        "highlights": [
+          "Map existing manual processes and quantify the hours they consume.",
+          "Build automations in Python, VBA and Power Automate, choosing the lightest tool that holds.",
+          "Integrate with client systems through REST APIs, file drops and database connections.",
+          "Write runbooks and train the client's staff on maintaining what you build.",
+          "Instrument automations so failures are visible instead of silent."
+        ]
+      }
+    },
+    {
+      "id": "requirements",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Requirements",
+        "title": "What we're looking for",
+        "paragraphs": [],
+        "highlights": [
+          "3-5 years building production automation, not just prototypes.",
+          "Python to the level of packaging, error handling and logging.",
+          "Strong VBA and Excel object model experience; legacy estates are still Excel-heavy.",
+          "Working knowledge of REST APIs, authentication and JSON.",
+          "Experience with a scheduling or orchestration tool.",
+          "Willingness to work on-site in Pune with client teams."
+        ]
+      }
+    },
+    {
+      "id": "offer",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "What we offer",
+        "title": "Why this role",
+        "paragraphs": [],
+        "highlights": [
+          "Own end-to-end delivery of automation projects, not tickets from a queue.",
+          "Exposure to manufacturing, logistics and public-sector workflows.",
+          "On-site allowance and travel reimbursement for client visits.",
+          "Certification budget for Power Platform and Azure.",
+          "Health cover for you and dependants."
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply for Automation Engineer",
+        "body": "Send your CV to trisaarconsulting@outlook.com with the subject line \"Application - Automation Engineer (TSR-2026-017)\". Shortlisted candidates hear back within a week. Applications close on 2027-01-31.",
+        "actions": [
+          {
+            "label": "Email your application",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Automation%20Engineer%20%28TSR-2026-017%29",
+            "type": "primary"
+          },
+          {
+            "label": "Back to open roles",
+            "target": "jobs.html",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

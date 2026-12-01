@@ -1,0 +1,88 @@
+{
+  "jobs": [
+    {
+      "id": "job-0001",
+      "reqId": "TSR-2026-014",
+      "title": "Data Analyst",
+      "summary": "Turn messy operational data into decision-ready reporting for clients across energy, financial services and industrial goods.",
+      "department": "Analytics",
+      "location": "Bengaluru, India",
+      "workMode": "Hybrid",
+      "employmentType": "Full-time",
+      "seniority": "Mid level",
+      "experience": "2-4 years",
+      "salaryText": "8-14 LPA",
+      "postedDate": "2026-11-18",
+      "closingDate": "2027-01-15",
+      "skills": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Python"
+      ]
+    },
+    {
+      "id": "job-0002",
+      "reqId": "TSR-2026-017",
+      "title": "Automation Engineer",
+      "summary": "Build the scripts, bots and workflow automations that remove manual work from client operations, from Excel macros to Python services.",
+      "department": "Automation",
+      "location": "Pune, India",
+      "workMode": "On-site",
+      "employmentType": "Full-time",
+      "seniority": "Mid level",
+      "experience": "3-5 years",
+      "salaryText": "12-18 LPA",
+      "postedDate": "2026-11-24",
+      "closingDate": "2027-01-31",
+      "skills": [
+        "Python",
+        "VBA",
+        "Power Automate",
+        "REST APIs"
+      ]
+    },
+    {
+      "id": "job-0003",
+      "reqId": "TSR-2026-021",
+      "title": "Business Intelligence Consultant",
+      "summary": "Lead BI engagements end to end: define the metric layer, design the semantic model, and get a client's leadership team onto one set of numbers.",
+      "department": "Analytics",
+      "location": "Remote, India",
+      "workMode": "Remote",
+      "employmentType": "Full-time",
+      "seniority": "Senior",
+      "experience": "5-8 years",
+      "salaryText": "20-28 LPA",
+      "postedDate": "2026-11-10",
+      "closingDate": "2026-12-31",
+      "skills": [
+        "Power BI",
+        "DAX",
+        "SQL",
+        "Data Modelling"
+      ]
+    },
+    {
+      "id": "job-0004",
+      "reqId": "TSR-2027-002",
+      "title": "AI Solutions Intern",
+      "summary": "A six-month internship building LLM-backed workflows for real client deliverables, with a mentor, a scoped project and a conversion path.",
+      "department": "AI",
+      "location": "Bengaluru, India",
+      "workMode": "Hybrid",
+      "employmentType": "Internship",
+      "seniority": "Entry level",
+      "experience": "0-1 years",
+      "salaryText": "35,000/month stipend",
+      "postedDate": "2026-11-27",
+      "closingDate": "2027-02-15",
+      "skills": [
+        "Python",
+        "LLM APIs",
+        "Prompt Engineering",
+        "Excel"
+      ]
+    }
+  ]
+}

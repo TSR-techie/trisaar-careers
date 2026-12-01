@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0001",
+    "title": "Data Analyst | TriSaar Consulting Careers",
+    "description": "Turn messy operational data into decision-ready reporting for clients across energy, financial services and industrial goods.",
+    "keywords": [
+      "Data Analyst",
+      "Power BI",
+      "SQL",
+      "Bengaluru",
+      "Analytics Jobs"
+    ],
+    "author": "TriSaar Consulting",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0001",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "job": {
+    "id": "job-0001",
+    "reqId": "TSR-2026-014",
+    "title": "Data Analyst",
+    "department": "Analytics",
+    "location": "Bengaluru, India",
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "workMode": "Hybrid",
+    "employmentType": "Full-time",
+    "seniority": "Mid level",
+    "experience": "2-4 years",
+    "salary": {
+      "text": "8-14 LPA",
+      "min": 800000,
+      "max": 1400000,
+      "currency": "INR",
+      "unit": "YEAR"
+    },
+    "postedDate": "2026-11-18",
+    "closingDate": "2027-01-15",
+    "openings": 2,
+    "skills": [
+      "SQL",
+      "Power BI",
+      "Excel",
+      "Python"
+    ],
+    "applyEmail": "trisaarconsulting@outlook.com",
+    "applyUrl": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Data%20Analyst%20%28TSR-2026-014%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Analytics",
+          "Full-time",
+          "Hybrid"
+        ],
+        "identity": "TSR-2026-014",
+        "title": "Data Analyst",
+        "subtitle": "Bengaluru, India | Hybrid | 2-4 years",
+        "description": "You will own the reporting layer for two to three client engagements: profiling source data, building models, and shipping dashboards that leadership actually uses. Expect direct client calls, short delivery cycles, and a lot of Excel-to-SQL translation.",
+        "actions": [
+          {
+            "label": "Apply for this role",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Data%20Analyst%20%28TSR-2026-014%29",
+            "type": "primary",
+            "icon": "mail"
+          },
+          {
+            "label": "See all open roles",
+            "target": "jobs.html",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Role Brief",
+          "fields": [
+            {
+              "label": "Department",
+              "value": "Analytics",
+              "icon": "grid"
+            },
+            {
+              "label": "Location",
+              "value": "Bengaluru, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Hybrid",
+              "icon": "network"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Experience",
+              "value": "2-4 years",
+              "icon": "duration"
+            },
+            {
+              "label": "Compensation",
+              "value": "8-14 LPA",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-11-18",
+              "icon": "document"
+            },
+            {
+              "label": "Apply by",
+              "value": "2027-01-15",
+              "icon": "calendar"
+            },
+            {
+              "label": "Openings",
+              "value": "2",
+              "icon": "people"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "responsibilities",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Responsibilities",
+        "title": "What you'll do",
+        "paragraphs": [],
+        "highlights": [
+          "Profile and clean client datasets across Excel, CSV and database exports.",
+          "Build and maintain Power BI dashboards with documented measures and refresh logic.",
+          "Translate an ambiguous business question into a defined metric and a testable query.",
+          "Write SQL and Python scripts that replace recurring manual reporting work.",
+          "Present findings to client stakeholders and defend the numbers in review calls."
+        ]
+      }
+    },
+    {
+      "id": "requirements",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Requirements",
+        "title": "What we're looking for",
+        "paragraphs": [],
+        "highlights": [
+          "2-4 years in analytics, consulting, or an operations reporting role.",
+          "Strong SQL: joins, window functions, and query performance awareness.",
+          "Power BI or Tableau at a level where you can build without a template.",
+          "Advanced Excel, including Power Query and structured models.",
+          "Clear written English; you will document your own work.",
+          "Comfortable working from a client brief that is not fully specified."
+        ]
+      }
+    },
+    {
+      "id": "offer",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "What we offer",
+        "title": "Why this role",
+        "paragraphs": [],
+        "highlights": [
+          "Direct client exposure from month one, not after a year of shadowing.",
+          "A structured review cycle with a named mentor and a written growth plan.",
+          "Hybrid working: two days a week in the Bengaluru office.",
+          "Certification budget for Power BI, Azure or Databricks.",
+          "Health cover for you and dependants."
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply for Data Analyst",
+        "body": "Send your CV to trisaarconsulting@outlook.com with the subject line \"Application - Data Analyst (TSR-2026-014)\". Shortlisted candidates hear back within a week. Applications close on 2027-01-15.",
+        "actions": [
+          {
+            "label": "Email your application",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Data%20Analyst%20%28TSR-2026-014%29",
+            "type": "primary"
+          },
+          {
+            "label": "Back to open roles",
+            "target": "jobs.html",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

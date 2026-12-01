@@ -1,0 +1,267 @@
+/* ==========================================================
+   TriSaar Careers - page styles
+   Builds on variables.css / components.css tokens.
+   ========================================================== */
+
+/* ---------- Landing hero ---------- */
+
+.careers-hero {
+    padding: clamp(3rem, 7vw, 6rem) 0 clamp(2.5rem, 5vw, 4rem);
+    background:
+        radial-gradient(circle at 12% 18%, rgba(239, 68, 68, .10), transparent 55%),
+        radial-gradient(circle at 88% 8%, rgba(153, 27, 27, .07), transparent 50%),
+        var(--color-background);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.careers-hero-inner {
+    max-width: 62rem;
+}
+
+.careers-hero-title {
+    margin: var(--space-3) 0 var(--space-4);
+    font-family: var(--font-family-heading);
+    font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+    line-height: 1.1;
+    font-weight: var(--font-bold);
+    color: var(--color-heading);
+    letter-spacing: -0.02em;
+}
+
+.careers-hero-accent {
+    display: block;
+    color: var(--color-primary);
+}
+
+.careers-hero-lede {
+    max-width: 44rem;
+    margin: 0 0 var(--space-5);
+    font-size: var(--text-lg);
+    line-height: 1.7;
+    color: var(--color-body);
+}
+
+.careers-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+}
+
+.careers-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-6);
+    margin: 0;
+    padding: var(--space-5) 0 0;
+    list-style: none;
+    border-top: 1px solid var(--color-border);
+}
+
+.careers-facts li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.careers-facts strong {
+    font-size: var(--text-xl);
+    font-weight: var(--font-semibold);
+    color: var(--color-heading);
+}
+
+.careers-facts span {
+    font-size: var(--text-sm);
+    color: var(--color-muted);
+}
+
+/* ---------- Sections ---------- */
+
+.careers-section {
+    padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+}
+
+.careers-section--alt {
+    background: var(--color-surface-dark);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.careers-section-title {
+    margin: var(--space-3) 0 var(--space-6);
+    max-width: 34rem;
+    font-family: var(--font-family-heading);
+    font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+    line-height: 1.2;
+    font-weight: var(--font-semibold);
+    color: var(--color-heading);
+}
+
+.careers-section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+    margin-bottom: var(--space-2);
+}
+
+.careers-section-head .careers-section-title {
+    margin-bottom: var(--space-5);
+}
+
+.careers-section-link {
+    margin-bottom: var(--space-5);
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+    color: var(--color-accent);
+    text-decoration: none;
+    border-bottom: 2px solid var(--color-primary-light);
+}
+
+.careers-section-link:hover {
+    color: var(--color-primary-hover);
+    border-bottom-color: var(--color-primary);
+}
+
+/* ---------- Pillars ---------- */
+
+.careers-pillars {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: var(--space-4);
+}
+
+.careers-pillar {
+    padding: var(--space-5);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+}
+
+.careers-pillar h3 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--text-lg);
+    font-weight: var(--font-semibold);
+    color: var(--color-heading);
+}
+
+.careers-pillar p {
+    margin: 0;
+    font-size: var(--text-base);
+    line-height: 1.65;
+    color: var(--color-body);
+}
+
+/* ---------- Role preview grid ---------- */
+
+.careers-roles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+    gap: var(--space-4);
+}
+
+/* ---------- Job cards (media-less) ---------- */
+
+.job-card .case-index-card-body {
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    height: 100%;
+}
+
+.job-card .case-index-card-summary {
+    flex: 1;
+}
+
+/* ---------- Closing CTA ---------- */
+
+.careers-cta {
+    padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+    background: var(--color-heading);
+    color: var(--color-white);
+}
+
+.careers-cta-inner {
+    max-width: 44rem;
+    text-align: center;
+}
+
+.careers-cta h2 {
+    margin: 0 0 var(--space-3);
+    font-size: clamp(1.4rem, 2.4vw, 2rem);
+    font-weight: var(--font-semibold);
+    color: var(--color-white);
+}
+
+.careers-cta p {
+    margin: 0 0 var(--space-5);
+    color: rgba(255, 255, 255, .78);
+    line-height: 1.7;
+}
+
+/* ---------- Closed role notice ---------- */
+
+.job-closed-notice {
+    padding: var(--space-4) 0;
+    background: #FEF3C7;
+    border-bottom: 1px solid #FCD34D;
+}
+
+.job-closed-notice .case-study-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.job-closed-notice strong {
+    color: #92400E;
+    font-weight: var(--font-semibold);
+}
+
+.job-closed-notice p {
+    margin: 0;
+    flex: 1 1 18rem;
+    color: #78350F;
+    font-size: var(--text-sm);
+}
+
+.job-closed-notice .btn {
+    padding: 0.5rem 1rem;
+    font-size: var(--text-sm);
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 640px) {
+    .careers-facts {
+        gap: var(--space-4);
+    }
+
+    .careers-hero-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* ---------- Filter bar: four facets need a second row on mid screens ---------- */
+
+@media (max-width: 1320px) {
+    .case-index-filters {
+        grid-template-columns: minmax(0, 1fr) auto auto;
+    }
+
+    .case-index-filter-controls {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .case-index-filter-controls {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

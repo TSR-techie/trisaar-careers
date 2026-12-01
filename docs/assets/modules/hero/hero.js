@@ -52,18 +52,18 @@ function renderTitle(part) {
 
     if (!text) return null;
 
-    const existing = document.getElementById("case-study-heading");
+    const existing = document.getElementById("job-heading");
 
     if (existing) {
         existing.textContent = text;
         existing.className = "cs-hero-title";
-        existing.id = "case-study-heading";
+        existing.id = "job-heading";
         return existing;
     }
 
     return createElement("h1", {
         className: "cs-hero-title",
-        attributes: { id: "case-study-heading" },
+        attributes: { id: "job-heading" },
         text
     });
 }
@@ -188,7 +188,7 @@ function renderBrief(part) {
     header.append(
         icon("document", "cs-hero-brief-header-icon"),
         createElement("span", {
-            text: data.title || "Case Brief"
+            text: data.title || "Role Brief"
         })
     );
 
@@ -296,12 +296,12 @@ function renderSaraNavLink(direction, targetId) {
     if (!targetId) return null;
 
     const isPrev = direction === "prev";
-    const label = isPrev ? "Previous Sāra" : "Next Sāra";
+    const label = isPrev ? "Previous role" : "Next role";
 
     const link = createElement("a", {
         className: `cs-hero-nav cs-hero-nav--${direction}`,
         attributes: {
-            href: `case-study.html?id=${encodeURIComponent(targetId)}`,
+            href: `job.html?id=${encodeURIComponent(targetId)}`,
             "aria-label": label,
             title: label
         }
@@ -327,7 +327,7 @@ function renderSaraNav(context = {}) {
 
     const nav = createElement("nav", {
         className: "cs-hero-sara-nav",
-        attributes: { "aria-label": "Sāra case studies" }
+        attributes: { "aria-label": "Open roles" }
     });
 
     if (prev) nav.append(prev);

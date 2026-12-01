@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0003",
+    "title": "Business Intelligence Consultant | TriSaar Consulting Careers",
+    "description": "Lead BI engagements end to end: define the metric layer, design the semantic model, and get a client's leadership team onto one set of numbers.",
+    "keywords": [
+      "BI Consultant",
+      "Power BI",
+      "DAX",
+      "Remote Jobs India",
+      "Analytics"
+    ],
+    "author": "TriSaar Consulting",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0003",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "job": {
+    "id": "job-0003",
+    "reqId": "TSR-2026-021",
+    "title": "Business Intelligence Consultant",
+    "department": "Analytics",
+    "location": "Remote, India",
+    "city": "India",
+    "region": "Remote",
+    "workMode": "Remote",
+    "employmentType": "Full-time",
+    "seniority": "Senior",
+    "experience": "5-8 years",
+    "salary": {
+      "text": "20-28 LPA",
+      "min": 2000000,
+      "max": 2800000,
+      "currency": "INR",
+      "unit": "YEAR"
+    },
+    "postedDate": "2026-11-10",
+    "closingDate": "2026-12-31",
+    "openings": 1,
+    "skills": [
+      "Power BI",
+      "DAX",
+      "SQL",
+      "Data Modelling"
+    ],
+    "applyEmail": "trisaarconsulting@outlook.com",
+    "applyUrl": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Business%20Intelligence%20Consultant%20%28TSR-2026-021%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Analytics",
+          "Full-time",
+          "Remote"
+        ],
+        "identity": "TSR-2026-021",
+        "title": "Business Intelligence Consultant",
+        "subtitle": "Remote, India | Remote | 5-8 years",
+        "description": "You will be the person clients call when two departments report different revenue numbers. The work is part modelling, part politics: agreeing definitions, documenting them, and holding the line when someone wants a bespoke exception.",
+        "actions": [
+          {
+            "label": "Apply for this role",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Business%20Intelligence%20Consultant%20%28TSR-2026-021%29",
+            "type": "primary",
+            "icon": "mail"
+          },
+          {
+            "label": "See all open roles",
+            "target": "jobs.html",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Role Brief",
+          "fields": [
+            {
+              "label": "Department",
+              "value": "Analytics",
+              "icon": "grid"
+            },
+            {
+              "label": "Location",
+              "value": "Remote, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Remote",
+              "icon": "network"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Experience",
+              "value": "5-8 years",
+              "icon": "duration"
+            },
+            {
+              "label": "Compensation",
+              "value": "20-28 LPA",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-11-10",
+              "icon": "document"
+            },
+            {
+              "label": "Apply by",
+              "value": "2026-12-31",
+              "icon": "calendar"
+            },
+            {
+              "label": "Openings",
+              "value": "1",
+              "icon": "people"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "responsibilities",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Responsibilities",
+        "title": "What you'll do",
+        "paragraphs": [],
+        "highlights": [
+          "Run discovery workshops to agree metric definitions with client leadership.",
+          "Design semantic models and star schemas that survive new source systems.",
+          "Own DAX measure design, including performance tuning on large models.",
+          "Set the BI governance standard for the engagement and document it.",
+          "Mentor analysts on the team and review their models before client delivery."
+        ]
+      }
+    },
+    {
+      "id": "requirements",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Requirements",
+        "title": "What we're looking for",
+        "paragraphs": [],
+        "highlights": [
+          "5-8 years in BI or analytics engineering, including client-facing delivery.",
+          "Deep Power BI: DAX, model design, row-level security, deployment pipelines.",
+          "Strong SQL and a working grasp of warehouse modelling.",
+          "Experience resolving conflicting metric definitions across business units.",
+          "Written communication strong enough to publish a definition document.",
+          "Available to overlap with IST working hours from anywhere in India."
+        ]
+      }
+    },
+    {
+      "id": "offer",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "What we offer",
+        "title": "Why this role",
+        "paragraphs": [],
+        "highlights": [
+          "Remote-first with no return-to-office requirement.",
+          "Own the BI practice standard rather than following someone else's.",
+          "Quarterly on-site sprint with the team, travel covered.",
+          "Certification and conference budget.",
+          "Health cover for you and dependants."
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply for Business Intelligence Consultant",
+        "body": "Send your CV to trisaarconsulting@outlook.com with the subject line \"Application - Business Intelligence Consultant (TSR-2026-021)\". Shortlisted candidates hear back within a week. Applications close on 2026-12-31.",
+        "actions": [
+          {
+            "label": "Email your application",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Application%20-%20Business%20Intelligence%20Consultant%20%28TSR-2026-021%29",
+            "type": "primary"
+          },
+          {
+            "label": "Back to open roles",
+            "target": "jobs.html",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

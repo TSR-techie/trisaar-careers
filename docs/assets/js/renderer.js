@@ -1,50 +1,48 @@
 import { ComponentRegistry } from "./component-registry.js";
 import { createElement } from "./utils.js";
-import { applyCaseStudySeo } from "./seo.js";
+import { applyJobSeo, isClosed } from "./seo.js";
 
-function getCaseStudyId() {
+const DATA_ROOT = "./docs/assets/data/jobs";
+
+function getJobId() {
     const params = new URLSearchParams(window.location.search);
     const id = params.get("id");
-    return id && /^[a-zA-Z0-9_-]+$/.test(id) ? id : "sara-0001";
+    return id && /^[a-zA-Z0-9_-]+$/.test(id) ? id : null;
 }
 
-function resolveNeighbors(caseId, cases = []) {
-    const index = cases.indexOf(caseId);
+function resolveNeighbors(jobId, jobs = []) {
+    const index = jobs.indexOf(jobId);
 
     if (index === -1) {
         return { prevId: null, nextId: null };
     }
 
     return {
-        prevId: index > 0 ? cases[index - 1] : null,
-        nextId: index < cases.length - 1 ? cases[index + 1] : null
+        prevId: index > 0 ? jobs[index - 1] : null,
+        nextId: index < jobs.length - 1 ? jobs[index + 1] : null
     };
 }
 
-async function loadSaraIndex() {
+async function loadJobIndex() {
     try {
-        const response = await fetch("./docs/assets/data/sara-index.json");
-
-        if (!response.ok) {
-            return [];
-        }
-
+        const response = await fetch(`${DATA_ROOT}/jobs-index.json`);
+        if (!response.ok) return [];
         const data = await response.json();
-        return Array.isArray(data.cases) ? data.cases : [];
+        return Array.isArray(data.jobs) ? data.jobs : [];
     } catch (error) {
-        console.warn("Unable to load sara-index.json", error);
+        console.warn("Unable to load jobs-index.json", error);
         return [];
     }
 }
 
-function takeCaseHeading(root) {
-    return root.querySelector("#case-study-heading")
+function takeHeading(root) {
+    return root.querySelector("#job-heading")
         || root.querySelector("h1.cs-hero-title")
         || root.querySelector("h1");
 }
 
 function clearRootKeepHeading(root) {
-    const heading = takeCaseHeading(root);
+    const heading = takeHeading(root);
 
     Array.from(root.childNodes).forEach((child) => {
         if (child !== heading) child.remove();
@@ -54,35 +52,27 @@ function clearRootKeepHeading(root) {
 }
 
 function renderError(root, message) {
-    const heading = takeCaseHeading(root);
+    const heading = takeHeading(root);
     clearRootKeepHeading(root);
 
-    const error = createElement("section", {
-        className: "case-study-error"
-    });
-
-    const container = createElement("div", {
-        className: "case-study-container"
-    });
+    const error = createElement("section", { className: "case-study-error" });
+    const container = createElement("div", { className: "case-study-container" });
 
     const title = heading || createElement("h1", {
         className: "case-study-error-title",
-        attributes: { id: "case-study-heading" }
+        attributes: { id: "job-heading" }
     });
     title.className = "case-study-error-title";
-    title.id = "case-study-heading";
-    title.textContent = "Case study not found";
+    title.id = "job-heading";
+    title.textContent = "Role not found";
 
     container.append(
         title,
-        createElement("p", {
-            className: "case-study-error-body",
-            text: message
-        }),
+        createElement("p", { className: "case-study-error-body", text: message }),
         createElement("a", {
             className: "btn btn-primary",
-            text: "Back to home",
-            attributes: { href: "index.html" }
+            text: "See all open roles",
+            attributes: { href: "jobs.html" }
         })
     );
 
@@ -90,34 +80,63 @@ function renderError(root, message) {
     root.append(error);
 }
 
-export async function renderCaseStudy() {
-    const root = document.getElementById("case-study-root");
+function renderClosedNotice(job) {
+    const notice = createElement("section", { className: "job-closed-notice" });
+    const container = createElement("div", { className: "case-study-container" });
+
+    container.append(
+        createElement("strong", { text: `This role closed on ${job.closingDate}.` }),
+        createElement("p", {
+            text: "Applications are no longer reviewed for this posting. Email us your CV and we will keep it on file for the next opening."
+        }),
+        createElement("a", {
+            className: "btn btn-secondary",
+            text: "See current openings",
+            attributes: { href: "jobs.html" }
+        })
+    );
+
+    notice.append(container);
+    return notice;
+}
+
+export async function renderJob() {
+    const root = document.getElementById("job-root");
 
     if (!root) {
-        console.error("Missing #case-study-root");
+        console.error("Missing #job-root");
         return;
     }
 
-    const id = getCaseStudyId();
+    const id = getJobId();
+
+    if (!id) {
+        renderError(root, "No role was specified. Pick a role from the list of open positions.");
+        return;
+    }
 
     try {
-        const [caseResponse, cases] = await Promise.all([
-            fetch(`./docs/assets/data/${id}.json`),
-            loadSaraIndex()
+        const [jobResponse, jobs] = await Promise.all([
+            fetch(`${DATA_ROOT}/${id}.json`),
+            loadJobIndex()
         ]);
 
-        if (!caseResponse.ok) {
-            throw new Error(`Unable to load case study "${id}" (${caseResponse.status}).`);
+        if (!jobResponse.ok) {
+            throw new Error(`Unable to load role "${id}" (${jobResponse.status}).`);
         }
 
-        const page = await caseResponse.json();
-        const { prevId, nextId } = resolveNeighbors(id, cases);
+        const page = await jobResponse.json();
+        const { prevId, nextId } = resolveNeighbors(id, jobs);
 
-        applyCaseStudySeo(page, id);
+        applyJobSeo(page, id);
 
         clearRootKeepHeading(root);
 
-        const context = { caseId: id, prevId, nextId };
+        if (isClosed(page.job)) {
+            root.append(renderClosedNotice(page.job));
+        }
+
+        const context = { jobId: id, prevId, nextId };
 
         for (const section of page.sections || []) {
             if (section.visible === false) continue;
@@ -137,9 +156,6 @@ export async function renderCaseStudy() {
         }
     } catch (error) {
         console.error(error);
-        renderError(
-            root,
-            error.message || `Unable to load case study "${id}".`
-        );
+        renderError(root, error.message || `Unable to load role "${id}".`);
     }
 }
