@@ -2,4 +2,4 @@ User-agent: *
 
 Allow: /
 
-Sitemap: https://tsr-techie.github.io/trisaar-consulting/sitemap.xml
+Sitemap: https://tsr-techie.github.io/trisaar-careers/sitemap.xml
