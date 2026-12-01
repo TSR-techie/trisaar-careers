@@ -2,16 +2,18 @@
   "schemaVersion": "1.0",
   "meta": {
     "id": "job-0004",
-    "title": "AI Solutions Intern at Lumen Health | TriSaar Careers",
-    "description": "Six-month internship on a document-extraction workflow: build the Python pipeline, create the evaluation set, and measure accuracy before anything reaches a clinician.",
+    "title": "Associate Manager Analytics (Hyd) at Sigmoid | TriSaar Careers",
+    "description": "Associate Manager Analytics in Hyderabad leading a team of data analysts: translate client business problems into statistical/ML solutions, build BI dashboards, and collaborate with data scientists and engineers.",
     "keywords": [
-      "AI Solutions Intern",
-      "Lumen Health",
-      "Bengaluru, India",
-      "AI & ML",
+      "Associate Manager Analytics (Hyd)",
+      "Sigmoid",
+      "Hyderabad, Andhra Pradesh, India",
+      "Data Analytics",
+      "MS SQL",
+      "Power BI",
+      "Tableau",
       "Python",
-      "LLM APIs",
-      "Prompt Engineering"
+      "PySpark"
     ],
     "author": "TriSaar Careers",
     "themeColor": "#B91C1C",
@@ -21,28 +23,30 @@
   },
   "listing": {
     "id": "job-0004",
-    "title": "AI Solutions Intern",
-    "company": "Lumen Health",
-    "function": "AI & ML",
-    "location": "Bengaluru, India",
-    "city": "Bengaluru",
-    "region": "Karnataka",
-    "workMode": "Hybrid",
-    "experienceLevel": "Fresher",
-    "employmentType": "Internship",
-    "salaryBand": "35,000/month",
-    "sourceSite": "Indeed",
-    "sourceUrl": "https://example.com/jobs/lumen-ai-intern",
-    "postedDate": "2026-11-29",
-    "addedDate": "2026-11-30",
+    "title": "Associate Manager Analytics (Hyd)",
+    "company": "Sigmoid",
+    "function": "Data Analytics",
+    "location": "Hyderabad, Andhra Pradesh, India",
+    "city": "Hyderabad",
+    "region": "Andhra Pradesh",
+    "workMode": "Not specified",
+    "experienceLevel": "4-6 years",
+    "employmentType": "Not specified",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Sigmoid Careers",
+    "sourceUrl": "https://job-boards.greenhouse.io/sigmoid/jobs/8620634002",
+    "postedDate": "Not disclosed",
+    "addedDate": "2026-12-01",
     "tags": [
+      "MS SQL",
+      "Power BI",
+      "Tableau",
       "Python",
-      "LLM APIs",
-      "Prompt Engineering"
+      "PySpark"
     ],
     "status": "open",
     "applyUrl": "apply.html?id=job-0004",
-    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20AI%20Solutions%20Intern%20at%20Lumen%20Health%20%28job-0004%29"
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Associate%20Manager%20Analytics%20%28Hyd%29%20at%20Sigmoid%20%28job-0004%29"
   },
   "sections": [
     {
@@ -52,14 +56,12 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "AI & ML",
-          "Hybrid",
-          "Internship"
+          "Data Analytics"
         ],
-        "identity": "Lumen Health",
-        "title": "AI Solutions Intern",
-        "subtitle": "Bengaluru, India | Fresher | 35,000/month",
-        "description": "Six-month internship on a document-extraction workflow: build the Python pipeline, create the evaluation set, and measure accuracy before anything reaches a clinician.",
+        "identity": "Sigmoid",
+        "title": "Associate Manager Analytics (Hyd)",
+        "subtitle": "Hyderabad, Andhra Pradesh, India | 4-6 years | Salary not disclosed",
+        "description": "Associate Manager Analytics in Hyderabad leading a team of data analysts: translate client business problems into statistical/ML solutions, build BI dashboards, and collaborate with data scientists and engineers.",
         "actions": [
           {
             "label": "Go to original posting",
@@ -69,7 +71,7 @@
           },
           {
             "label": "Report this listing",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20AI%20Solutions%20Intern%20at%20Lumen%20Health%20%28job-0004%29",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Associate%20Manager%20Analytics%20%28Hyd%29%20at%20Sigmoid%20%28job-0004%29",
             "type": "secondary"
           }
         ],
@@ -78,47 +80,47 @@
           "fields": [
             {
               "label": "Company",
-              "value": "Lumen Health",
+              "value": "Sigmoid",
               "icon": "building"
             },
             {
               "label": "Location",
-              "value": "Bengaluru, India",
+              "value": "Hyderabad, Andhra Pradesh, India",
               "icon": "globe"
             },
             {
               "label": "Work mode",
-              "value": "Hybrid",
+              "value": "Not specified",
               "icon": "network"
             },
             {
               "label": "Experience",
-              "value": "Fresher",
+              "value": "4-6 years",
               "icon": "duration"
             },
             {
               "label": "Employment",
-              "value": "Internship",
+              "value": "Not specified",
               "icon": "person"
             },
             {
               "label": "Salary",
-              "value": "35,000/month",
+              "value": "Not disclosed",
               "icon": "trend-up"
             },
             {
               "label": "Posted",
-              "value": "2026-11-29",
+              "value": "Not disclosed",
               "icon": "document"
             },
             {
               "label": "Added to board",
-              "value": "2026-11-30",
+              "value": "2026-12-01",
               "icon": "calendar"
             },
             {
               "label": "Source",
-              "value": "Indeed",
+              "value": "Sigmoid Careers",
               "icon": "external"
             }
           ]
@@ -135,10 +137,10 @@
         "title": "What this job involves",
         "paragraphs": [],
         "highlights": [
-          "Final-year students and recent graduates eligible",
-          "Stipend stated at 35,000 per month",
-          "Hybrid, three days a week in office",
-          "Conversion to full-time is possible"
+          "4-6 years of relevant analytics experience with a B.E./B.Tech, MBA, or advanced degree in Mathematics/Statistics or equivalent",
+          "Engage with clients, map business processes visually, and translate business problems into statistical/ML analytical structures",
+          "Manage a team of data analysts and collaborate with data scientists and engineers to embed AI and analytics into client decisions",
+          "Generate quantitative data cuts, survey cleanups/weightings/cross-tabs, and BI visualizations"
         ]
       }
     },
@@ -152,9 +154,10 @@
         "title": "Tools and skills in this listing",
         "paragraphs": [],
         "highlights": [
-          "Python",
-          "LLM APIs",
-          "Prompt Engineering"
+          "MS SQL Database & Python (SciPy, NumPy, Pandas, IPython, Scikit-learn)",
+          "Power BI, Tableau, QlikView, or Spotfire",
+          "PySpark, Jupyter, Linux, and AWS (plus)",
+          "Statistical/ML modeling, quantitative analysis, storyboarding, and client/team management"
         ]
       }
     },
@@ -164,8 +167,8 @@
       "variant": "centered",
       "visible": true,
       "data": {
-        "title": "Apply on Indeed",
-        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Lumen Health handles your application. If the link is dead, use Report this listing.",
+        "title": "Apply on Sigmoid Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Sigmoid handles your application. If the link is dead, use Report this listing.",
         "actions": [
           {
             "label": "Continue to original posting",

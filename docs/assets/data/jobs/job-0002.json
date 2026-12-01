@@ -2,16 +2,18 @@
   "schemaVersion": "1.0",
   "meta": {
     "id": "job-0002",
-    "title": "Automation Engineer at Kestrel Logistics | TriSaar Careers",
-    "description": "Automation of internal logistics workflows: replacing manual spreadsheet handoffs with scripts and Power Automate flows, with handover documentation for the operations team.",
+    "title": "Data Analyst at bp | TriSaar Careers",
+    "description": "Data Analyst in bp's customers & products (C&P) business and technology centre in Pune: analyze business performance, build Power BI and AI-assisted interactive dashboards, support statistical/ML projects, and drive operational efficiency.",
     "keywords": [
-      "Automation Engineer",
-      "Kestrel Logistics",
+      "Data Analyst",
+      "bp",
       "Pune, India",
-      "Automation",
+      "IT&S",
+      "SQL",
       "Python",
-      "VBA",
-      "Power Automate"
+      "Power BI",
+      "Databricks",
+      "AWS"
     ],
     "author": "TriSaar Careers",
     "themeColor": "#B91C1C",
@@ -21,28 +23,30 @@
   },
   "listing": {
     "id": "job-0002",
-    "title": "Automation Engineer",
-    "company": "Kestrel Logistics",
-    "function": "Automation",
+    "title": "Data Analyst",
+    "company": "bp",
+    "function": "IT&S",
     "location": "Pune, India",
     "city": "Pune",
-    "region": "Maharashtra",
-    "workMode": "On-site",
-    "experienceLevel": "3-5 years",
+    "region": "Not specified",
+    "workMode": "Hybrid",
+    "experienceLevel": "3+ years",
     "employmentType": "Full-time",
-    "salaryBand": "12-18 LPA",
-    "sourceSite": "Naukri",
-    "sourceUrl": "https://example.com/jobs/kestrel-automation-engineer",
-    "postedDate": "2026-11-22",
-    "addedDate": "2026-11-27",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "bp careers",
+    "sourceUrl": "https://careers.bp.com/job-description/RQ117921",
+    "postedDate": "2026-11-30",
+    "addedDate": "2026-12-01",
     "tags": [
+      "SQL",
       "Python",
-      "VBA",
-      "Power Automate"
+      "Power BI",
+      "Databricks",
+      "AWS"
     ],
     "status": "open",
     "applyUrl": "apply.html?id=job-0002",
-    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Automation%20Engineer%20at%20Kestrel%20Logistics%20%28job-0002%29"
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20bp%20%28job-0002%29"
   },
   "sections": [
     {
@@ -52,14 +56,14 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Automation",
-          "On-site",
+          "IT&S",
+          "Hybrid",
           "Full-time"
         ],
-        "identity": "Kestrel Logistics",
-        "title": "Automation Engineer",
-        "subtitle": "Pune, India | 3-5 years | 12-18 LPA",
-        "description": "Automation of internal logistics workflows: replacing manual spreadsheet handoffs with scripts and Power Automate flows, with handover documentation for the operations team.",
+        "identity": "bp",
+        "title": "Data Analyst",
+        "subtitle": "Pune, India | 3+ years | Salary not disclosed",
+        "description": "Data Analyst in bp's customers & products (C&P) business and technology centre in Pune: analyze business performance, build Power BI and AI-assisted interactive dashboards, support statistical/ML projects, and drive operational efficiency.",
         "actions": [
           {
             "label": "Go to original posting",
@@ -69,7 +73,7 @@
           },
           {
             "label": "Report this listing",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Automation%20Engineer%20at%20Kestrel%20Logistics%20%28job-0002%29",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20bp%20%28job-0002%29",
             "type": "secondary"
           }
         ],
@@ -78,7 +82,7 @@
           "fields": [
             {
               "label": "Company",
-              "value": "Kestrel Logistics",
+              "value": "bp",
               "icon": "building"
             },
             {
@@ -88,12 +92,12 @@
             },
             {
               "label": "Work mode",
-              "value": "On-site",
+              "value": "Hybrid",
               "icon": "network"
             },
             {
               "label": "Experience",
-              "value": "3-5 years",
+              "value": "3+ years",
               "icon": "duration"
             },
             {
@@ -103,22 +107,22 @@
             },
             {
               "label": "Salary",
-              "value": "12-18 LPA",
+              "value": "Not disclosed",
               "icon": "trend-up"
             },
             {
               "label": "Posted",
-              "value": "2026-11-22",
+              "value": "2026-11-30",
               "icon": "document"
             },
             {
               "label": "Added to board",
-              "value": "2026-11-27",
+              "value": "2026-12-01",
               "icon": "calendar"
             },
             {
               "label": "Source",
-              "value": "Naukri",
+              "value": "bp careers",
               "icon": "external"
             }
           ]
@@ -135,10 +139,10 @@
         "title": "What this job involves",
         "paragraphs": [],
         "highlights": [
-          "Python and VBA are both used day to day",
-          "On-site in Pune; travel to two warehouse sites per month",
-          "Reports to the head of operations, not IT",
-          "Salary band published at 12-18 LPA"
+          "3+ years' experience in data analytics (preferably energy or convenience sector) with a Bachelor's degree in a quantitative or business discipline",
+          "Collect, validate, and analyze data from multiple business systems to produce recurring retail scorecards, ad-hoc analyses, and anomaly checks",
+          "Work on statistical/ML projects (regression, classification, clustering) and leverage Cursor and Claude Code to build interactive data tools and dashboards",
+          "Hybrid full-time role in Pune (shifts noted: 09:30–18:30 IST / 12:30–21:30 IST); no travel expected"
         ]
       }
     },
@@ -152,9 +156,10 @@
         "title": "Tools and skills in this listing",
         "paragraphs": [],
         "highlights": [
-          "Python",
-          "VBA",
-          "Power Automate"
+          "SQL & Python (pandas, NumPy, scikit-learn)",
+          "Power BI & AI-assisted dashboarding (Cursor, Claude Code)",
+          "Databricks, AWS, ETL, and data cleansing/integration",
+          "Statistical/ML modeling (regression, classification, clustering, time-series forecasting) & root-cause analysis"
         ]
       }
     },
@@ -164,8 +169,8 @@
       "variant": "centered",
       "visible": true,
       "data": {
-        "title": "Apply on Naukri",
-        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Kestrel Logistics handles your application. If the link is dead, use Report this listing.",
+        "title": "Apply on bp careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where bp handles your application. If the link is dead, use Report this listing.",
         "actions": [
           {
             "label": "Continue to original posting",

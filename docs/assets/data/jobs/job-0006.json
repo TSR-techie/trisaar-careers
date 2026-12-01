@@ -2,17 +2,17 @@
   "schemaVersion": "1.0",
   "meta": {
     "id": "job-0006",
-    "title": "Senior Data Engineer at Vertex Manufacturing | TriSaar Careers",
-    "description": "Own the ingestion layer for plant-floor sensor data: pipelines, schema contracts and the reliability work that keeps nightly loads on time.",
+    "title": "Data Analyst - Integrity & Risk at Grab | TriSaar Careers",
+    "description": "Analytics partner on Grab's Integrity (Trust, Identity, and Safety) team in Bangalore: analyze user behavior and product funnels, detect anomalies, build data-driven risk rules, and automate routine metric reviews.",
     "keywords": [
-      "Senior Data Engineer",
-      "Vertex Manufacturing",
-      "Hyderabad, India",
+      "Data Analyst - Integrity & Risk",
+      "Grab",
+      "Bangalore, India",
       "Data & Analytics",
-      "Python",
-      "Airflow",
       "SQL",
-      "Azure"
+      "Python",
+      "Power BI",
+      "Tableau"
     ],
     "author": "TriSaar Careers",
     "themeColor": "#B91C1C",
@@ -22,29 +22,30 @@
   },
   "listing": {
     "id": "job-0006",
-    "title": "Senior Data Engineer",
-    "company": "Vertex Manufacturing",
+    "title": "Data Analyst - Integrity & Risk",
+    "company": "Grab",
     "function": "Data & Analytics",
-    "location": "Hyderabad, India",
-    "city": "Hyderabad",
-    "region": "Telangana",
-    "workMode": "Hybrid",
-    "experienceLevel": "5-8 years",
+    "location": "Bangalore, India",
+    "city": "Bangalore",
+    "region": "Not specified",
+    "workMode": "Not specified",
+    "experienceLevel": "2+ years",
     "employmentType": "Full-time",
     "salaryBand": "Not disclosed",
-    "sourceSite": "LinkedIn",
-    "sourceUrl": "https://example.com/jobs/vertex-senior-data-engineer",
-    "postedDate": "2026-11-10",
-    "addedDate": "2026-11-14",
+    "sourceSite": "Grab Careers",
+    "sourceUrl": "https://www.grab.careers/en/jobs/744000164509489/data-analyst-integrity-risk/",
+    "postedDate": "2026-12-01",
+    "addedDate": "2026-12-01",
     "tags": [
-      "Python",
-      "Airflow",
       "SQL",
-      "Azure"
+      "Python",
+      "Power BI",
+      "Tableau",
+      "GenAI"
     ],
     "status": "open",
     "applyUrl": "apply.html?id=job-0006",
-    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Senior%20Data%20Engineer%20at%20Vertex%20Manufacturing%20%28job-0006%29"
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20-%20Integrity%20%26%20Risk%20at%20Grab%20%28job-0006%29"
   },
   "sections": [
     {
@@ -55,13 +56,12 @@
       "data": {
         "taxonomy": [
           "Data & Analytics",
-          "Hybrid",
           "Full-time"
         ],
-        "identity": "Vertex Manufacturing",
-        "title": "Senior Data Engineer",
-        "subtitle": "Hyderabad, India | 5-8 years | Not disclosed",
-        "description": "Own the ingestion layer for plant-floor sensor data: pipelines, schema contracts and the reliability work that keeps nightly loads on time.",
+        "identity": "Grab",
+        "title": "Data Analyst - Integrity & Risk",
+        "subtitle": "Bangalore, India | 2+ years | Salary not disclosed",
+        "description": "Analytics partner on Grab's Integrity (Trust, Identity, and Safety) team in Bangalore: analyze user behavior and product funnels, detect anomalies, build data-driven risk rules, and automate routine metric reviews.",
         "actions": [
           {
             "label": "Go to original posting",
@@ -71,7 +71,7 @@
           },
           {
             "label": "Report this listing",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Senior%20Data%20Engineer%20at%20Vertex%20Manufacturing%20%28job-0006%29",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20-%20Integrity%20%26%20Risk%20at%20Grab%20%28job-0006%29",
             "type": "secondary"
           }
         ],
@@ -80,22 +80,22 @@
           "fields": [
             {
               "label": "Company",
-              "value": "Vertex Manufacturing",
+              "value": "Grab",
               "icon": "building"
             },
             {
               "label": "Location",
-              "value": "Hyderabad, India",
+              "value": "Bangalore, India",
               "icon": "globe"
             },
             {
               "label": "Work mode",
-              "value": "Hybrid",
+              "value": "Not specified",
               "icon": "network"
             },
             {
               "label": "Experience",
-              "value": "5-8 years",
+              "value": "2+ years",
               "icon": "duration"
             },
             {
@@ -110,17 +110,17 @@
             },
             {
               "label": "Posted",
-              "value": "2026-11-10",
+              "value": "2026-12-01",
               "icon": "document"
             },
             {
               "label": "Added to board",
-              "value": "2026-11-14",
+              "value": "2026-12-01",
               "icon": "calendar"
             },
             {
               "label": "Source",
-              "value": "LinkedIn",
+              "value": "Grab Careers",
               "icon": "external"
             }
           ]
@@ -137,10 +137,10 @@
         "title": "What this job involves",
         "paragraphs": [],
         "highlights": [
-          "Airflow and Azure Data Factory in the current stack",
-          "Manufacturing or IoT data experience is preferred",
-          "Hybrid, three days in Hyderabad",
-          "Pay not published on the original posting"
+          "2+ years of experience in data-related or quantitative fields with a Bachelor's in Analytics, Statistics, Computer Science, or related field",
+          "Analyze user behavior across account security, user safety, and content integrity, and assist in building anomaly detection systems",
+          "Ideate new risk signals, develop data-driven rules with stakeholders, and use Auto-Adaptive risk frameworks",
+          "Use GenAI tools to automate routine metric reviews/alerts and contribute to metric onboarding and data pipeline cleanups"
         ]
       }
     },
@@ -154,10 +154,10 @@
         "title": "Tools and skills in this listing",
         "paragraphs": [],
         "highlights": [
-          "Python",
-          "Airflow",
-          "SQL",
-          "Azure"
+          "SQL & Python",
+          "Power BI & Tableau",
+          "GenAI tools (Cursor, Gemini) & AI/ML concepts",
+          "Statistical techniques, experimentation, anomaly detection, and data pipelines"
         ]
       }
     },
@@ -167,8 +167,8 @@
       "variant": "centered",
       "visible": true,
       "data": {
-        "title": "Apply on LinkedIn",
-        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Vertex Manufacturing handles your application. If the link is dead, use Report this listing.",
+        "title": "Apply on Grab Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Grab handles your application. If the link is dead, use Report this listing.",
         "actions": [
           {
             "label": "Continue to original posting",

@@ -2,16 +2,17 @@
   "schemaVersion": "1.0",
   "meta": {
     "id": "job-0003",
-    "title": "Business Intelligence Consultant at Blue Harbour Finance | TriSaar Careers",
-    "description": "Client-facing BI delivery for a financial services group: agree metric definitions with business heads, design the semantic model, and hold the standard when teams ask for one-off exceptions.",
+    "title": "Power Automate and Power Apps Developer at Sigmoid | TriSaar Careers",
+    "description": "Hybrid Power Platform role in Bengaluru (3+ days/week in office): design and deploy Power Automate cloud/desktop flows, Power Apps, and RPA solutions integrated with Microsoft 365, Dynamics 365, and third-party APIs.",
     "keywords": [
-      "Business Intelligence Consultant",
-      "Blue Harbour Finance",
-      "Remote, India",
-      "Business Intelligence",
+      "Power Automate and Power Apps Developer",
+      "Sigmoid",
+      "Bengaluru, Karnataka, India",
+      "Data Analytics",
+      "Power Automate",
+      "Power Apps",
       "Power BI",
-      "DAX",
-      "SQL"
+      "RPA"
     ],
     "author": "TriSaar Careers",
     "themeColor": "#B91C1C",
@@ -21,28 +22,30 @@
   },
   "listing": {
     "id": "job-0003",
-    "title": "Business Intelligence Consultant",
-    "company": "Blue Harbour Finance",
-    "function": "Business Intelligence",
-    "location": "Remote, India",
-    "city": "India",
-    "region": "Remote",
-    "workMode": "Remote",
-    "experienceLevel": "5-8 years",
-    "employmentType": "Full-time",
-    "salaryBand": "20-28 LPA",
-    "sourceSite": "Company careers page",
-    "sourceUrl": "https://example.com/jobs/blueharbour-bi-consultant",
-    "postedDate": "2026-11-18",
-    "addedDate": "2026-11-24",
+    "title": "Power Automate and Power Apps Developer",
+    "company": "Sigmoid",
+    "function": "Data Analytics",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "workMode": "Hybrid",
+    "experienceLevel": "3-6 years",
+    "employmentType": "Not specified",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Sigmoid Careers",
+    "sourceUrl": "https://job-boards.greenhouse.io/sigmoid/jobs/8956084002",
+    "postedDate": "Not disclosed",
+    "addedDate": "2026-12-01",
     "tags": [
+      "Power Automate",
+      "Power Apps",
       "Power BI",
-      "DAX",
-      "SQL"
+      "RPA",
+      "REST APIs"
     ],
     "status": "open",
     "applyUrl": "apply.html?id=job-0003",
-    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Business%20Intelligence%20Consultant%20at%20Blue%20Harbour%20Finance%20%28job-0003%29"
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Power%20Automate%20and%20Power%20Apps%20Developer%20at%20Sigmoid%20%28job-0003%29"
   },
   "sections": [
     {
@@ -52,14 +55,13 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Business Intelligence",
-          "Remote",
-          "Full-time"
+          "Data Analytics",
+          "Hybrid"
         ],
-        "identity": "Blue Harbour Finance",
-        "title": "Business Intelligence Consultant",
-        "subtitle": "Remote, India | 5-8 years | 20-28 LPA",
-        "description": "Client-facing BI delivery for a financial services group: agree metric definitions with business heads, design the semantic model, and hold the standard when teams ask for one-off exceptions.",
+        "identity": "Sigmoid",
+        "title": "Power Automate and Power Apps Developer",
+        "subtitle": "Bengaluru, Karnataka, India | 3-6 years | Salary not disclosed",
+        "description": "Hybrid Power Platform role in Bengaluru (3+ days/week in office): design and deploy Power Automate cloud/desktop flows, Power Apps, and RPA solutions integrated with Microsoft 365, Dynamics 365, and third-party APIs.",
         "actions": [
           {
             "label": "Go to original posting",
@@ -69,7 +71,7 @@
           },
           {
             "label": "Report this listing",
-            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Business%20Intelligence%20Consultant%20at%20Blue%20Harbour%20Finance%20%28job-0003%29",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Power%20Automate%20and%20Power%20Apps%20Developer%20at%20Sigmoid%20%28job-0003%29",
             "type": "secondary"
           }
         ],
@@ -78,47 +80,47 @@
           "fields": [
             {
               "label": "Company",
-              "value": "Blue Harbour Finance",
+              "value": "Sigmoid",
               "icon": "building"
             },
             {
               "label": "Location",
-              "value": "Remote, India",
+              "value": "Bengaluru, Karnataka, India",
               "icon": "globe"
             },
             {
               "label": "Work mode",
-              "value": "Remote",
+              "value": "Hybrid",
               "icon": "network"
             },
             {
               "label": "Experience",
-              "value": "5-8 years",
+              "value": "3-6 years",
               "icon": "duration"
             },
             {
               "label": "Employment",
-              "value": "Full-time",
+              "value": "Not specified",
               "icon": "person"
             },
             {
               "label": "Salary",
-              "value": "20-28 LPA",
+              "value": "Not disclosed",
               "icon": "trend-up"
             },
             {
               "label": "Posted",
-              "value": "2026-11-18",
+              "value": "Not disclosed",
               "icon": "document"
             },
             {
               "label": "Added to board",
-              "value": "2026-11-24",
+              "value": "2026-12-01",
               "icon": "calendar"
             },
             {
               "label": "Source",
-              "value": "Company careers page",
+              "value": "Sigmoid Careers",
               "icon": "external"
             }
           ]
@@ -135,10 +137,10 @@
         "title": "What this job involves",
         "paragraphs": [],
         "highlights": [
-          "Fully remote, IST overlap required",
-          "DAX and semantic modelling depth is the core requirement",
-          "Mentoring two analysts is part of the role",
-          "Salary band published at 20-28 LPA"
+          "3-6 years of experience in Microsoft Power Platform with strong focus on Power Automate",
+          "Design, build, and maintain Cloud Flows, Desktop Flows (RPA), Power Apps, and reusable automation templates",
+          "Integrate Power Automate with SharePoint, Teams, Outlook, Dynamics 365, and third-party REST APIs while enforcing security and CoE governance",
+          "Hybrid role based in Bengaluru requiring at least 3 days per week in the office"
         ]
       }
     },
@@ -152,9 +154,10 @@
         "title": "Tools and skills in this listing",
         "paragraphs": [],
         "highlights": [
-          "Power BI",
-          "DAX",
-          "SQL"
+          "Microsoft Power Automate (Cloud & Desktop Flows / RPA), Power Apps, Power BI",
+          "Microsoft 365 (SharePoint, Teams, Outlook) & Dynamics 365",
+          "REST APIs, custom connectors, JSON, expressions, and workflow logic",
+          "Azure Logic Apps/Functions, Azure DevOps/GitHub CI/CD, AI Builder, and PL-500/PL-900 (preferred)"
         ]
       }
     },
@@ -164,8 +167,8 @@
       "variant": "centered",
       "visible": true,
       "data": {
-        "title": "Apply on Company careers page",
-        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Blue Harbour Finance handles your application. If the link is dead, use Report this listing.",
+        "title": "Apply on Sigmoid Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Sigmoid handles your application. If the link is dead, use Report this listing.",
         "actions": [
           {
             "label": "Continue to original posting",
