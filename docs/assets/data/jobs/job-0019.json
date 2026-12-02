@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0019",
+    "title": "Data Analyst at Credgenics | TriSaar Careers",
+    "description": "A product analytics role at a lending-tech SaaS company: own analysis for partner banks and NBFCs, from data models and segmentation to reporting.",
+    "keywords": [
+      "Data Analyst",
+      "Credgenics",
+      "Noida, Uttar Pradesh, India",
+      "Data & Analytics",
+      "SQL",
+      "Python",
+      "Advanced Excel"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0019",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0019",
+    "title": "Data Analyst",
+    "company": "Credgenics",
+    "function": "Data & Analytics",
+    "location": "Noida, Uttar Pradesh, India",
+    "city": "Noida",
+    "region": "Uttar Pradesh",
+    "workMode": "Not specified",
+    "experienceLevel": "4+ years",
+    "employmentType": "Full-time",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Accel Job Board",
+    "sourceUrl": "https://jobs.accel.com/companies/credgenics-2/jobs/100989242-data-analyst",
+    "postedDate": "2026-11-30",
+    "addedDate": "2026-12-02",
+    "tags": [
+      "SQL",
+      "Python",
+      "Advanced Excel",
+      "Tableau",
+      "NLP",
+      "Statistics"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0019",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20Credgenics%20%28job-0019%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Data & Analytics",
+          "Not specified",
+          "Full-time"
+        ],
+        "identity": "Credgenics",
+        "title": "Data Analyst",
+        "subtitle": "Noida, Uttar Pradesh, India | 4+ years | Not disclosed",
+        "description": "A product analytics role at a lending-tech SaaS company: own analysis for partner banks and NBFCs, from data models and segmentation to reporting.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0019",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20Credgenics%20%28job-0019%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "Credgenics",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Noida, Uttar Pradesh, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Not specified",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "4+ years",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-11-30",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-02",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "Accel Job Board",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Data Analyst at Credgenics, an NPA-resolution SaaS platform for banks and NBFCs, in Noida: take end-to-end ownership of product-driven analytics for partner lenders, work with SQL, Python and advanced Excel, build data models and segmentation, apply statistics and Tableau visualisation, and support data science work including NLP and exploratory analysis."
+        ],
+        "highlights": [
+          "Around 4 years of experience as a data analyst",
+          "SQL, Python and advanced Excel are the core tools, with Tableau for visualisation",
+          "Statistics background expected, including SPSS or SAS exposure",
+          "Full-time in Noida, Uttar Pradesh; applications go to Credgenics directly"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "SQL",
+          "Python",
+          "Advanced Excel",
+          "Tableau",
+          "NLP",
+          "Statistics"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on Accel Job Board",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Credgenics handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0019",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

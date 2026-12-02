@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0010",
+    "title": "Sr Data Analyst at Birlasoft | TriSaar Careers",
+    "description": "A GenAI engineering-flavoured analyst role: build enterprise AI solutions on Snowflake Cortex and the Databricks Mosaic AI ecosystem, including RAG and agentic applications.",
+    "keywords": [
+      "Sr Data Analyst",
+      "Birlasoft",
+      "Pune, Maharashtra, India",
+      "Data & Analytics",
+      "Snowflake",
+      "Snowflake Cortex",
+      "Databricks"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0010",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0010",
+    "title": "Sr Data Analyst",
+    "company": "Birlasoft",
+    "function": "Data & Analytics",
+    "location": "Pune, Maharashtra, India",
+    "city": "Pune",
+    "region": "Maharashtra",
+    "workMode": "Not specified",
+    "experienceLevel": "Not specified",
+    "employmentType": "Not specified",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Birlasoft Careers",
+    "sourceUrl": "https://jobs.birlasoft.com/job/Pune-Sr-Data-Analyst-INDI/60154044/",
+    "postedDate": "Not disclosed",
+    "addedDate": "2026-12-02",
+    "tags": [
+      "Snowflake",
+      "Snowflake Cortex",
+      "Databricks",
+      "Mosaic AI",
+      "RAG",
+      "GenAI"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0010",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Sr%20Data%20Analyst%20at%20Birlasoft%20%28job-0010%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Data & Analytics",
+          "Not specified",
+          "Not specified"
+        ],
+        "identity": "Birlasoft",
+        "title": "Sr Data Analyst",
+        "subtitle": "Pune, Maharashtra, India | Not specified | Not disclosed",
+        "description": "A GenAI engineering-flavoured analyst role: build enterprise AI solutions on Snowflake Cortex and the Databricks Mosaic AI ecosystem, including RAG and agentic applications.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0010",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Sr%20Data%20Analyst%20at%20Birlasoft%20%28job-0010%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "Birlasoft",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Pune, Maharashtra, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Not specified",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "Not specified",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Not specified",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "Not disclosed",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-02",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "Birlasoft Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Senior data analyst at Birlasoft's Hinjawadi office in Pune: design and build end-to-end AI/ML and GenAI solutions on Snowflake Cortex and the Databricks Mosaic AI ecosystem, including Databricks Genie and Agent Bricks for conversational analytics and AI agents, LLM use cases such as RAG and embeddings, and scalable feature-engineering pipelines."
+        ],
+        "highlights": [
+          "Mandatory hands-on Snowflake Cortex and Databricks Mosaic AI experience",
+          "Also requires Databricks Genie and Agent Bricks for conversational analytics and AI agents",
+          "Builds LLM use cases including RAG, embeddings and AI assistants",
+          "Office-based role at Birlasoft's Hinjawadi campus in Pune"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "Snowflake",
+          "Snowflake Cortex",
+          "Databricks",
+          "Mosaic AI",
+          "RAG",
+          "GenAI"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on Birlasoft Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Birlasoft handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0010",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

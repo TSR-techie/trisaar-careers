@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0008",
+    "title": "L4-Data Analyst-CRL at Sutherland | TriSaar Careers",
+    "description": "A hands-on data investigation role on an Azure data platform: write your own SQL, profile unfamiliar datasets, find data quality issues and trace them to root cause.",
+    "keywords": [
+      "L4-Data Analyst-CRL",
+      "Sutherland",
+      "Bengaluru, India",
+      "Data & Analytics",
+      "SQL",
+      "Azure Data Lake",
+      "Databricks"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0008",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0008",
+    "title": "L4-Data Analyst-CRL",
+    "company": "Sutherland",
+    "function": "Data & Analytics",
+    "location": "Bengaluru, India",
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "workMode": "On-site",
+    "experienceLevel": "5+ years",
+    "employmentType": "Full-time",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Sutherland Careers",
+    "sourceUrl": "https://www.jobs.sutherlandglobal.com/job-details/l4-data-analyst-crl-in-healthcare-jobs-1816877",
+    "postedDate": "Not disclosed",
+    "addedDate": "2026-12-02",
+    "tags": [
+      "SQL",
+      "Azure Data Lake",
+      "Databricks",
+      "Data Quality",
+      "Healthcare"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0008",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20L4-Data%20Analyst-CRL%20at%20Sutherland%20%28job-0008%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Data & Analytics",
+          "On-site",
+          "Full-time"
+        ],
+        "identity": "Sutherland",
+        "title": "L4-Data Analyst-CRL",
+        "subtitle": "Bengaluru, India | 5+ years | Not disclosed",
+        "description": "A hands-on data investigation role on an Azure data platform: write your own SQL, profile unfamiliar datasets, find data quality issues and trace them to root cause.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0008",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20L4-Data%20Analyst-CRL%20at%20Sutherland%20%28job-0008%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "Sutherland",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Bengaluru, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "On-site",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "5+ years",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "Not disclosed",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-02",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "Sutherland Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Senior data analyst in Sutherland's Enterprise Data and Analytics team in Bengaluru: take loosely defined business questions, write your own SQL to explore and profile data across an Azure Data Lake, Databricks and SQL platform, trace data quality issues to root cause, and support ingestion of new sources into the platform behind customer-facing applications. The posting states this is a data investigation role, not a dashboard or reporting position."
+        ],
+        "highlights": [
+          "Minimum 5 years of hands-on SQL writing your own queries, not running predefined reports",
+          "Explicitly not a dashboarding or requirements-documentation role",
+          "Works across Azure Data Lake, Databricks and the SQL layer, delivered through APIs",
+          "Full-time, on-site in Bengaluru; job reference REF48375Z"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "SQL",
+          "Azure Data Lake",
+          "Databricks",
+          "Data Quality",
+          "Healthcare"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on Sutherland Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Sutherland handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0008",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

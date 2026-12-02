@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0007",
+    "title": "AI-First Business and Data Analyst at Cognizant | TriSaar Careers",
+    "description": "An entry-level, AI-first analyst role in Cognizant's automation practice: analyse business processes and operational data, use AI assistants daily, and build Excel, Power BI and SQL analysis for enterprise clients.",
+    "keywords": [
+      "AI-First Business and Data Analyst",
+      "Cognizant",
+      "Dallas, Texas, United States",
+      "Data & Analytics",
+      "Excel",
+      "Power BI",
+      "SQL"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0007",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0007",
+    "title": "AI-First Business and Data Analyst",
+    "company": "Cognizant",
+    "function": "Data & Analytics",
+    "location": "Dallas, Texas, United States",
+    "city": "Dallas",
+    "region": "Texas",
+    "workMode": "Hybrid",
+    "experienceLevel": "0-2 years",
+    "employmentType": "Not specified",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Cognizant Careers",
+    "sourceUrl": "https://careers.cognizant.com/india-en/jobs/00070989952/ai-first-business-and-data-analyst/",
+    "postedDate": "2026-12-02",
+    "addedDate": "2026-12-02",
+    "tags": [
+      "Excel",
+      "Power BI",
+      "SQL",
+      "Python",
+      "Copilot",
+      "Agentic AI"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0007",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20AI-First%20Business%20and%20Data%20Analyst%20at%20Cognizant%20%28job-0007%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Data & Analytics",
+          "Hybrid",
+          "Not specified"
+        ],
+        "identity": "Cognizant",
+        "title": "AI-First Business and Data Analyst",
+        "subtitle": "Dallas, Texas, United States | 0-2 years | Not disclosed",
+        "description": "An entry-level, AI-first analyst role in Cognizant's automation practice: analyse business processes and operational data, use AI assistants daily, and build Excel, Power BI and SQL analysis for enterprise clients.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0007",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20AI-First%20Business%20and%20Data%20Analyst%20at%20Cognizant%20%28job-0007%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "Cognizant",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Dallas, Texas, United States",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Hybrid",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "0-2 years",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Not specified",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-12-02",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-02",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "Cognizant Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "AI-first business and data analyst in Cognizant's Intuitive Operations and Automation (IOA) practice, posted for Dallas, Texas: analyse business processes, requirements and operational data, use AI tools such as Microsoft Copilot, Claude, Gemini, ChatGPT and Codex daily, build analysis in Excel, Power BI and SQL, and support the design and adoption of agentic AI solutions. Recent graduates are welcome."
+        ],
+        "highlights": [
+          "Open to recent graduates: Bachelor's degree, no prior work experience required",
+          "Excel required; Power BI or SQL exposure is a plus, Python and Copilot Studio nice-to-have",
+          "Hybrid work model; posting lists Dallas, Texas while the body names Chicago and Teaneck offices",
+          "Start dates in October/November 2026 or January/February 2027"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "Excel",
+          "Power BI",
+          "SQL",
+          "Python",
+          "Copilot",
+          "Agentic AI"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on Cognizant Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Cognizant handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0007",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

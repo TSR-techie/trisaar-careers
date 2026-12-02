@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0009",
+    "title": "Data Analyst at Wipro | TriSaar Careers",
+    "description": "A backend data engineering and analytics role on Google's data stack: build SQL-based ETL pipelines and analytical datasets, then surface them through dashboards.",
+    "keywords": [
+      "Data Analyst",
+      "Wipro",
+      "Gurugram, Haryana, India",
+      "Data & Analytics",
+      "SQL",
+      "BigQuery",
+      "ETL"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0009",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0009",
+    "title": "Data Analyst",
+    "company": "Wipro",
+    "function": "Data & Analytics",
+    "location": "Gurugram, Haryana, India",
+    "city": "Gurugram",
+    "region": "Haryana",
+    "workMode": "Not specified",
+    "experienceLevel": "4-6 years",
+    "employmentType": "Not specified",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Wipro Careers",
+    "sourceUrl": "https://careers.wipro.com/job/Data-Analyst/220247-en_US/",
+    "postedDate": "2026-11-22",
+    "addedDate": "2026-12-02",
+    "tags": [
+      "SQL",
+      "BigQuery",
+      "ETL",
+      "PLX",
+      "Looker Studio",
+      "Python"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0009",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20Wipro%20%28job-0009%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Data & Analytics",
+          "Not specified",
+          "Not specified"
+        ],
+        "identity": "Wipro",
+        "title": "Data Analyst",
+        "subtitle": "Gurugram, Haryana, India | 4-6 years | Not disclosed",
+        "description": "A backend data engineering and analytics role on Google's data stack: build SQL-based ETL pipelines and analytical datasets, then surface them through dashboards.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0009",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20Wipro%20%28job-0009%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "Wipro",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Gurugram, Haryana, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Not specified",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "4-6 years",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Not specified",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-11-22",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-02",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "Wipro Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Backend data engineering and analytics role in Wipro's Data Analytics job family in Gurugram: design and maintain SQL-based ETL pipelines on Google SQL/BigQuery-style SQL, develop and optimise PLX scripts and dashboards, model analytical datasets, and build Looker Studio reporting for enterprise clients."
+        ],
+        "highlights": [
+          "Core backend data engineering role, not a front-end reporting seat",
+          "Advanced SQL required: complex joins, CTEs, window functions, performance tuning",
+          "PLX scripts and PLX dashboards are mandatory skills; Looker Studio preferred",
+          "Posting lists 4-6 years in the requirements and 3-5 years in the footer"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "SQL",
+          "BigQuery",
+          "ETL",
+          "PLX",
+          "Looker Studio",
+          "Python"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on Wipro Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Wipro handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0009",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}
