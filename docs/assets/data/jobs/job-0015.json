@@ -8,7 +8,7 @@
       "Lead ETL Business Analyst (Onsite)",
       "Cognizant",
       "Washington, District of Columbia, United States",
-      "Data & Analytics",
+      "Digital Infrastructure",
       "SQL",
       "Power BI",
       "Azure"
@@ -23,7 +23,7 @@
     "id": "job-0015",
     "title": "Lead ETL Business Analyst (Onsite)",
     "company": "Cognizant",
-    "function": "Data & Analytics",
+    "function": "Digital Infrastructure",
     "location": "Washington, District of Columbia, United States",
     "city": "Washington",
     "region": "District of Columbia",
@@ -56,7 +56,7 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Digital Infrastructure",
           "Hybrid",
           "Not specified"
         ],

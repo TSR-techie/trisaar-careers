@@ -8,7 +8,7 @@
       "Power Automate and Power Apps Developer",
       "Sigmoid",
       "Bengaluru, Karnataka, India",
-      "Data Analytics",
+      "Digital Infrastructure",
       "Power Automate",
       "Power Apps",
       "Power BI",
@@ -24,7 +24,7 @@
     "id": "job-0003",
     "title": "Power Automate and Power Apps Developer",
     "company": "Sigmoid",
-    "function": "Data Analytics",
+    "function": "Digital Infrastructure",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bengaluru",
     "region": "Karnataka",
@@ -55,7 +55,7 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data Analytics",
+          "Digital Infrastructure",
           "Hybrid"
         ],
         "identity": "Sigmoid",

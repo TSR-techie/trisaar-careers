@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0032",
+    "title": "Analyst-Data Science at American Express | TriSaar Careers",
+    "description": "An MMM Decision Sciences analyst role in American Express's EDEA unit in Gurugram: design, automate, and govern Marketing Mix Models across US portfolios to measure marketing effectiveness.",
+    "keywords": [
+      "Analyst-Data Science",
+      "American Express",
+      "Gurugram, Haryana, India",
+      "Marketing",
+      "Marketing Mix Modeling",
+      "Python",
+      "PySpark"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0032",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0032",
+    "title": "Analyst-Data Science",
+    "company": "American Express",
+    "function": "Marketing",
+    "location": "Gurugram, Haryana, India",
+    "city": "Gurugram",
+    "region": "Haryana",
+    "workMode": "Hybrid",
+    "experienceLevel": "Not specified",
+    "employmentType": "Full-time",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "American Express Careers",
+    "sourceUrl": "https://careers.americanexpress.com/en/sites/CX_1/job/26016954",
+    "postedDate": "2026-12-02",
+    "addedDate": "2026-12-03",
+    "tags": [
+      "Marketing Mix Modeling",
+      "Python",
+      "PySpark",
+      "SQL",
+      "Hive",
+      "Statistics",
+      "Econometrics"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0032",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Analyst-Data%20Science%20at%20American%20Express%20%28job-0032%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Marketing",
+          "Hybrid",
+          "Full-time"
+        ],
+        "identity": "American Express",
+        "title": "Analyst-Data Science",
+        "subtitle": "Gurugram, Haryana, India | Not specified | Not disclosed",
+        "description": "An MMM Decision Sciences analyst role in American Express's EDEA unit in Gurugram: design, automate, and govern Marketing Mix Models across US portfolios to measure marketing effectiveness.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0032",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Analyst-Data%20Science%20at%20American%20Express%20%28job-0032%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "American Express",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Gurugram, Haryana, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Hybrid",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "Not specified",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-12-02",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-03",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "American Express Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Analyst-Data Science (MMM Decision Sciences) in American Express's Enterprise Digital Experimentation & Analytics (EDEA) unit in Gurugram: design, build, validate, and automate Marketing Mix Models (MMMs) across US-based portfolios using Python, PySpark, Hive, and SQL, run rigorous statistical diagnostics, and partner with Analytics, Product, and Model Risk Management (MRMG) teams."
+        ],
+        "highlights": [
+          "Bachelor's or Master's in Statistics, Mathematics, Data Science, Economics, CS, or Engineering",
+          "Strong foundations in statistics, probability, regression, econometrics, and model validation",
+          "Hands-on Python, PySpark, Hive, and SQL for pipeline automation and MMM development",
+          "Full-time hybrid day-shift role in Gurugram; Job ID 26016954 (apply before 10 Dec 2026)"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "Marketing Mix Modeling",
+          "Python",
+          "PySpark",
+          "SQL",
+          "Hive",
+          "Statistics",
+          "Econometrics"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on American Express Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where American Express handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0032",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

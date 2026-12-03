@@ -7,8 +7,8 @@
     "keywords": [
       "L4-Data Analyst-CRL",
       "Sutherland",
-      "Bengaluru, India",
-      "Data & Analytics",
+      "Bengaluru, Karnataka, India",
+      "Digital Infrastructure",
       "SQL",
       "Azure Data Lake",
       "Databricks"
@@ -23,8 +23,8 @@
     "id": "job-0008",
     "title": "L4-Data Analyst-CRL",
     "company": "Sutherland",
-    "function": "Data & Analytics",
-    "location": "Bengaluru, India",
+    "function": "Digital Infrastructure",
+    "location": "Bengaluru, Karnataka, India",
     "city": "Bengaluru",
     "region": "Karnataka",
     "workMode": "On-site",
@@ -54,13 +54,13 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Digital Infrastructure",
           "On-site",
           "Full-time"
         ],
         "identity": "Sutherland",
         "title": "L4-Data Analyst-CRL",
-        "subtitle": "Bengaluru, India | 5+ years | Not disclosed",
+        "subtitle": "Bengaluru, Karnataka, India | 5+ years | Not disclosed",
         "description": "A hands-on data investigation role on an Azure data platform: write your own SQL, profile unfamiliar datasets, find data quality issues and trace them to root cause.",
         "actions": [
           {
@@ -85,7 +85,7 @@
             },
             {
               "label": "Location",
-              "value": "Bengaluru, India",
+              "value": "Bengaluru, Karnataka, India",
               "icon": "globe"
             },
             {

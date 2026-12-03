@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0026",
+    "title": "Data Analyst at GE Vernova | TriSaar Careers",
+    "description": "An industrial AI and data analytics role in GE Vernova's Power Conversion & Storage Digital Operations team in Chennai: build ML, deep learning, and GenAI solutions for operational excellence.",
+    "keywords": [
+      "Data Analyst",
+      "GE Vernova",
+      "Chennai, Tamil Nadu, India",
+      "Operations",
+      "Python",
+      "Machine Learning",
+      "GenAI"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0026",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0026",
+    "title": "Data Analyst",
+    "company": "GE Vernova",
+    "function": "Operations",
+    "location": "Chennai, Tamil Nadu, India",
+    "city": "Chennai",
+    "region": "Tamil Nadu",
+    "workMode": "Not specified",
+    "experienceLevel": "2+ years",
+    "employmentType": "Full-time",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "GE Vernova Careers",
+    "sourceUrl": "https://careers.gevernova.com/data-analyst/job/R5060089",
+    "postedDate": "2026-11-27",
+    "addedDate": "2026-12-03",
+    "tags": [
+      "Python",
+      "Machine Learning",
+      "GenAI",
+      "RAG",
+      "TensorFlow/PyTorch",
+      "SQL",
+      "Azure/AWS"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0026",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20GE%20Vernova%20%28job-0026%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Operations",
+          "Not specified",
+          "Full-time"
+        ],
+        "identity": "GE Vernova",
+        "title": "Data Analyst",
+        "subtitle": "Chennai, Tamil Nadu, India | 2+ years | Not disclosed",
+        "description": "An industrial AI and data analytics role in GE Vernova's Power Conversion & Storage Digital Operations team in Chennai: build ML, deep learning, and GenAI solutions for operational excellence.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0026",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20GE%20Vernova%20%28job-0026%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "GE Vernova",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Chennai, Tamil Nadu, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Not specified",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "2+ years",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-11-27",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-03",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "GE Vernova Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Data Analyst in GE Vernova's Power Conversion & Storage Digital Operations team in Chennai: design, build, and deploy classical ML, deep learning, optimisation, and GenAI (RAG, vector databases) solutions for industrial use cases such as predictive maintenance, anomaly detection, and forecasting, while owning solution architecture and vendor quality gates."
+        ],
+        "highlights": [
+          "2+ years of professional experience in AI, ML, data science, or software engineering (industrial environments preferred)",
+          "Strong Python/C++, PyTorch or TensorFlow, scikit-learn, time-series analysis, SQL, and GenAI stacks (RAG, vector DBs)",
+          "Covers end-to-end ML lifecycle, cloud/on-prem architecture (Azure, AWS), and MLOps monitoring",
+          "Full-time role in Chennai (relocation assistance not provided); Job ID R5060089"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "Python",
+          "Machine Learning",
+          "GenAI",
+          "RAG",
+          "TensorFlow/PyTorch",
+          "SQL",
+          "Azure/AWS"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on GE Vernova Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where GE Vernova handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0026",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

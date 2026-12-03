@@ -8,7 +8,7 @@
       "Data Analyst",
       "Credgenics",
       "Noida, Uttar Pradesh, India",
-      "Data & Analytics",
+      "Finance",
       "SQL",
       "Python",
       "Advanced Excel"
@@ -23,7 +23,7 @@
     "id": "job-0019",
     "title": "Data Analyst",
     "company": "Credgenics",
-    "function": "Data & Analytics",
+    "function": "Finance",
     "location": "Noida, Uttar Pradesh, India",
     "city": "Noida",
     "region": "Uttar Pradesh",
@@ -55,7 +55,7 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Finance",
           "Not specified",
           "Full-time"
         ],

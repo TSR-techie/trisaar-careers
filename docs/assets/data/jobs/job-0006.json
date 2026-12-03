@@ -7,8 +7,8 @@
     "keywords": [
       "Data Analyst - Integrity & Risk",
       "Grab",
-      "Bangalore, India",
-      "Data & Analytics",
+      "Bengaluru, Karnataka, India",
+      "Operations",
       "SQL",
       "Python",
       "Power BI",
@@ -24,10 +24,10 @@
     "id": "job-0006",
     "title": "Data Analyst - Integrity & Risk",
     "company": "Grab",
-    "function": "Data & Analytics",
-    "location": "Bangalore, India",
-    "city": "Bangalore",
-    "region": "Not specified",
+    "function": "Operations",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bengaluru",
+    "region": "Karnataka",
     "workMode": "Not specified",
     "experienceLevel": "2+ years",
     "employmentType": "Full-time",
@@ -55,12 +55,12 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Operations",
           "Full-time"
         ],
         "identity": "Grab",
         "title": "Data Analyst - Integrity & Risk",
-        "subtitle": "Bangalore, India | 2+ years | Salary not disclosed",
+        "subtitle": "Bengaluru, Karnataka, India | 2+ years | Salary not disclosed",
         "description": "Analytics partner on Grab's Integrity (Trust, Identity, and Safety) team in Bangalore: analyze user behavior and product funnels, detect anomalies, build data-driven risk rules, and automate routine metric reviews.",
         "actions": [
           {
@@ -85,7 +85,7 @@
             },
             {
               "label": "Location",
-              "value": "Bangalore, India",
+              "value": "Bengaluru, Karnataka, India",
               "icon": "globe"
             },
             {

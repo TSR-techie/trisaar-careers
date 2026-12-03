@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0030",
+    "title": "Senior Analyst - Core Analytics at Equifax | TriSaar Careers",
+    "description": "A hybrid senior analytics role in Equifax's Core Analytics team in Pune: productionise analytical processes for Operations data quality monitoring and deliver commercial insights using Python and BigQuery.",
+    "keywords": [
+      "Senior Analyst - Core Analytics",
+      "Equifax",
+      "Pune, Maharashtra, India",
+      "Operations",
+      "Python",
+      "BigQuery",
+      "Looker"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0030",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0030",
+    "title": "Senior Analyst - Core Analytics",
+    "company": "Equifax",
+    "function": "Operations",
+    "location": "Pune, Maharashtra, India",
+    "city": "Pune",
+    "region": "Maharashtra",
+    "workMode": "Hybrid",
+    "experienceLevel": "5+ years",
+    "employmentType": "Full-time",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Equifax Careers",
+    "sourceUrl": "https://careers.equifax.com/en/jobs/j00180150/senior-analyst-core-analytics/",
+    "postedDate": "2026-12-02",
+    "addedDate": "2026-12-03",
+    "tags": [
+      "Python",
+      "BigQuery",
+      "SQL",
+      "Looker",
+      "Plotly/Dash",
+      "GCP/AWS"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0030",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Senior%20Analyst%20-%20Core%20Analytics%20at%20Equifax%20%28job-0030%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Operations",
+          "Hybrid",
+          "Full-time"
+        ],
+        "identity": "Equifax",
+        "title": "Senior Analyst - Core Analytics",
+        "subtitle": "Pune, Maharashtra, India | 5+ years | Not disclosed",
+        "description": "A hybrid senior analytics role in Equifax's Core Analytics team in Pune: productionise analytical processes for Operations data quality monitoring and deliver commercial insights using Python and BigQuery.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0030",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Senior%20Analyst%20-%20Core%20Analytics%20at%20Equifax%20%28job-0030%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "Equifax",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Pune, Maharashtra, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Hybrid",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "5+ years",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-12-02",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-03",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "Equifax Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Senior Analyst in Equifax's Core Analytics team in Pune: analyse multiple data sources with Python, BigQuery/SQL, and R to deliver commercial solutions for internal and external clients, productionise analytical processes to support Operations in data quality monitoring, optimise reporting tools in Looker and Plotly/Dash, and proactively resolve data quality gaps."
+        ],
+        "highlights": [
+          "5+ years in a similar analytical role with a relevant numerical degree (2:1 or above)",
+          "Mandatory commercial Python and BigQuery/SQL, plus Looker, Plotly/Dash, and Google Sheets",
+          "Credit bureau data experience and cloud skills on GCP or AWS are differentiators",
+          "Full-time hybrid role in Pune, Maharashtra; Reference J00180150"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "Python",
+          "BigQuery",
+          "SQL",
+          "Looker",
+          "Plotly/Dash",
+          "GCP/AWS"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on Equifax Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Equifax handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0030",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

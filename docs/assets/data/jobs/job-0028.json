@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0028",
+    "title": "Corporate Audit Integrated Data Analyst - Assistant Vice President at State Street | TriSaar Careers",
+    "description": "An AVP-level data specialist inside State Street's Corporate Audit division in Pune or Bengaluru: build data-driven audit tests, evaluate internal controls, and drive continuous auditing across financial services.",
+    "keywords": [
+      "Corporate Audit Integrated Data Analyst - Assistant Vice President",
+      "State Street",
+      "Pune / Bengaluru, India",
+      "Finance",
+      "Internal Audit",
+      "SQL",
+      "Python"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0028",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0028",
+    "title": "Corporate Audit Integrated Data Analyst - Assistant Vice President",
+    "company": "State Street",
+    "function": "Finance",
+    "location": "Pune / Bengaluru, India",
+    "city": "Pune / Bengaluru",
+    "region": "Maharashtra / Karnataka",
+    "workMode": "Not specified",
+    "experienceLevel": "5+ years",
+    "employmentType": "Full-time",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "ACCA Careers",
+    "sourceUrl": "https://jobs.accaglobal.com/job/14301688/corporate-audit-integrated-data-analyst-assistant-vice-president/?LinkSource=PremiumListing",
+    "postedDate": "2026-12-03",
+    "addedDate": "2026-12-03",
+    "tags": [
+      "Internal Audit",
+      "SQL",
+      "Python",
+      "Power BI",
+      "Tableau",
+      "Alteryx",
+      "Databricks"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0028",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Corporate%20Audit%20Integrated%20Data%20Analyst%20-%20Assistant%20Vice%20President%20at%20State%20Street%20%28job-0028%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Finance",
+          "Not specified",
+          "Full-time"
+        ],
+        "identity": "State Street",
+        "title": "Corporate Audit Integrated Data Analyst - Assistant Vice President",
+        "subtitle": "Pune / Bengaluru, India | 5+ years | Not disclosed",
+        "description": "An AVP-level data specialist inside State Street's Corporate Audit division in Pune or Bengaluru: build data-driven audit tests, evaluate internal controls, and drive continuous auditing across financial services.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0028",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Corporate%20Audit%20Integrated%20Data%20Analyst%20-%20Assistant%20Vice%20President%20at%20State%20Street%20%28job-0028%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "State Street",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Pune / Bengaluru, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Not specified",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "5+ years",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-12-03",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-03",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "ACCA Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Corporate Audit Integrated Data Analyst (Assistant Vice President / Officer) at State Street in Hinjewadi Pune or Bengaluru: partner with Business Audit and central Data Analytics teams to design data-driven audit tests and continuous auditing use cases across Investment Services, Global Markets, and Global Advisors, analyse evidentiary data, and draft root-cause audit findings."
+        ],
+        "highlights": [
+          "5+ years of experience in public accounting, internal auditing, or financial services (CFA/FRM/CPA/CIA preferred)",
+          "Strong technical skills in SQL, Python, R, Tableau, Power BI, Alteryx, and ideally Databricks and AI/ML",
+          "Bridges business auditors and central Data Analytics teams; includes coaching staff and some travel",
+          "Permanent full-time role in Pune or Bengaluru; Reference R-801754 (closes 5 Dec 2026)"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "Internal Audit",
+          "SQL",
+          "Python",
+          "Power BI",
+          "Tableau",
+          "Alteryx",
+          "Databricks"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on ACCA Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where State Street handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0028",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

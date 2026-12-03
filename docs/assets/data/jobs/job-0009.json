@@ -8,7 +8,7 @@
       "Data Analyst",
       "Wipro",
       "Gurugram, Haryana, India",
-      "Data & Analytics",
+      "Digital Infrastructure",
       "SQL",
       "BigQuery",
       "ETL"
@@ -23,7 +23,7 @@
     "id": "job-0009",
     "title": "Data Analyst",
     "company": "Wipro",
-    "function": "Data & Analytics",
+    "function": "Digital Infrastructure",
     "location": "Gurugram, Haryana, India",
     "city": "Gurugram",
     "region": "Haryana",
@@ -55,7 +55,7 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Digital Infrastructure",
           "Not specified",
           "Not specified"
         ],

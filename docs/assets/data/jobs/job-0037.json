@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0037",
+    "title": "Analyst Data Science Mktg at Empower | TriSaar Careers",
+    "description": "A nationwide remote marketing data science role in Empower's India team: build regression, segmentation, and market mix models, work with web analytics tools, and automate BI reporting for US Retirement.",
+    "keywords": [
+      "Analyst Data Science Mktg",
+      "Empower",
+      "Bengaluru, Karnataka, India",
+      "Marketing",
+      "Marketing Mix Modeling",
+      "Python",
+      "Google Analytics"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0037",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0037",
+    "title": "Analyst Data Science Mktg",
+    "company": "Empower",
+    "function": "Marketing",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "workMode": "Remote",
+    "experienceLevel": "1-3 years",
+    "employmentType": "Full-time",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Empower Careers",
+    "sourceUrl": "https://jobs.empower.com/job/bengaluru/analyst-data-science-mktg/42743/104102083952",
+    "postedDate": "2026-12-02",
+    "addedDate": "2026-12-03",
+    "tags": [
+      "Marketing Mix Modeling",
+      "Python",
+      "SAS",
+      "Tableau",
+      "Google Analytics",
+      "Adobe Analytics",
+      "AWS"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0037",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Analyst%20Data%20Science%20Mktg%20at%20Empower%20%28job-0037%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Marketing",
+          "Remote",
+          "Full-time"
+        ],
+        "identity": "Empower",
+        "title": "Analyst Data Science Mktg",
+        "subtitle": "Bengaluru, Karnataka, India | 1-3 years | Not disclosed",
+        "description": "A nationwide remote marketing data science role in Empower's India team: build regression, segmentation, and market mix models, work with web analytics tools, and automate BI reporting for US Retirement.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0037",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Analyst%20Data%20Science%20Mktg%20at%20Empower%20%28job-0037%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "Empower",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Bengaluru, Karnataka, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Remote",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "1-3 years",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-12-02",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-03",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "Empower Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Analyst Data Science Mktg in Empower's India Data Science team (Bengaluru / Remote - Nationwide): translate marketing and business problems into statistical and ML models (time series, regression, segmentation, clustering, market mix), work with Google Analytics and Adobe Analytics, automate BI reports in Tableau, and present strategic insights to senior stakeholders in the US Retirement domain."
+        ],
+        "highlights": [
+          "1-3 years of experience in analytics or data science with a degree in Business, Statistics, Economics, or Finance",
+          "Hands-on statistical modelling (time series, regression, clustering, market mix), Python, SAS, AWS, and Tableau",
+          "Experience with Google Analytics or Adobe Analytics plus US Retirement industry awareness",
+          "Full-time Regular role with Remote - Nationwide workplace flexibility; Job ID R.0063934"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "Marketing Mix Modeling",
+          "Python",
+          "SAS",
+          "Tableau",
+          "Google Analytics",
+          "Adobe Analytics",
+          "AWS"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on Empower Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Empower handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0037",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

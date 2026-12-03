@@ -7,8 +7,8 @@
     "keywords": [
       "Sr Data Analyst (Advanced Analytics + LLM/GenAI)",
       "Gartner",
-      "Gurgaon, Haryana, India",
-      "Data & Analytics",
+      "Gurugram, Haryana, India",
+      "Sales",
       "SQL",
       "Python",
       "R"
@@ -23,9 +23,9 @@
     "id": "job-0011",
     "title": "Sr Data Analyst (Advanced Analytics + LLM/GenAI)",
     "company": "Gartner",
-    "function": "Data & Analytics",
-    "location": "Gurgaon, Haryana, India",
-    "city": "Gurgaon",
+    "function": "Sales",
+    "location": "Gurugram, Haryana, India",
+    "city": "Gurugram",
     "region": "Haryana",
     "workMode": "Not specified",
     "experienceLevel": "3-5 years",
@@ -56,13 +56,13 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Sales",
           "Not specified",
           "Not specified"
         ],
         "identity": "Gartner",
         "title": "Sr Data Analyst (Advanced Analytics + LLM/GenAI)",
-        "subtitle": "Gurgaon, Haryana, India | 3-5 years | Not disclosed",
+        "subtitle": "Gurugram, Haryana, India | 3-5 years | Not disclosed",
         "description": "A bridge role between business execution and advanced analytics: structure problems, analyse large datasets, and present to senior leaders in a retention-focused team.",
         "actions": [
           {
@@ -87,7 +87,7 @@
             },
             {
               "label": "Location",
-              "value": "Gurgaon, Haryana, India",
+              "value": "Gurugram, Haryana, India",
               "icon": "globe"
             },
             {

@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0034",
+    "title": "Associate Data Analyst at Labcorp | TriSaar Careers",
+    "description": "An on-site clinical data reconciliation role at Labcorp in Bengaluru: resolve database discrepancies across sponsors, CROs, and investigators while maintaining GCP compliance and audit-ready records.",
+    "keywords": [
+      "Associate Data Analyst",
+      "Labcorp",
+      "Bengaluru, Karnataka, India",
+      "Operations",
+      "Clinical Data Management",
+      "Data Reconciliation",
+      "GCP Compliance"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0034",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0034",
+    "title": "Associate Data Analyst",
+    "company": "Labcorp",
+    "function": "Operations",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "workMode": "On-site",
+    "experienceLevel": "1+ years",
+    "employmentType": "Full-time",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Labcorp Careers",
+    "sourceUrl": "https://careers.labcorp.com/associate-data-analyst/job/2639839",
+    "postedDate": "2026-12-03",
+    "addedDate": "2026-12-03",
+    "tags": [
+      "Clinical Data Management",
+      "Data Reconciliation",
+      "GCP Compliance",
+      "Excel",
+      "Query Management",
+      "SOPs"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0034",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Associate%20Data%20Analyst%20at%20Labcorp%20%28job-0034%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Operations",
+          "On-site",
+          "Full-time"
+        ],
+        "identity": "Labcorp",
+        "title": "Associate Data Analyst",
+        "subtitle": "Bengaluru, Karnataka, India | 1+ years | Not disclosed",
+        "description": "An on-site clinical data reconciliation role at Labcorp in Bengaluru: resolve database discrepancies across sponsors, CROs, and investigators while maintaining GCP compliance and audit-ready records.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0034",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Associate%20Data%20Analyst%20at%20Labcorp%20%28job-0034%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "Labcorp",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Bengaluru, Karnataka, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "On-site",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "1+ years",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-12-03",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-03",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "Labcorp Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Associate Data Analyst in Labcorp's Data Reconciliation Center (DRC) in Bengaluru: manage and resolve clinical data discrepancies between Sponsors, CROs, Investigators, and internal databases, execute data revisions and cleaning under Good Clinical Practice (GCP) guidelines, support query management and audits, and maintain strict SOP compliance."
+        ],
+        "highlights": [
+          "1+ years of experience in clinical research (2+ years preferred) with a Bachelor's in Life Sciences or related field",
+          "Hands-on clinical/lab data reconciliation, database updates, query management, and Microsoft Excel/Office",
+          "Maintains audit-ready documentation for CAPA, CAIRs, and GCP quality investigations",
+          "Full-time on-site role in Bengaluru on rotational shifts; Job ID 2639839"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "Clinical Data Management",
+          "Data Reconciliation",
+          "GCP Compliance",
+          "Excel",
+          "Query Management",
+          "SOPs"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on Labcorp Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Labcorp handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0034",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

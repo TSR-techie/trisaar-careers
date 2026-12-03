@@ -8,7 +8,7 @@
       "Data Analyst II, Tech - Data",
       "Uber",
       "Hyderabad / Bengaluru, India",
-      "Data & Analytics",
+      "Operations",
       "SQL",
       "Python",
       "Data Modelling"
@@ -23,10 +23,10 @@
     "id": "job-0014",
     "title": "Data Analyst II, Tech - Data",
     "company": "Uber",
-    "function": "Data & Analytics",
+    "function": "Operations",
     "location": "Hyderabad / Bengaluru, India",
-    "city": "Hyderabad",
-    "region": "Telangana",
+    "city": "Hyderabad / Bengaluru",
+    "region": "Telangana / Karnataka",
     "workMode": "Not specified",
     "experienceLevel": "5+ years",
     "employmentType": "Full-time",
@@ -54,7 +54,7 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Operations",
           "Not specified",
           "Full-time"
         ],

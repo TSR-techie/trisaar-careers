@@ -7,8 +7,8 @@
     "keywords": [
       "Risk Data Management and Reporting Intermediate Analyst",
       "Citi",
-      "Gurgaon, Haryana, India",
-      "Data & Analytics",
+      "Gurugram, Haryana, India",
+      "Finance",
       "SAS",
       "Tableau",
       "SQL"
@@ -23,9 +23,9 @@
     "id": "job-0017",
     "title": "Risk Data Management and Reporting Intermediate Analyst",
     "company": "Citi",
-    "function": "Data & Analytics",
-    "location": "Gurgaon, Haryana, India",
-    "city": "Gurgaon",
+    "function": "Finance",
+    "location": "Gurugram, Haryana, India",
+    "city": "Gurugram",
     "region": "Haryana",
     "workMode": "Hybrid",
     "experienceLevel": "5-8 years",
@@ -55,13 +55,13 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Finance",
           "Hybrid",
           "Full-time"
         ],
         "identity": "Citi",
         "title": "Risk Data Management and Reporting Intermediate Analyst",
-        "subtitle": "Gurgaon, Haryana, India | 5-8 years | Not disclosed",
+        "subtitle": "Gurugram, Haryana, India | 5-8 years | Not disclosed",
         "description": "A risk reporting and MIS role in a bank: produce regulatory and management reports, automate them, and keep the underlying data clean.",
         "actions": [
           {
@@ -86,7 +86,7 @@
             },
             {
               "label": "Location",
-              "value": "Gurgaon, Haryana, India",
+              "value": "Gurugram, Haryana, India",
               "icon": "globe"
             },
             {

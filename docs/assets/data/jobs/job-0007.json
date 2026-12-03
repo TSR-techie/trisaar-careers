@@ -8,7 +8,7 @@
       "AI-First Business and Data Analyst",
       "Cognizant",
       "Dallas, Texas, United States",
-      "Data & Analytics",
+      "Operations",
       "Excel",
       "Power BI",
       "SQL"
@@ -23,7 +23,7 @@
     "id": "job-0007",
     "title": "AI-First Business and Data Analyst",
     "company": "Cognizant",
-    "function": "Data & Analytics",
+    "function": "Operations",
     "location": "Dallas, Texas, United States",
     "city": "Dallas",
     "region": "Texas",
@@ -55,7 +55,7 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Operations",
           "Hybrid",
           "Not specified"
         ],

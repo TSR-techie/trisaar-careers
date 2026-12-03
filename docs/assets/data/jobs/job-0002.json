@@ -7,8 +7,8 @@
     "keywords": [
       "Data Analyst",
       "bp",
-      "Pune, India",
-      "IT&S",
+      "Pune, Maharashtra, India",
+      "Operations",
       "SQL",
       "Python",
       "Power BI",
@@ -25,10 +25,10 @@
     "id": "job-0002",
     "title": "Data Analyst",
     "company": "bp",
-    "function": "IT&S",
-    "location": "Pune, India",
+    "function": "Operations",
+    "location": "Pune, Maharashtra, India",
     "city": "Pune",
-    "region": "Not specified",
+    "region": "Maharashtra",
     "workMode": "Hybrid",
     "experienceLevel": "3+ years",
     "employmentType": "Full-time",
@@ -56,13 +56,13 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "IT&S",
+          "Operations",
           "Hybrid",
           "Full-time"
         ],
         "identity": "bp",
         "title": "Data Analyst",
-        "subtitle": "Pune, India | 3+ years | Salary not disclosed",
+        "subtitle": "Pune, Maharashtra, India | 3+ years | Salary not disclosed",
         "description": "Data Analyst in bp's customers & products (C&P) business and technology centre in Pune: analyze business performance, build Power BI and AI-assisted interactive dashboards, support statistical/ML projects, and drive operational efficiency.",
         "actions": [
           {
@@ -87,7 +87,7 @@
             },
             {
               "label": "Location",
-              "value": "Pune, India",
+              "value": "Pune, Maharashtra, India",
               "icon": "globe"
             },
             {

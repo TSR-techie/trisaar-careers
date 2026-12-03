@@ -7,8 +7,8 @@
     "keywords": [
       "Associate Manager Analytics (Hyd)",
       "Sigmoid",
-      "Hyderabad, Andhra Pradesh, India",
-      "Data Analytics",
+      "Hyderabad, Telangana, India",
+      "Operations",
       "MS SQL",
       "Power BI",
       "Tableau",
@@ -25,10 +25,10 @@
     "id": "job-0004",
     "title": "Associate Manager Analytics (Hyd)",
     "company": "Sigmoid",
-    "function": "Data Analytics",
-    "location": "Hyderabad, Andhra Pradesh, India",
+    "function": "Operations",
+    "location": "Hyderabad, Telangana, India",
     "city": "Hyderabad",
-    "region": "Andhra Pradesh",
+    "region": "Telangana",
     "workMode": "Not specified",
     "experienceLevel": "4-6 years",
     "employmentType": "Not specified",
@@ -56,11 +56,11 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data Analytics"
+          "Operations"
         ],
         "identity": "Sigmoid",
         "title": "Associate Manager Analytics (Hyd)",
-        "subtitle": "Hyderabad, Andhra Pradesh, India | 4-6 years | Salary not disclosed",
+        "subtitle": "Hyderabad, Telangana, India | 4-6 years | Salary not disclosed",
         "description": "Associate Manager Analytics in Hyderabad leading a team of data analysts: translate client business problems into statistical/ML solutions, build BI dashboards, and collaborate with data scientists and engineers.",
         "actions": [
           {
@@ -85,7 +85,7 @@
             },
             {
               "label": "Location",
-              "value": "Hyderabad, Andhra Pradesh, India",
+              "value": "Hyderabad, Telangana, India",
               "icon": "globe"
             },
             {

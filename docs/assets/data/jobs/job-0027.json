@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0027",
+    "title": "Data Analyst at Wipro | TriSaar Careers",
+    "description": "A hybrid operational BI and dashboard engineering role at Wipro in Hyderabad: build workflow, AHT, utilization, and cost trackers using SQL, PLX, scripting, and GIS/Maps data.",
+    "keywords": [
+      "Data Analyst",
+      "Wipro",
+      "Hyderabad, Telangana, India",
+      "Operations",
+      "SQL",
+      "PLX",
+      "GIS (Maps)"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0027",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0027",
+    "title": "Data Analyst",
+    "company": "Wipro",
+    "function": "Operations",
+    "location": "Hyderabad, Telangana, India",
+    "city": "Hyderabad",
+    "region": "Telangana",
+    "workMode": "Hybrid",
+    "experienceLevel": "5-8 years",
+    "employmentType": "Full-time",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "Wipro Careers",
+    "sourceUrl": "https://careers.wipro.com/job/DATA-ANALYST/223299-en_US/",
+    "postedDate": "2026-12-02",
+    "addedDate": "2026-12-03",
+    "tags": [
+      "SQL",
+      "PLX",
+      "Python",
+      "Google Apps Script",
+      "BI Dashboards",
+      "GIS (Maps)"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0027",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20Wipro%20%28job-0027%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Operations",
+          "Hybrid",
+          "Full-time"
+        ],
+        "identity": "Wipro",
+        "title": "Data Analyst",
+        "subtitle": "Hyderabad, Telangana, India | 5-8 years | Not disclosed",
+        "description": "A hybrid operational BI and dashboard engineering role at Wipro in Hyderabad: build workflow, AHT, utilization, and cost trackers using SQL, PLX, scripting, and GIS/Maps data.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0027",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Data%20Analyst%20at%20Wipro%20%28job-0027%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "Wipro",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Hyderabad, Telangana, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Hybrid",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "5-8 years",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-12-02",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-03",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "Wipro Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Non-voice Data Analyst at Wipro in Hyderabad (general shifts, hybrid): design and launch scalable operational, quality, and financial tracking dashboards (workflow trackers, average handle time, cost-per-day, utilization models), write complex SQL and PLX queries, automate connectors with Python or Google Apps Script, and work with Geographic Information Systems (Maps)."
+        ],
+        "highlights": [
+          "Listing specifies 5-8 years in requirements (and 3+ years in role summary); graduate from any industry",
+          "Advanced SQL and workflow querying (PLX), production BI dashboards, and Python/Google Apps Script automation",
+          "Mandatory domain skill in Geographic Information Systems (Maps) alongside pipeline debugging",
+          "Hybrid role in Hyderabad on general shifts (non-voice); Job ID 223299"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "SQL",
+          "PLX",
+          "Python",
+          "Google Apps Script",
+          "BI Dashboards",
+          "GIS (Maps)"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on Wipro Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where Wipro handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0027",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

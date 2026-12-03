@@ -7,7 +7,7 @@
     "keywords": [
       "Global Data Expert - MDG",
       "Syngenta",
-      "Pune, India",
+      "Pune, Maharashtra, India",
       "Finance",
       "SAP MDG",
       "SAP FICO",
@@ -25,7 +25,7 @@
     "title": "Global Data Expert - MDG",
     "company": "Syngenta",
     "function": "Finance",
-    "location": "Pune, India",
+    "location": "Pune, Maharashtra, India",
     "city": "Pune",
     "region": "Maharashtra",
     "workMode": "On-site",
@@ -61,7 +61,7 @@
         ],
         "identity": "Syngenta",
         "title": "Global Data Expert - MDG",
-        "subtitle": "Pune, India | 5-7 years | Salary not disclosed",
+        "subtitle": "Pune, Maharashtra, India | 5-7 years | Salary not disclosed",
         "description": "Join Syngenta's global Finance Master Data Governance (MDG COE) team in Pune as an operational data custodian—safeguarding finance master data quality, resolving CFIN/AIF errors, and partnering with regional Finance, Data Excellence, and IT teams.",
         "actions": [
           {
@@ -86,7 +86,7 @@
             },
             {
               "label": "Location",
-              "value": "Pune, India",
+              "value": "Pune, Maharashtra, India",
               "icon": "globe"
             },
             {

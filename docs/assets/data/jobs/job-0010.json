@@ -8,7 +8,7 @@
       "Sr Data Analyst",
       "Birlasoft",
       "Pune, Maharashtra, India",
-      "Data & Analytics",
+      "Digital Infrastructure",
       "Snowflake",
       "Snowflake Cortex",
       "Databricks"
@@ -23,7 +23,7 @@
     "id": "job-0010",
     "title": "Sr Data Analyst",
     "company": "Birlasoft",
-    "function": "Data & Analytics",
+    "function": "Digital Infrastructure",
     "location": "Pune, Maharashtra, India",
     "city": "Pune",
     "region": "Maharashtra",
@@ -55,7 +55,7 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Digital Infrastructure",
           "Not specified",
           "Not specified"
         ],

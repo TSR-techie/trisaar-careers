@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "id": "job-0025",
+    "title": "Global Data Analyst 1 at IQVIA | TriSaar Careers",
+    "description": "A healthcare commercial analytics role at IQVIA in Kochi: build dashboards and insights from US Sales, Rx, and Patient data, run Hadoop/Oracle scripts, and benchmark competitors.",
+    "keywords": [
+      "Global Data Analyst 1",
+      "IQVIA",
+      "Kochi, Kerala, India",
+      "Sales",
+      "SQL",
+      "Hadoop",
+      "Power BI"
+    ],
+    "author": "TriSaar Careers",
+    "themeColor": "#B91C1C",
+    "canonical": "https://tsr-techie.github.io/trisaar-careers/job.html?id=job-0025",
+    "ogImage": "https://tsr-techie.github.io/trisaar-careers/docs/assets/images/Social-preview.png",
+    "robots": "index, follow"
+  },
+  "listing": {
+    "id": "job-0025",
+    "title": "Global Data Analyst 1",
+    "company": "IQVIA",
+    "function": "Sales",
+    "location": "Kochi, Kerala, India",
+    "city": "Kochi",
+    "region": "Kerala",
+    "workMode": "Hybrid",
+    "experienceLevel": "Not specified",
+    "employmentType": "Full-time",
+    "salaryBand": "Not disclosed",
+    "sourceSite": "IQVIA Careers",
+    "sourceUrl": "https://jobs.iqvia.com/en/jobs/R1572439-0",
+    "postedDate": "2026-12-03",
+    "addedDate": "2026-12-03",
+    "tags": [
+      "SQL",
+      "Hadoop",
+      "Oracle",
+      "Power BI",
+      "Tableau",
+      "Python",
+      "Excel/VBA"
+    ],
+    "status": "open",
+    "applyUrl": "apply.html?id=job-0025",
+    "reportUrl": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Global%20Data%20Analyst%201%20at%20IQVIA%20%28job-0025%29"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "component": "hero",
+      "variant": "immersive",
+      "visible": true,
+      "data": {
+        "taxonomy": [
+          "Sales",
+          "Hybrid",
+          "Full-time"
+        ],
+        "identity": "IQVIA",
+        "title": "Global Data Analyst 1",
+        "subtitle": "Kochi, Kerala, India | Not specified | Not disclosed",
+        "description": "A healthcare commercial analytics role at IQVIA in Kochi: build dashboards and insights from US Sales, Rx, and Patient data, run Hadoop/Oracle scripts, and benchmark competitors.",
+        "actions": [
+          {
+            "label": "Go to original posting",
+            "target": "apply.html?id=job-0025",
+            "type": "primary",
+            "icon": "external"
+          },
+          {
+            "label": "Report this listing",
+            "target": "mailto:trisaarconsulting@outlook.com?subject=Report%20listing%20-%20Global%20Data%20Analyst%201%20at%20IQVIA%20%28job-0025%29",
+            "type": "secondary"
+          }
+        ],
+        "brief": {
+          "title": "Listing Details",
+          "fields": [
+            {
+              "label": "Company",
+              "value": "IQVIA",
+              "icon": "building"
+            },
+            {
+              "label": "Location",
+              "value": "Kochi, Kerala, India",
+              "icon": "globe"
+            },
+            {
+              "label": "Work mode",
+              "value": "Hybrid",
+              "icon": "network"
+            },
+            {
+              "label": "Experience",
+              "value": "Not specified",
+              "icon": "duration"
+            },
+            {
+              "label": "Employment",
+              "value": "Full-time",
+              "icon": "person"
+            },
+            {
+              "label": "Salary",
+              "value": "Not disclosed",
+              "icon": "trend-up"
+            },
+            {
+              "label": "Posted",
+              "value": "2026-12-03",
+              "icon": "document"
+            },
+            {
+              "label": "Added to board",
+              "value": "2026-12-03",
+              "icon": "calendar"
+            },
+            {
+              "label": "Source",
+              "value": "IQVIA Careers",
+              "icon": "external"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Snapshot",
+        "title": "What this job involves",
+        "paragraphs": [
+          "Global Data Analyst 1 at IQVIA in Kochi supporting US Supplier Services: deliver reports, interactive dashboards, and presentations using Sales, Rx, and Patient datasets, develop and run scripts on Hadoop and Oracle, track commercial KPIs such as sales, growth, and market share, and conduct competitor benchmarking and market research."
+        ],
+        "highlights": [
+          "Prior experience with commercial KPIs (sales, growth, market share); IQVIA datasets and US healthcare knowledge are a plus",
+          "Proficient in SQL, Hadoop/Oracle scripting, Power BI/Tableau, Python, and Advanced Excel/VBA",
+          "Hands-on work with Very Large Databases (VLDB), SOPs, and QC checklists",
+          "Full-time hybrid role in Kochi, Kerala; Job ID R1572439"
+        ]
+      }
+    },
+    {
+      "id": "skills",
+      "component": "executiveSummary",
+      "variant": "split",
+      "visible": true,
+      "data": {
+        "eyebrow": "Skills mentioned",
+        "title": "Tools and skills in this listing",
+        "paragraphs": [],
+        "highlights": [
+          "SQL",
+          "Hadoop",
+          "Oracle",
+          "Power BI",
+          "Tableau",
+          "Python",
+          "Excel/VBA"
+        ]
+      }
+    },
+    {
+      "id": "apply",
+      "component": "cta",
+      "variant": "centered",
+      "visible": true,
+      "data": {
+        "title": "Apply on IQVIA Careers",
+        "body": "TriSaar Careers does not collect applications. Clicking continue takes you to the original posting, where IQVIA handles your application. If the link is dead, use Report this listing.",
+        "actions": [
+          {
+            "label": "Continue to original posting",
+            "target": "apply.html?id=job-0025",
+            "type": "primary"
+          },
+          {
+            "label": "Support this website",
+            "target": "index.html#support",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

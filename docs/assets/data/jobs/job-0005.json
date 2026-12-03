@@ -7,8 +7,8 @@
     "keywords": [
       "Senior Manager Analytics",
       "Sigmoid",
-      "Bengaluru",
-      "Data Analytics",
+      "Bengaluru, Karnataka, India",
+      "Operations",
       "MS SQL",
       "Power BI",
       "Tableau",
@@ -25,10 +25,10 @@
     "id": "job-0005",
     "title": "Senior Manager Analytics",
     "company": "Sigmoid",
-    "function": "Data Analytics",
-    "location": "Bengaluru",
+    "function": "Operations",
+    "location": "Bengaluru, Karnataka, India",
     "city": "Bengaluru",
-    "region": "Not specified",
+    "region": "Karnataka",
     "workMode": "Not specified",
     "experienceLevel": "8-12 years",
     "employmentType": "Not specified",
@@ -56,11 +56,11 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data Analytics"
+          "Operations"
         ],
         "identity": "Sigmoid",
         "title": "Senior Manager Analytics",
-        "subtitle": "Bengaluru | 8-12 years | Salary not disclosed",
+        "subtitle": "Bengaluru, Karnataka, India | 8-12 years | Salary not disclosed",
         "description": "Senior Manager Analytics for Sigmoid's Bengaluru office: oversee multi-client BI and analytics delivery, manage teams of data analysts, map business processes, and lead client storyboarding and executive reporting.",
         "actions": [
           {
@@ -85,7 +85,7 @@
             },
             {
               "label": "Location",
-              "value": "Bengaluru",
+              "value": "Bengaluru, Karnataka, India",
               "icon": "globe"
             },
             {

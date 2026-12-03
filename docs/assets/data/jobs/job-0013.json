@@ -7,8 +7,8 @@
     "keywords": [
       "Data Analyst",
       "S&P Global",
-      "Bangalore, Karnataka, India",
-      "Data & Analytics"
+      "Bengaluru, Karnataka, India",
+      "Finance"
     ],
     "author": "TriSaar Careers",
     "themeColor": "#B91C1C",
@@ -20,9 +20,9 @@
     "id": "job-0013",
     "title": "Data Analyst",
     "company": "S&P Global",
-    "function": "Data & Analytics",
-    "location": "Bangalore, Karnataka, India",
-    "city": "Bangalore",
+    "function": "Finance",
+    "location": "Bengaluru, Karnataka, India",
+    "city": "Bengaluru",
     "region": "Karnataka",
     "workMode": "Not specified",
     "experienceLevel": "Not specified",
@@ -45,13 +45,13 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Finance",
           "Not specified",
           "Not specified"
         ],
         "identity": "S&P Global",
         "title": "Data Analyst",
-        "subtitle": "Bangalore, Karnataka, India | Not specified | Not disclosed",
+        "subtitle": "Bengaluru, Karnataka, India | Not specified | Not disclosed",
         "description": "A data analyst opening at S&P Global in Bangalore, India. The posting page did not load its description, so only the title, company and location are confirmed.",
         "actions": [
           {
@@ -76,7 +76,7 @@
             },
             {
               "label": "Location",
-              "value": "Bangalore, Karnataka, India",
+              "value": "Bengaluru, Karnataka, India",
               "icon": "globe"
             },
             {

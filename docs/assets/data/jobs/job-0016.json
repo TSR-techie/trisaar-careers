@@ -8,7 +8,7 @@
       "Data Analyst",
       "Hitachi Energy",
       "Chennai, Tamil Nadu, India",
-      "Data & Analytics",
+      "Operations",
       "Power BI",
       "SQL",
       "Microsoft Fabric"
@@ -23,7 +23,7 @@
     "id": "job-0016",
     "title": "Data Analyst",
     "company": "Hitachi Energy",
-    "function": "Data & Analytics",
+    "function": "Operations",
     "location": "Chennai, Tamil Nadu, India",
     "city": "Chennai",
     "region": "Tamil Nadu",
@@ -56,7 +56,7 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Operations",
           "On-site",
           "Full-time"
         ],

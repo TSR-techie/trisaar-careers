@@ -8,7 +8,7 @@
       "Data Analyst",
       "Takeda",
       "Bengaluru, Karnataka, India",
-      "Data & Analytics",
+      "Sales",
       "Power BI",
       "SQL",
       "DAX"
@@ -23,7 +23,7 @@
     "id": "job-0020",
     "title": "Data Analyst",
     "company": "Takeda",
-    "function": "Data & Analytics",
+    "function": "Sales",
     "location": "Bengaluru, Karnataka, India",
     "city": "Bengaluru",
     "region": "Karnataka",
@@ -54,7 +54,7 @@
       "visible": true,
       "data": {
         "taxonomy": [
-          "Data & Analytics",
+          "Sales",
           "Not specified",
           "Full-time"
         ],
